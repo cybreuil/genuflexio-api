@@ -767,8 +767,8 @@ CROSS JOIN (VALUES
     ('CLASS_II', 2),
     ('CLASS_III', 3),
     ('VIGIL', 4),
-    ('COMM', 5),
-    ('CLASS_IV', 6)
+    ('CLASS_IV', 5),
+    ('COMM', 6)
 ) AS x(code, precedence)
 WHERE c.code = 'ROMAN_1960';
 
@@ -782,8 +782,8 @@ JOIN (VALUES
     ('CLASS_II', 'IIe classe'),
     ('CLASS_III', 'IIIe classe'),
     ('VIGIL', 'Vigile'),
-    ('COMM', 'Commémoraison'),
-    ('CLASS_IV', 'IVe classe / férie')
+    ('CLASS_IV', 'IVe classe / férie'),
+    ('COMM', 'Commémoraison')
 ) AS x(code, label)
 ON r.code = x.code
 WHERE c.code = 'ROMAN_1960';
@@ -798,8 +798,8 @@ JOIN (VALUES
     ('CLASS_II', 'Second Class'),
     ('CLASS_III', 'Third Class'),
     ('VIGIL', 'Vigil'),
-    ('COMM', 'Commemoration'),
-    ('CLASS_IV', 'Fourth Class / Feria')
+    ('CLASS_IV', 'Fourth Class / Feria'),
+    ('COMM', 'Commemoration')
 ) AS x(code, label)
 ON r.code = x.code
 WHERE c.code = 'ROMAN_1960';
@@ -814,8 +814,8 @@ JOIN (VALUES
     ('CLASS_II', 'Classis II'),
     ('CLASS_III', 'Classis III'),
     ('VIGIL', 'Vigilia'),
-    ('COMM', 'Commemoratio'),
-    ('CLASS_IV', 'Classis IV / Feria')
+    ('CLASS_IV', 'Classis IV / Feria'),
+    ('COMM', 'Commemoratio')
 ) AS x(code, label)
 ON r.code = x.code
 WHERE c.code = 'ROMAN_1960';
