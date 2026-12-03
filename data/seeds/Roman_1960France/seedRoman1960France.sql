@@ -26,7 +26,7 @@ BEGIN;
 -- France celebrations from existing feasts
 -- ======
 
-INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, month, day, observance_type, is_optionel, notes)
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, month, day, observance_type, is_optional, notes)
 SELECT f.id, cal.id, r.id, lc.id, 'fixed', x.month, x.day, x.observance_type, x.is_optional, x.notes
 FROM FEASTS f
 JOIN calendars cal ON cal.code = 'ROMAN_1960_FRANCE'

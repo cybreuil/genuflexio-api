@@ -111,17 +111,6 @@ echo "✅ Roman France saint images seeded."
 run_sql "$ROOT_DIR/data/seeds/Roman_France/seedRomanFranceFeastImages.sql"
 echo "✅ Roman France feast cover images seeded."
 
-# Traditionnal
-run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960.sql"
-echo "✅ Roman 1960 seeded."
-
-run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960Seasons.sql"
-echo "✅ Roman 1960 seasons seeded."
-
-run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960Saints.sql"
-echo "✅ Roman 1960 saints seeded."
-
-
 # Spain Calendar seeding
 run_sql "$ROOT_DIR/data/seeds/Roman_Spain/seedRomanSpain.sql"
 echo "✅ Roman Spain seeded."
@@ -199,6 +188,20 @@ echo "✅ Roman Poland saint attributes seeded."
 
 run_sql "$ROOT_DIR/data/seeds/Roman_Poland/seedRomanPolandSaintPatronages.sql"
 echo "✅ Roman Poland saint patronages seeded."
+
+# Traditionnal
+run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960.sql"
+echo "✅ Roman 1960 seeded."
+
+run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960Seasons.sql"
+echo "✅ Roman 1960 seasons seeded."
+
+run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960Saints.sql"
+echo "✅ Roman 1960 saints seeded."
+
+# France Traditional Calendar seeding
+run_sql "$ROOT_DIR/data/seeds/Roman_1960France/seedRoman1960France.sql"
+echo "✅ Roman France 1960 seeded."
 
 #UPDATE Image SIZES IMPORTANT for MANSORY
 run_sql "$ROOT_DIR/data/seeds/updateImageDimensions/updateRomanGeneralImageDimensions.sql"
