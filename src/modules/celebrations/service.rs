@@ -220,15 +220,16 @@ fn roman_1960_fallback_rank_code(
     }
 }
 
+// We hardcode in sql the first week ash + thursday + friday + saturday, so we start next monday
 fn is_roman_1960_lent_or_passion_feria(
     date: NaiveDate,
     year: i32,
     config: LiturgicalConfig,
 ) -> bool {
-    let ash_wednesday = ash_wednesday(year, config);
+    let lent_first_monday = ash_wednesday(year, config) + Duration::days(5);
     let holy_thursday = holy_thursday(year, config);
 
-    date.weekday() != Weekday::Sun && date >= ash_wednesday && date < holy_thursday
+    date.weekday() != Weekday::Sun && date >= lent_first_monday && date < holy_thursday
 }
 
 pub async fn get_celebrations_by_date(

@@ -91,9 +91,13 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
 ('saint-titus-bishop-and-confessor', 'Saint Titus, Bishop and Confessor', 'saint'),
 ('saint-john-of-matha-confessor', 'Saint John of Matha, Confessor', 'saint'),
 ('saint-gabriel-of-our-lady-of-sorrows', 'Saint Gabriel of Our Lady of Sorrows, Confessor', 'saint'),
+('commemoration-of-saint-blaise-bishop-and-martyr', 'Commemoration of Saint Blaise, Bishop and Martyr', 'saint'),
+('commemoration-of-saint-dorothy', 'Commemoration of Saint Dorothy, Virgin and Martyr', 'saint'),
+('commemoration-of-saint-apollonia', 'Commemoration of Saint Apollonia, Virgin and Martyr', 'saint'),
 ('commemoration-of-saint-valentine', 'Commemoration of Saint Valentine, Priest and Martyr', 'saint'),
 ('commemoration-of-saints-faustinus-and-jovita', 'Commemoration of Saints Faustinus and Jovita, Martyrs', 'saint'),
 ('commemoration-of-saint-simeon-bishop-and-martyr', 'Commemoration of Saint Simeon, Bishop and Martyr', 'saint'),
+('commemoration-of-saint-paul', 'Commemoration of Saint Paul, Apostle', 'saint'),
 -- March
 ('the-forty-holy-martyrs-of-sebaste', 'The Forty Holy Martyrs of Sebaste', 'saint'),
 ('saint-gabriel-the-archangel', 'Saint Gabriel the Archangel', 'christological'),
@@ -265,6 +269,9 @@ JOIN (VALUES
 ('commemoration-of-saint-peter-apostle', 'Commemoration of Saint Peter, Apostle'),
 ('commemoration-of-saint-agnes', 'Commemoration of Saint Agnes, Virgin and Martyr'),
 ('purification-of-the-blessed-virgin-mary', 'Purification of the Blessed Virgin Mary'),
+('commemoration-of-saint-blaise-bishop-and-martyr', 'Commemoration of Saint Blaise, Bishop and Martyr'),
+('commemoration-of-saint-dorothy', 'Commemoration of Saint Dorothy, Virgin and Martyr'),
+('commemoration-of-saint-apollonia', 'Commemoration of Saint Apollonia, Virgin and Martyr'),
 ('saint-andrew-corsini-bishop-and-confessor', 'Saint Andrew Corsini, Bishop and Confessor'),
 ('saint-titus-bishop-and-confessor', 'Saint Titus, Bishop and Confessor'),
 ('saint-john-of-matha-confessor', 'Saint John of Matha, Confessor'),
@@ -272,6 +279,7 @@ JOIN (VALUES
 ('commemoration-of-saint-valentine', 'Commemoration of Saint Valentine, Priest and Martyr'),
 ('commemoration-of-saints-faustinus-and-jovita', 'Commemoration of Saints Faustinus and Jovita, Martyrs'),
 ('commemoration-of-saint-simeon-bishop-and-martyr', 'Commemoration of Saint Simeon, Bishop and Martyr'),
+('commemoration-of-saint-paul', 'Commemoration of Saint Paul, Apostle'),
 ('the-forty-holy-martyrs-of-sebaste', 'The Forty Holy Martyrs of Sebaste'),
 ('saint-gabriel-the-archangel', 'Saint Gabriel the Archangel'),
 ('saint-john-capistran-confessor', 'Saint John Capistran, Confessor'),
@@ -435,6 +443,9 @@ JOIN (VALUES
 ('commemoration-of-saint-peter-apostle', 'Commémoration de saint Pierre, apôtre'),
 ('commemoration-of-saint-agnes', 'Commémoration de sainte Agnès, vierge et martyre'),
 ('purification-of-the-blessed-virgin-mary', 'Purification de la Bienheureuse Vierge Marie'),
+('commemoration-of-saint-blaise-bishop-and-martyr', 'Commémoration de saint Blaise, évêque et martyr'),
+('commemoration-of-saint-dorothy', 'Commémoration de sainte Dorothée, vierge et martyre'),
+('commemoration-of-saint-apollonia', 'Commémoration de sainte Apolline, vierge et martyre'),
 ('saint-andrew-corsini-bishop-and-confessor', 'Saint André Corsini, évêque et confesseur'),
 ('saint-titus-bishop-and-confessor', 'Saint Tite, évêque et confesseur'),
 ('saint-john-of-matha-confessor', 'Saint Jean de Matha, confesseur'),
@@ -442,6 +453,7 @@ JOIN (VALUES
 ('commemoration-of-saint-valentine', 'Commémoration de saint Valentin, prêtre et martyr'),
 ('commemoration-of-saints-faustinus-and-jovita', 'Commémoration des saints Faustino et Jovite, martyrs'),
 ('commemoration-of-saint-simeon-bishop-and-martyr', 'Commémoration de saint Siméon, évêque et martyr'),
+('commemoration-of-saint-paul', 'Commémoration de saint Paul, apôtre'),
 ('the-forty-holy-martyrs-of-sebaste', 'Les quarante saints martyrs de Sébaste'),
 ('saint-gabriel-the-archangel', 'Saint Gabriel, archange'),
 ('saint-john-capistran-confessor', 'Saint Jean de Capistran, confesseur'),
@@ -605,6 +617,9 @@ JOIN (VALUES
 ('commemoration-of-saint-peter-apostle', 'Commemoratio Sancti Petri, Apostoli'),
 ('commemoration-of-saint-agnes', 'Commemoratio Sanctae Agnetis, virginis et martyris'),
 ('purification-of-the-blessed-virgin-mary', 'Purificatio Beatae Mariae Virginis'),
+('commemoration-of-saint-blaise-bishop-and-martyr', 'Commemoratio Sancti Blasii, episcopi et martyris'),
+('commemoration-of-saint-dorothy', 'Commemoratio Sanctae Dorotheae, virginis et martyris'),
+('commemoration-of-saint-apollonia', 'Commemoratio Sanctae Apolloniae, virginis et martyris'),
 ('saint-andrew-corsini-bishop-and-confessor', 'Sanctus Andreas Corsinus, episcopus et confessor'),
 ('saint-titus-bishop-and-confessor', 'Sanctus Titus, episcopus et confessor'),
 ('saint-john-of-matha-confessor', 'Sanctus Ioannes de Matha, confessor'),
@@ -612,6 +627,7 @@ JOIN (VALUES
 ('commemoration-of-saint-valentine', 'Commemoratio Sancti Valentini, presbyteri et martyris'),
 ('commemoration-of-saints-faustinus-and-jovita', 'Commemoratio Sanctorum Faustini et Iovitae, martyrum'),
 ('commemoration-of-saint-simeon-bishop-and-martyr', 'Commemoratio Sancti Simeonis, episcopi et martyris'),
+('commemoration-of-saint-paul', 'Commemoratio Sancti Pauli, Apostoli'),
 ('the-forty-holy-martyrs-of-sebaste', 'Sancti Quadraginta Martyres Sebasteni'),
 ('saint-gabriel-the-archangel', 'Sanctus Gabriel Archangelus'),
 ('saint-john-capistran-confessor', 'Sanctus Ioannes Capistranus, confessor'),
@@ -741,12 +757,16 @@ JOIN (VALUES
 ('saint-martina-virgin-and-martyr',                   1, 30, 'CLASS_III', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 -- FEBRUARY
 ('purification-of-the-blessed-virgin-mary',           2,  2, 'CLASS_II',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saint-blaise-bishop-and-martyr',   2,  3, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-andrew-corsini-bishop-and-confessor',         2,  4, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-titus-bishop-and-confessor',                  2,  6, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saint-dorothy',                    2,  6, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-john-of-matha-confessor',                     2,  8, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saint-apollonia',                  2,  9, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saint-valentine',                  2, 14, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saints-faustinus-and-jovita',      2, 15, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saint-simeon-bishop-and-martyr',   2, 18, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saint-paul', 					  2, 22, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-gabriel-of-our-lady-of-sorrows',              2, 27, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- MARCH
 ('the-forty-holy-martyrs-of-sebaste',                 3, 10, 'CLASS_III', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
@@ -885,7 +905,8 @@ JOIN (VALUES
 ('saint-john-bosco-priest',                               1, 31, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- February
 ('saint-ignatius-of-antioch-bishop-and-martyr',           2,  1, 'CLASS_III', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
-('saint-blaise-bishop-and-martyr',                        2,  3, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
+-- Note: we use new com feast
+-- ('saint-blaise-bishop-and-martyr',                        2,  3, 'COMM',      'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-agatha-virgin-and-martyr',                        2,  5, 'CLASS_III', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-romuald-abbot',                                   2,  7, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-scholastica-virgin',                              2, 10, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
@@ -1484,6 +1505,23 @@ JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = 'COMM'
 LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
 WHERE f.slug = 'the-seven-sorrows-of-the-blessed-virgin-mary'
+ON CONFLICT (feast_id, calendar_id) DO NOTHING;
+
+-- Ash wednesday(class I) + thursday + friday + saturday after ash (class III)
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
+SELECT f.id, tcal.id, r.id, lc.id, 'movable', 'ASH_WEDNESDAY', x.movable_offset_days, 'normal', FALSE, 'Wikipedia 1960 movable'
+FROM feasts f
+JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
+JOIN (
+	VALUES
+		('ash-wednesday', 0, 'CLASS_I', 'PURPLE'),
+		('thursday-after-ash-wednesday', 1, 'CLASS_III', 'PURPLE'),
+		('friday-after-ash-wednesday', 2, 'CLASS_III', 'PURPLE'),
+		('saturday-after-ash-wednesday', 3, 'CLASS_III', 'PURPLE')
+	) AS x(slug, movable_offset_days, rank_code, color_code)
+	ON f.slug = x.slug
+JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = x.rank_code
+LEFT JOIN liturgical_colors lc ON lc.code = x.color_code
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
 COMMIT;

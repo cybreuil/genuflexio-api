@@ -4,3 +4,6 @@ need this logic for february long
 In leap year the month of February is of 29 days, and the feast of St. Matthias is celebrated on the 25th day and the feast of St. Gabriel of Our Lady of Sorrows on the 28th day of February, and twice is said Sixth Kalends, that is on the 24th and 25th; and the dominical letter, which was taken up in the month of January, is changed to the preceding; that, if in January, the dominical letter was A, it is changed to the preceding, which is G, etc.; and the letter F is kept twice, on the 24th and 25th.[7]
 
 need double check on all french additions for traditionnal calendar
+
+need first lent week prercedence order fixed
+need double check on saint of the day last line if different cleebrations
