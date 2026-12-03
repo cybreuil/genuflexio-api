@@ -38,7 +38,7 @@ pub enum MovableBase {
     // Specific for 1960
     SeptuagesimaSunday,
     PassionSunday,
-    SundayBetweenChristmasOctaveAndEpiphany,
+    MostHolyNameOfJesus1960, // Sunday between Jan 2 and Jan 5, or Jan 2 if no Sunday in that interval
     ChristTheKing,
     CorpusChristi,
     ThirdSundayOfSeptember,
@@ -72,9 +72,7 @@ impl TryFrom<&str> for MovableBase {
             "IMMACULATE_CONCEPTION" => Ok(Self::ImmaculateConception),
             "SEPTUAGESIMA_SUNDAY" => Ok(Self::SeptuagesimaSunday),
             "PASSION_SUNDAY" => Ok(Self::PassionSunday),
-            "SUNDAY_BETWEEN_CHRISTMAS_OCTAVE_AND_EPIPHANY" => {
-                Ok(Self::SundayBetweenChristmasOctaveAndEpiphany)
-            }
+            "MOST_HOLY_NAME_OF_JESUS_1960" => Ok(Self::MostHolyNameOfJesus1960),
             "CHRIST_THE_KING" => Ok(Self::ChristTheKing),
             "ThirdSundayOfSeptember" => Ok(Self::ThirdSundayOfSeptember),
             _ => Err(()),
@@ -454,16 +452,15 @@ pub fn third_sunday_of_september(year: i32) -> NaiveDate {
 
     date
 }
-/// Returns the Sunday between the Christmas Octave and Epiphany.
-/// Used by the traditional Roman Calendar (1960 rubrics / 1962 Missal)
-/// for the feast of the Most Holy Name of Jesus.
-///
-/// If there is no Sunday between December 26 and January 5,
-/// January 2 is used.
-pub fn sunday_between_christmas_octave_and_epiphany(year: i32) -> NaiveDate {
-    let mut date = NaiveDate::from_ymd_opt(year, 12, 26).unwrap();
 
-    let end = NaiveDate::from_ymd_opt(year + 1, 1, 5).unwrap();
+/// Returns the Sunday between January 2 and January 5
+/// for the traditional Roman Calendar (1960 rubrics / 1962 Missal).
+///
+/// If there is no Sunday in that interval, January 2 is used.
+pub fn most_holy_name_of_jesus_1960(year: i32) -> NaiveDate {
+    let mut date = NaiveDate::from_ymd_opt(year, 1, 2).unwrap();
+
+    let end = NaiveDate::from_ymd_opt(year, 1, 5).unwrap();
 
     while date <= end {
         if date.weekday() == Weekday::Sun {
@@ -473,7 +470,7 @@ pub fn sunday_between_christmas_octave_and_epiphany(year: i32) -> NaiveDate {
         date += Duration::days(1);
     }
 
-    NaiveDate::from_ymd_opt(year + 1, 1, 2).unwrap()
+    NaiveDate::from_ymd_opt(year, 1, 2).unwrap()
 }
 
 // We now use calculator for week number so we can use it in feria
@@ -790,10 +787,9 @@ pub fn resolve_movable_date(
         MovableBase::ImmaculateConception => offset(immaculate_conception(year), offset_days),
         MovableBase::SeptuagesimaSunday => offset(septuagesima_sunday(year, config), offset_days),
         MovableBase::PassionSunday => offset(passion_sunday(year, config), offset_days),
-        MovableBase::SundayBetweenChristmasOctaveAndEpiphany => offset(
-            sunday_between_christmas_octave_and_epiphany(year),
-            offset_days,
-        ),
+        MovableBase::MostHolyNameOfJesus1960 => {
+            offset(most_holy_name_of_jesus_1960(year), offset_days)
+        }
         MovableBase::ChristTheKing => offset(christ_the_king(year, config), offset_days),
         MovableBase::CorpusChristi => offset(corpus_christi(year, config), offset_days),
         MovableBase::ThirdSundayOfSeptember => offset(third_sunday_of_september(year), offset_days),
