@@ -7,3 +7,20 @@ need double check on all french additions for traditionnal calendar
 
 need first lent week prercedence order fixed
 need double check on saint of the day last line if different cleebrations
+
+need double check name of feast doesn't change when i change language
+
+Non, l'Annonciation n'est pas supprimée : elle est transférée.
+
+Dans le calendrier romain de 1960, c'est une fête de Ire classe. Lorsqu'elle tombe pendant la Semaine sainte ou dans l'octave de Pâques, elle est reportée au lundi après le dimanche in albis (dimanche de Quasimodo, aujourd'hui appelé dimanche de la Divine Miséricorde).
+C'est précisément la règle du n° 96 a du Code des rubriques de 1960.
+isidore.co
++1
+Exemple concret : 25 mars 2027
+En 2027 :
+25 mars : Jeudi saint.
+28 mars : Pâques.
+4 avril : dimanche in albis (Quasimodo).
+5 avril : Annonciation transférée.
+
+Need in albis

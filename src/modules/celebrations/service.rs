@@ -183,7 +183,7 @@ fn roman_1960_feria_rank_code(
     if (date >= first_advent && date < NaiveDate::from_ymd_opt(year, 12, 17).unwrap())
         || (date >= ash_wednesday && date < holy_thursday)
     {
-        return "CLASS_III";
+        return "CLASS_III_FERIA";
     }
 
     "CLASS_IV"

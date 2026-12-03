@@ -765,10 +765,11 @@ FROM calendars c
 CROSS JOIN (VALUES
     ('CLASS_I', 1),
     ('CLASS_II', 2),
-    ('CLASS_III', 3),
-    ('VIGIL', 4),
-    ('CLASS_IV', 5),
-    ('COMM', 6)
+    ('CLASS_III_FERIA', 3),
+    ('CLASS_III', 4),
+    ('VIGIL', 5),
+    ('CLASS_IV', 6),
+    ('COMM', 7)
 ) AS x(code, precedence)
 WHERE c.code = 'ROMAN_1960';
 
@@ -780,6 +781,7 @@ JOIN calendars c ON c.id = r.calendar_id
 JOIN (VALUES
     ('CLASS_I', 'Ire classe'),
     ('CLASS_II', 'IIe classe'),
+    ('CLASS_III_FERIA', 'IIIe classe / férie'),
     ('CLASS_III', 'IIIe classe'),
     ('VIGIL', 'Vigile'),
     ('CLASS_IV', 'IVe classe / férie'),
@@ -796,6 +798,7 @@ JOIN calendars c ON c.id = r.calendar_id
 JOIN (VALUES
     ('CLASS_I', 'First Class'),
     ('CLASS_II', 'Second Class'),
+    ('CLASS_III_FERIA', 'Third Class / Feria'),
     ('CLASS_III', 'Third Class'),
     ('VIGIL', 'Vigil'),
     ('CLASS_IV', 'Fourth Class / Feria'),
@@ -812,6 +815,7 @@ JOIN calendars c ON c.id = r.calendar_id
 JOIN (VALUES
     ('CLASS_I', 'Classis I'),
     ('CLASS_II', 'Classis II'),
+    ('CLASS_III_FERIA', 'Classis III / Feria'),
     ('CLASS_III', 'Classis III'),
     ('VIGIL', 'Vigilia'),
     ('CLASS_IV', 'Classis IV / Feria'),

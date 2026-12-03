@@ -451,7 +451,7 @@ JOIN (VALUES
 ('saint-john-of-matha-confessor', 'Saint Jean de Matha, confesseur'),
 ('saint-gabriel-of-our-lady-of-sorrows', 'Saint Gabriel de Notre-Dame des Douleurs, confesseur'),
 ('commemoration-of-saint-valentine', 'Commémoration de saint Valentin, prêtre et martyr'),
-('commemoration-of-saints-faustinus-and-jovita', 'Commémoration des saints Faustino et Jovite, martyrs'),
+('commemoration-of-saints-faustinus-and-jovita', 'Commémoration des saints Faustin et Jovite, martyrs'),
 ('commemoration-of-saint-simeon-bishop-and-martyr', 'Commémoration de saint Siméon, évêque et martyr'),
 ('commemoration-of-saint-paul', 'Commémoration de saint Paul, apôtre'),
 ('the-forty-holy-martyrs-of-sebaste', 'Les quarante saints martyrs de Sébaste'),
@@ -1122,89 +1122,6 @@ JOIN liturgical_colors lc
 
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
--- =====================================================
--- EASTER OCTAVE
--- CLASS I - WHITE
--- =====================================================
-
-INSERT INTO celebrations (
-    feast_id,
-    calendar_id,
-    rank_id,
-    color_id,
-    date_kind,
-    movable_base,
-    movable_offset_days,
-    observance_type,
-    is_optional,
-    notes
-)
-SELECT
-    f.id,
-    cal.id,
-    r.id,
-    lc.id,
-    x.date_kind,
-    x.movable_base,
-    x.movable_offset_days,
-    x.observance_type,
-    FALSE,
-    x.notes
-FROM feasts f
-JOIN calendars cal
-    ON cal.code = 'ROMAN_1960'
-JOIN (
-    VALUES
-    ('monday-in-the-octave-of-easter',
-        'movable', 'EASTER_SUNDAY', 1,
-        'CLASS_I', 'WHITE', 'octave',
-        'Wikipedia 1960'),
-
-    ('tuesday-in-the-octave-of-easter',
-        'movable', 'EASTER_SUNDAY', 2,
-        'CLASS_I', 'WHITE', 'octave',
-        'Wikipedia 1960'),
-
-    ('wednesday-in-the-octave-of-easter',
-        'movable', 'EASTER_SUNDAY', 3,
-        'CLASS_I', 'WHITE', 'octave',
-        'Wikipedia 1960'),
-
-    ('thursday-in-the-octave-of-easter',
-        'movable', 'EASTER_SUNDAY', 4,
-        'CLASS_I', 'WHITE', 'octave',
-        'Wikipedia 1960'),
-
-    ('friday-in-the-octave-of-easter',
-        'movable', 'EASTER_SUNDAY', 5,
-        'CLASS_I', 'WHITE', 'octave',
-        'Wikipedia 1960'),
-
-    ('saturday-in-the-octave-of-easter',
-        'movable', 'EASTER_SUNDAY', 6,
-        'CLASS_I', 'WHITE', 'octave',
-        'Wikipedia 1960')
-
-) AS x(
-    slug,
-    date_kind,
-    movable_base,
-    movable_offset_days,
-    rank_code,
-    color_code,
-    observance_type,
-    notes
-)
-    ON f.slug = x.slug
-
-JOIN liturgical_ranks r
-    ON r.calendar_id = cal.id
-    AND r.code = x.rank_code
-
-JOIN liturgical_colors lc
-    ON lc.code = x.color_code
-ON CONFLICT (feast_id, calendar_id) DO NOTHING;
-
 -- =========================================================
 -- MOVABLE VIGILS - ROMAN 1960
 -- =========================================================
@@ -1515,9 +1432,49 @@ JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
 JOIN (
 	VALUES
 		('ash-wednesday', 0, 'CLASS_I', 'PURPLE'),
-		('thursday-after-ash-wednesday', 1, 'CLASS_III', 'PURPLE'),
-		('friday-after-ash-wednesday', 2, 'CLASS_III', 'PURPLE'),
-		('saturday-after-ash-wednesday', 3, 'CLASS_III', 'PURPLE')
+		('thursday-after-ash-wednesday', 1, 'CLASS_III_FERIA', 'PURPLE'),
+		('friday-after-ash-wednesday', 2, 'CLASS_III_FERIA', 'PURPLE'),
+		('saturday-after-ash-wednesday', 3, 'CLASS_III_FERIA', 'PURPLE')
+	) AS x(slug, movable_offset_days, rank_code, color_code)
+	ON f.slug = x.slug
+JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = x.rank_code
+LEFT JOIN liturgical_colors lc ON lc.code = x.color_code
+ON CONFLICT (feast_id, calendar_id) DO NOTHING;
+
+-- Holy Week
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
+SELECT f.id, tcal.id, r.id, lc.id, 'movable', 'EASTER_SUNDAY', x.movable_offset_days, 'normal', FALSE, 'Wikipedia 1960 movable'
+FROM feasts f
+JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
+JOIN (
+	VALUES
+		('palm-sunday-of-the-passion-of-the-lord', -7, 'CLASS_I', 'RED'),
+		('monday-of-holy-week', -6, 'CLASS_I', 'PURPLE'),
+		('tuesday-of-holy-week', -5, 'CLASS_I', 'PURPLE'),
+		('wednesday-of-holy-week', -4, 'CLASS_I', 'PURPLE'),
+		('holy-thursday-evening-mass-of-the-lords-supper', -3, 'CLASS_I', 'WHITE'),
+		('friday-of-the-passion-of-the-lord', -2, 'CLASS_I', 'BLACK'),
+		('holy-saturday', -1, 'CLASS_I', 'PURPLE')
+	) AS x(slug, movable_offset_days, rank_code, color_code)
+	ON f.slug = x.slug
+JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = x.rank_code
+LEFT JOIN liturgical_colors lc ON lc.code = x.color_code
+ON CONFLICT (feast_id, calendar_id) DO NOTHING;
+
+-- Easter Octave
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
+SELECT f.id, tcal.id, r.id, lc.id, 'movable', 'EASTER_SUNDAY', x.movable_offset_days, 'octave', FALSE, 'Wikipedia 1960 movable'
+FROM feasts f
+JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
+JOIN (
+	VALUES
+		('easter-sunday-of-the-resurrection-of-the-lord', 0, 'CLASS_I', 'WHITE'),
+		('monday-in-the-octave-of-easter', 1, 'CLASS_I', 'WHITE'),
+		('tuesday-in-the-octave-of-easter', 2, 'CLASS_I', 'WHITE'),
+		('wednesday-in-the-octave-of-easter', 3, 'CLASS_I', 'WHITE'),
+		('thursday-in-the-octave-of-easter', 4, 'CLASS_I', 'WHITE'),
+		('friday-in-the-octave-of-easter', 5, 'CLASS_I', 'WHITE'),
+		('saturday-in-the-octave-of-easter', 6, 'CLASS_I', 'WHITE')
 	) AS x(slug, movable_offset_days, rank_code, color_code)
 	ON f.slug = x.slug
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = x.rank_code
