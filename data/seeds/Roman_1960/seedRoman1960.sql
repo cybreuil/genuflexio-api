@@ -927,7 +927,6 @@ JOIN (VALUES
 ('saint-cyril-of-jerusalem-bishop-and-doctor-of-the-church', 3, 18, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-joseph-spouse-of-the-blessed-virgin-mary',        3, 19, 'CLASS_I',   'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-benedict-abbot',                                  3, 21, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('the-annunciation-of-the-lord',                          3, 25, 'CLASS_I',   'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-john-damascene-priest-and-doctor-of-the-church',  3, 27, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- April
 ('saint-francis-of-paola-hermit',                         4,  2, 'CLASS_III', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
@@ -1479,6 +1478,20 @@ JOIN (
 	ON f.slug = x.slug
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = x.rank_code
 LEFT JOIN liturgical_colors lc ON lc.code = x.color_code
+ON CONFLICT (feast_id, calendar_id) DO NOTHING;
+
+-- ANNUNCIATION OF THE LORD: 25 March (class I) or monday after easter octave if 25 March falls during easter octave
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
+SELECT f.id, tcal.id, r.id, lc.id, 'movable', 'ANNUNCIATION', x.movable_offset_days, 'normal', FALSE, 'Wikipedia 1960 movable'
+FROM feasts f
+JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
+JOIN (
+	VALUES
+		('the-annunciation-of-the-lord', 0)
+	) AS x(slug, movable_offset_days)
+	ON f.slug = x.slug
+JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = 'CLASS_I'
+LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
 COMMIT;
