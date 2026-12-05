@@ -1508,4 +1508,18 @@ LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
 WHERE f.slug = 'in-albis-sunday'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
+-- Various
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
+SELECT f.id, c.id, r.id, lc.id, 'movable', x.movable_base, x.movable_offset_days, 'normal', FALSE, 'Roman General Calendar'
+FROM feasts f
+JOIN calendars c ON c.code = 'ROMAN_1960'
+JOIN (VALUES
+('the-most-holy-trinity', 'PENTECOST', 7, 'CLASS_I', 'WHITE'),
+('the-most-sacred-heart-of-jesus', 'PENTECOST', 19, 'CLASS_I', 'WHITE')
+) AS x(slug, movable_base, movable_offset_days, rank_code, color_code)
+ON f.slug = x.slug
+JOIN liturgical_ranks r ON r.calendar_id = c.id AND r.code = x.rank_code
+LEFT JOIN liturgical_colors lc ON lc.code = x.color_code
+ON CONFLICT (feast_id, calendar_id) DO NOTHING;
+
 COMMIT;

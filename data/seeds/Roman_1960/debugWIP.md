@@ -67,3 +67,62 @@ officium.georgius.net
 +1
 
 Attention à une subtilité : une férie de IIIe classe de Carême peut donc empêcher une fête de IIIe classe, mais une férie de IIIe classe d'Avent ne l'empêche pas.
+
+---
+
+report dimanches ordinaires 2. Comment fonctionne le report ?
+
+Voici exactement ce que prévoit la rubrique 18 :
+
+Nombre de dimanches après la Pentecôte
+
+Dimanches reportés
+
+25
+
+VI après l'Épiphanie → XXIV
+
+26
+
+V après l'Épiphanie → XXIV ; VI → XXV
+
+27
+
+IV → XXIV ; V → XXV ; VI → XXVI
+
+28
+
+III → XXIV ; IV → XXV ; V → XXVI ; VI → XXVII
+
+La règle essentielle est que le véritable XXIVe dimanche après la Pentecôte est toujours placé en dernier, même si cela le conduit à être célébré après le XXIVe, XXVe, XXVIe ou XXVIIe dimanche dans l'ordre chronologique.
+isidore.co
++1 3. Exemple concret
+
+Imaginons une année où il faut reporter trois dimanches après l'Épiphanie.
+
+Après le XXIIIe dimanche après la Pentecôte, on aura :
+
+    XXIVe dimanche après la Pentecôte — propre du IVe dimanche après l'Épiphanie.
+
+    XXVe dimanche après la Pentecôte — propre du Ve dimanche après l'Épiphanie.
+
+    XXVIe dimanche après la Pentecôte — propre du VIe dimanche après l'Épiphanie.
+
+    XXIVe dimanche après la Pentecôte — propre de ce dimanche.
+
+Attention : les trois premiers conservent leurs propres lectures et oraisons, mais les antiennes de l'introït, de l'offertoire et de la communion, ainsi que le graduel et l'alleluia, sont empruntés au XXIIIe dimanche après la Pentecôte. C'est la rubrique 298 du Missel de 1960.
+isidore.co 4. Et si un dimanche est empêché par une fête ?
+
+Il existe une autre règle importante.
+
+La rubrique 14 précise :
+
+    The office and Mass of an impeded Sunday are neither anticipated nor resumed.
+
+Autrement dit, lorsqu'un dimanche est empêché, on ne reporte pas automatiquement sa messe au lendemain et on ne reprend pas son office ultérieurement.
+
+Il faut donc distinguer :
+
+    Le transfert prévu par la rubrique 18 : les dimanches après l'Épiphanie empêchés par la Septuagésime.
+
+    L'empêchement ordinaire d'un dimanche : le dimanche cède éventuellement sa place selon les règles de préséance, sans être reporté.
