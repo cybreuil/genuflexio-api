@@ -24,3 +24,46 @@ En 2027 :
 5 avril : Annonciation transférée.
 
 Need in albis
+
+added info :
+Type de férie
+
+Effet sur les fêtes
+
+Si la férie est empêchée
+
+Ire classe
+
+Prime toutes les fêtes
+
+Pas de commémoraison ordinaire
+
+IIe classe
+
+Prime certaines fêtes particulières de IIe classe
+
+Elle est commémorée
+
+IIIe classe de Carême et Passion
+
+Prime les fêtes de IIIe classe
+
+Elle est commémorée
+
+IIIe classe d'Avent
+
+Cède devant les fêtes de IIIe classe
+
+Elle est commémorée
+
+IVe classe
+
+Cède devant les célébrations supérieures
+
+Jamais commémorée
+
+Source : rubriques 23 à 26 de Divinum Officium.
+officium.georgius.net
++1
+
+Attention à une subtilité : une férie de IIIe classe de Carême peut donc empêcher une fête de IIIe classe, mais une férie de IIIe classe d'Avent ne l'empêche pas.

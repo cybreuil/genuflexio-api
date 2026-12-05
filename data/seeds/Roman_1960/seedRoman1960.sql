@@ -15,6 +15,7 @@ BEGIN;
 INSERT INTO feasts (slug, default_name, feast_type) VALUES
 -- Extra
 ('saturday-of-the-virgin', 'Saturday of the Blessed Virgin Mary', 'marian'),
+('in-albis-sunday', 'In Albis Sunday', 'liturgical'),
 -- quatre temps
 ('ember-wednesday-of-advent', 'Ember Wednesday in Advent', 'liturgical'),
 ('ember-friday-of-advent', 'Ember Friday in Advent', 'liturgical'),
@@ -212,6 +213,7 @@ FROM feasts f
 JOIN (VALUES
 -- Extra
 ('saturday-of-the-virgin', 'Saturday of the Blessed Virgin Mary'),
+('in-albis-sunday', 'In Albis Sunday'),
 -- Quatre temps
 -- Ember Days of Advent
 ('ember-wednesday-of-advent', 'Ember Wednesday in Advent'),
@@ -386,6 +388,7 @@ FROM feasts f
 JOIN (VALUES
 --extra
 ('saturday-of-the-virgin', 'Samedi de la Sainte Vierge Marie'),
+('in-albis-sunday', 'Dimanche in Albis'),
 
 -- Quatre-Temps de l'Avent
 ('ember-wednesday-of-advent', 'Mercredi des Quatre-Temps de l’Avent'),
@@ -560,6 +563,7 @@ FROM feasts f
 JOIN (VALUES
 --extra
 ('saturday-of-the-virgin', 'Sabbato Sanctae Virginis Mariae'),
+('in-albis-sunday', 'Dominica in Albis'),
 
 -- Quattuor Tempora Adventus
 ('ember-wednesday-of-advent', 'Feria quarta Quattuor Temporum Adventus'),
@@ -1492,6 +1496,16 @@ JOIN (
 	ON f.slug = x.slug
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = 'CLASS_I'
 LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
+ON CONFLICT (feast_id, calendar_id) DO NOTHING;
+
+--- In Albis Sunday: 2nd Sunday after Easter (class II)
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
+SELECT f.id, tcal.id, r.id, lc.id, 'movable', 'DIVINE_MERCY_SUNDAY', 0, 'normal', FALSE, 'Wikipedia 1960 movable'
+FROM feasts f
+JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
+JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = 'CLASS_I'
+LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
+WHERE f.slug = 'in-albis-sunday'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
 COMMIT;

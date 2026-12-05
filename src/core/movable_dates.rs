@@ -219,6 +219,7 @@ pub fn palm_sunday(year: i32, config: LiturgicalConfig) -> NaiveDate {
 
 /// Returns the date of Divine Mercy Sunday for the given year.
 /// Divine Mercy Sunday is the Sunday after Easter Sunday, which is 7 days after Easter.
+/// In Traditional Roman Calendar (1960 rubrics / 1962 Missal), this is the Sunday in Albis, which is also 7 days after Easter.
 pub fn divine_mercy_sunday(year: i32, config: LiturgicalConfig) -> NaiveDate {
     offset(easter_sunday(year, config), 7)
 }
