@@ -148,10 +148,12 @@ fn has_principal_celebration(celebrations: &[CelebrationWithSaints]) -> bool {
         .any(|c| c.rank_code.as_deref() != Some("COMM"))
 }
 
+// Precedence 9 is for vigil 2class,
+// if we change ranks we need to tweak this !
 fn has_class_i_or_ii(celebrations: &[CelebrationWithSaints]) -> bool {
     celebrations
         .iter()
-        .any(|c| matches!(c.rank_precedence, Some(precedence) if precedence <= 2))
+        .any(|c| matches!(c.rank_precedence, Some(precedence) if precedence <= 9))
 }
 
 fn roman_1960_feria_rank_code(
@@ -371,8 +373,10 @@ pub async fn get_celebrations_by_date(
 
             let week_number = week_number_roman_1960(date, year, config);
 
-            let feria_info = feria::build_feria_info(
+            let feria_info = feria::build_feria_info_1960(
                 date,
+                year,
+                config,
                 lang,
                 liturgical_season.as_ref().and_then(|s| s.label.as_deref()),
                 week_number,

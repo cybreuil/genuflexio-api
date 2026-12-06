@@ -51,9 +51,7 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
  'Thursday in the Octave of Pentecost',
  'liturgical'),
 
-('saturday-in-the-octave-of-pentecost',
- 'Saturday in the Octave of Pentecost',
- 'liturgical'),
+
 
 -- Vigil of Ascension
 ('vigil-of-the-ascension',
@@ -244,7 +242,6 @@ JOIN (VALUES
 ('monday-in-the-octave-of-pentecost', 'Monday in the Octave of Pentecost'),
 ('tuesday-in-the-octave-of-pentecost', 'Tuesday in the Octave of Pentecost'),
 ('thursday-in-the-octave-of-pentecost', 'Thursday in the Octave of Pentecost'),
-('saturday-in-the-octave-of-pentecost', 'Saturday in the Octave of Pentecost'),
 
 -- Vigils
 ('vigil-of-the-ascension', 'Vigil of the Ascension'),
@@ -419,7 +416,6 @@ JOIN (VALUES
 ('monday-in-the-octave-of-pentecost', 'Lundi dans l’octave de la Pentecôte'),
 ('tuesday-in-the-octave-of-pentecost', 'Mardi dans l’octave de la Pentecôte'),
 ('thursday-in-the-octave-of-pentecost', 'Jeudi dans l’octave de la Pentecôte'),
-('saturday-in-the-octave-of-pentecost', 'Samedi dans l’octave de la Pentecôte'),
 
 -- Vigiles
 ('vigil-of-the-ascension', 'Vigile de l’Ascension'),
@@ -594,7 +590,6 @@ JOIN (VALUES
 ('monday-in-the-octave-of-pentecost', 'Feria II infra Octavam Pentecostes'),
 ('tuesday-in-the-octave-of-pentecost', 'Feria III infra Octavam Pentecostes'),
 ('thursday-in-the-octave-of-pentecost', 'Feria V infra Octavam Pentecostes'),
-('saturday-in-the-octave-of-pentecost', 'Sabbato infra Octavam Pentecostes'),
 
 -- Vigiliae
 ('vigil-of-the-ascension', 'In Vigilia Ascensionis Domini'),
@@ -935,7 +930,6 @@ JOIN (VALUES
 ('saint-francis-of-paola-hermit',                         4,  2, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-isidore-bishop-and-doctor-of-the-church',         4,  4, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-vincent-ferrer-priest',                           4,  5, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('saint-stanislaus-bishop-and-martyr',                    4,  7, 'CLASS_III_FEAST_UNIVERSAL', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-leo-the-great-pope-and-doctor-of-the-church',     4, 11, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-justin-martyr',                                   4, 14, 'CLASS_III_FEAST_UNIVERSAL', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-anselm-bishop-and-doctor-of-the-church',          4, 21, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
@@ -948,11 +942,12 @@ JOIN (VALUES
 ('saint-louis-grignon-de-montfort-priest',                4, 28, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-catherine-of-siena-virgin-and-doctor-of-the-church', 4, 30, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- May
-('saint-pius-v-pope',                                     5,  5, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('saint-john-baptist-de-la-salle-priest',                 5, 15, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-athanasius-bishop-and-doctor-of-the-church',      5,  2, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('saint-pius-v-pope',                                     5,  5, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('saint-stanislaus-bishop-and-martyr',                    5,  7, 'CLASS_III_FEAST_UNIVERSAL', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saints-philip-and-james-apostles',                      5, 11, 'CLASS_II_FEAST_UNIVERSAL',  'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-robert-bellarmine-bishop-and-doctor-of-the-church', 5, 13, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('saint-john-baptist-de-la-salle-priest',                 5, 15, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-bernardine-of-siena-priest',                      5, 20, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-gregory-vii-pope',                                5, 25, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-bede-the-venerable-priest-and-doctor-of-the-church', 5, 27, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
@@ -1112,8 +1107,7 @@ JOIN (
     VALUES
     ('monday-in-the-octave-of-pentecost', 1),
     ('tuesday-in-the-octave-of-pentecost', 2),
-    ('thursday-in-the-octave-of-pentecost', 4),
-    ('saturday-in-the-octave-of-pentecost', 6)
+    ('thursday-in-the-octave-of-pentecost', 4)
 ) AS x(slug, movable_offset_days)
     ON f.slug = x.slug
 JOIN liturgical_ranks r
@@ -1436,7 +1430,11 @@ JOIN (
 		('ash-wednesday', 0, 'CLASS_I_FERIA', 'PURPLE'),
 		('thursday-after-ash-wednesday', 1, 'CLASS_III_FERIA_LENT', 'PURPLE'),
 		('friday-after-ash-wednesday', 2, 'CLASS_III_FERIA_LENT', 'PURPLE'),
-		('saturday-after-ash-wednesday', 3, 'CLASS_III_FERIA_LENT', 'PURPLE')
+		('saturday-after-ash-wednesday', 3, 'CLASS_III_FERIA_LENT', 'PURPLE'),
+		('first-sunday-of-lent', 4, 'CLASS_I_SUNDAY', 'PURPLE'),
+		('second-sunday-of-lent', 11, 'CLASS_I_SUNDAY', 'PURPLE'),
+		('third-sunday-of-lent', 18, 'CLASS_I_SUNDAY', 'PURPLE'),
+		('fourth-sunday-of-lent', 25, 'CLASS_I_SUNDAY', 'PURPLE')
 	) AS x(slug, movable_offset_days, rank_code, color_code)
 	ON f.slug = x.slug
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = x.rank_code
@@ -1507,18 +1505,25 @@ LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
 WHERE f.slug = 'in-albis-sunday'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
+-- LENT Sundays
+
+
 -- Various
 INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
 SELECT f.id, c.id, r.id, lc.id, 'movable', x.movable_base, x.movable_offset_days, 'normal', FALSE, 'Roman General Calendar'
 FROM feasts f
 JOIN calendars c ON c.code = 'ROMAN_1960'
 JOIN (VALUES
+('pentecost-sunday', 'PENTECOST', 0, 'CLASS_I_SUNDAY', 'RED'),
 ('the-most-holy-trinity', 'PENTECOST', 7, 'CLASS_I_FEAST', 'WHITE'),
-('the-most-sacred-heart-of-jesus', 'PENTECOST', 19, 'CLASS_I_FEAST', 'WHITE')
+('the-most-sacred-heart-of-jesus', 'PENTECOST', 19, 'CLASS_I_FEAST', 'WHITE'),
+('the-ascension-of-the-lord', 'EASTER_SUNDAY', 39, 'CLASS_I_FEAST', 'WHITE')
 ) AS x(slug, movable_base, movable_offset_days, rank_code, color_code)
 ON f.slug = x.slug
 JOIN liturgical_ranks r ON r.calendar_id = c.id AND r.code = x.rank_code
 LEFT JOIN liturgical_colors lc ON lc.code = x.color_code
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
+
+
 
 COMMIT;

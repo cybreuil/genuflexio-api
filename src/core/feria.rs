@@ -1,8 +1,43 @@
-use chrono::{Datelike, NaiveDate, Weekday};
+use crate::core::movable_dates::{
+    easter_sunday, palm_sunday, passion_sunday, pentecost, LiturgicalConfig,
+};
+use chrono::{Datelike, Duration, NaiveDate, Weekday};
 
 #[derive(Debug, Clone)]
 pub struct FeriaInfo {
     pub label: String,
+}
+
+// 1960 Specific
+pub fn build_feria_info_1960(
+    date: NaiveDate,
+    year: i32,
+    config: LiturgicalConfig,
+    language_code: &str,
+    season_label: Option<&str>,
+    week_number: Option<u32>,
+) -> FeriaInfo {
+    let easter = easter_sunday(year, config);
+    let ascension = easter + Duration::days(39);
+
+    // Passion week: no number, season label only
+    if date >= passion_sunday(year, config) && date < palm_sunday(year, config) {
+        return build_feria_info(date, language_code, season_label, None);
+    }
+
+    // Sundays/weeks after Easter (Dominica in Albis = 1) until Ascension (Ascension = Easter + 39, always Thursday in 1960)
+    if date >= easter + Duration::days(7) && date < ascension {
+        if let Some(n) = week_number {
+            return build_post_easter_info(date, language_code, n);
+        }
+    }
+    // After Ascension (Ascension = Easter + 39, always Thursday in 1960)
+    if date > ascension && date < pentecost(year, config) {
+        let after_sunday = date >= ascension + Duration::days(3);
+        return build_post_ascension_info(date, language_code, after_sunday);
+    }
+
+    build_feria_info(date, language_code, season_label, week_number)
 }
 
 pub fn build_feria_info(
@@ -230,4 +265,120 @@ fn build_label(
             }
         }
     }
+}
+
+/// 1960: Sundays/weeks counted "after Easter" (Dominica in Albis = 1).
+fn build_post_easter_info(date: NaiveDate, language_code: &str, n: u32) -> FeriaInfo {
+    let is_sunday = date.weekday() == Weekday::Sun;
+
+    let label = match language_code {
+        "fr" => {
+            if is_sunday {
+                format!("{} dimanche après Pâques", ordinal_fr(n))
+            } else {
+                let weekday = match date.weekday() {
+                    Weekday::Mon => "Lundi",
+                    Weekday::Tue => "Mardi",
+                    Weekday::Wed => "Mercredi",
+                    Weekday::Thu => "Jeudi",
+                    Weekday::Fri => "Vendredi",
+                    Weekday::Sat => "Samedi",
+                    Weekday::Sun => unreachable!(),
+                };
+                format!("{} de la {} semaine après Pâques", weekday, ordinal_fr(n))
+            }
+        }
+        "la" => {
+            if is_sunday {
+                format!("Dominica {} post Pascha", roman(n))
+            } else {
+                format!(
+                    "{} infra Hebdomadam {} post Pascha",
+                    weekday_latin(date),
+                    roman(n)
+                )
+            }
+        }
+        _ => {
+            if is_sunday {
+                format!("{} Sunday after Easter", ordinal_en(n))
+            } else {
+                let weekday = match date.weekday() {
+                    Weekday::Mon => "Monday",
+                    Weekday::Tue => "Tuesday",
+                    Weekday::Wed => "Wednesday",
+                    Weekday::Thu => "Thursday",
+                    Weekday::Fri => "Friday",
+                    Weekday::Sat => "Saturday",
+                    Weekday::Sun => unreachable!(),
+                };
+                format!("{} of the {} Week after Easter", weekday, ordinal_en(n))
+            }
+        }
+    };
+
+    FeriaInfo { label }
+}
+/// 1960: days after Ascension until Pentecost vigil.
+fn build_post_ascension_info(
+    date: NaiveDate,
+    language_code: &str,
+    after_sunday: bool,
+) -> FeriaInfo {
+    let is_sunday = date.weekday() == Weekday::Sun;
+
+    let label = match language_code {
+        "fr" => {
+            if is_sunday {
+                "Dimanche après l'Ascension".to_string()
+            } else {
+                let weekday = match date.weekday() {
+                    Weekday::Mon => "Lundi",
+                    Weekday::Tue => "Mardi",
+                    Weekday::Wed => "Mercredi",
+                    Weekday::Thu => "Jeudi",
+                    Weekday::Fri => "Vendredi",
+                    Weekday::Sat => "Samedi",
+                    Weekday::Sun => unreachable!(),
+                };
+                if after_sunday {
+                    format!("{} de la semaine après l'Ascension", weekday)
+                } else {
+                    format!("{} après l'Ascension", weekday)
+                }
+            }
+        }
+        "la" => {
+            if is_sunday {
+                "Dominica post Ascensionem".to_string()
+            } else if after_sunday {
+                format!("{} infra Hebdomadam post Ascensionem", weekday_latin(date))
+            } else {
+                format!("{} post Ascensionem", weekday_latin(date))
+            }
+        }
+
+        _ => {
+            if is_sunday {
+                "Sunday after Ascension".to_string()
+            } else {
+                let weekday = match date.weekday() {
+                    Weekday::Mon => "Monday",
+                    Weekday::Tue => "Tuesday",
+                    Weekday::Wed => "Wednesday",
+                    Weekday::Thu => "Thursday",
+                    Weekday::Fri => "Friday",
+                    Weekday::Sat => "Saturday",
+                    Weekday::Sun => unreachable!(),
+                };
+                if after_sunday {
+                    format!("{} of the Week after Ascension", weekday)
+                } else {
+                    format!("{} after Ascension", weekday)
+                }
+            }
+        }
+    };
+
+    FeriaInfo { label }
 }

@@ -584,7 +584,7 @@ pub fn week_number_roman_general(
 /// - Advent: Weeks 1–4
 /// - Septuagesima: Weeks 1–3
 /// - Lent: Weeks 1–4
-/// - Passiontide: Weeks 1–2
+/// - Passiontide: not numbered (labelled by season only)
 /// - Eastertide: Weeks 1–7
 /// - Time after Pentecost: numbered by Sundays after Pentecost
 ///
@@ -600,7 +600,7 @@ pub fn week_number_roman_1960(date: NaiveDate, year: i32, config: LiturgicalConf
     let ash_wednesday = ash_wednesday(year, config);
     let passion_sunday = passion_sunday(year, config);
     // let holy_thursday = holy_thursday(year, config);
-    let palm_sunday = palm_sunday(year, config);
+    // let palm_sunday = palm_sunday(year, config);
     let pentecost = pentecost(year, config);
 
     // ─────────────────────────────────────────────────────────────────────────
@@ -671,40 +671,30 @@ pub fn week_number_roman_1960(date: NaiveDate, year: i32, config: LiturgicalConf
         }
     }
     // ─────────────────────────────────────────────────────────────────────────
-    // PASSIONTIDE
+    // PASSIONTIDE & HOLY WEEK
     // ─────────────────────────────────────────────────────────────────────────
     //
-    // Passion Sunday = Week 1.
-    // Palm Sunday = Week 2.
-    // Holy Week has its own proper celebrations and no week number.
-
-    if date >= passion_sunday && date < palm_sunday {
-        let week = 1;
-        return Some(week);
-    }
-
-    // ─────────────────────────────────────────────────────────────────────────
-    // HOLY WEEK / SACRED TRIDUUM
-    // ─────────────────────────────────────────────────────────────────────────
-
-    if date >= palm_sunday && date < easter {
+    //// Holy Week has its own proper celebrations and no week number.
+    //// So we just return no week number for any date in Passiontide and Holy Week.
+    if date >= passion_sunday && date < easter {
         return None;
     }
 
     // ─────────────────────────────────────────────────────────────────────────
-    // EASTERTIDE
+    // EASTERTIDE (Sundays after Easter)
     // ─────────────────────────────────────────────────────────────────────────
     //
-    // Easter Sunday = Week 1.
-    // The seven weeks of Eastertide run until the Saturday before Pentecost.
-    //
-    // Pentecost itself is a proper solemnity and is excluded.
+    // Easter octave: proper celebrations, not numbered.
+    // Dominica in Albis = 1st Sunday after Easter,
+    // then II, III, IV, V post Pascha, and the Sunday after Ascension (6).
     if date >= easter && date < pentecost {
-        let week = ((date - easter).num_days() / 7) as u32 + 1;
+        let days = (date - easter).num_days();
 
-        if week <= 7 {
-            return Some(week);
+        if days < 7 {
+            return None;
         }
+
+        return Some((days / 7) as u32);
     }
 
     // ─────────────────────────────────────────────────────────────────────────
