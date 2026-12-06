@@ -33,13 +33,13 @@ JOIN calendars cal ON cal.code = 'ROMAN_1960_FRANCE'
 JOIN calendars rcal ON rcal.code = 'ROMAN_1960'
 JOIN (VALUES
 	-- already existing feasts
-	('saint-genevieve-virgin', 												1, 3, 	'CLASS_III', 	'WHITE', 	'normal', FALSE, 'I class in the Archdiocese of Paris - Wikipedia 1960'),
-	('saint-bernadette-soubirous-virgin', 									2, 18, 	'CLASS_III', 	'WHITE', 	'normal', FALSE, 'Wikipedia 1960'),
-	('saint-joan-of-arc-virgin', 											5, 30, 	'CLASS_II', 	'WHITE', 	'normal', FALSE, 'Secondary Patroness of France - Wikipedia 1960'),
-	('saint-remigius-bishop', 												10, 1, 	'CLASS_III', 	'WHITE', 	'normal', FALSE, 'Wikipedia 1960'),
-	('saint-clotilde', 														6, 3, 	'CLASS_III', 	'WHITE', 	'normal', FALSE, 'Wikipedia 1960'),
-	('saint-therese-of-the-child-jesus-virgin-and-doctor-of-the-church', 	10, 3, 	'CLASS_II', 	'WHITE', 	'normal', FALSE, 'Secondary Patroness of France - Wikipedia 1960'),
-	('saint-denis-bishop-and-companions-martyrs', 							10, 9, 	'CLASS_III', 	'RED', 		'normal', FALSE, 'Wikipedia 1960')
+	('saint-genevieve-virgin', 												1, 3, 	'CLASS_III_FEAST_PARTICULAR', 	'WHITE', 	'normal', FALSE, 'I class in the Archdiocese of Paris - Wikipedia 1960'),
+	('saint-bernadette-soubirous-virgin', 									2, 18, 	'CLASS_III_FEAST_PARTICULAR', 	'WHITE', 	'normal', FALSE, 'Wikipedia 1960'),
+	('saint-joan-of-arc-virgin', 											5, 30, 	'CLASS_II_FEAST_PARTICULAR', 	'WHITE', 	'normal', FALSE, 'Secondary Patroness of France - Wikipedia 1960'),
+	('saint-remigius-bishop', 												10, 1, 	'CLASS_III_FEAST_PARTICULAR', 	'WHITE', 	'normal', FALSE, 'Wikipedia 1960'),
+	('saint-clotilde', 														6, 3, 	'CLASS_III_FEAST_PARTICULAR', 	'WHITE', 	'normal', FALSE, 'Wikipedia 1960'),
+	('saint-therese-of-the-child-jesus-virgin-and-doctor-of-the-church', 	10, 3, 	'CLASS_II_FEAST_PARTICULAR', 	'WHITE', 	'normal', FALSE, 'Secondary Patroness of France - Wikipedia 1960'),
+	('saint-denis-bishop-and-companions-martyrs', 							10, 9, 	'CLASS_III_FEAST_PARTICULAR', 	'RED', 		'normal', FALSE, 'Wikipedia 1960')
 ) AS x (slug, month, day, rank_code, color_code, observance_type, is_optional, notes)
 ON f.slug = x.slug
 JOIN liturgical_ranks r ON rcal.id = r.calendar_id AND r.code = x.rank_code
