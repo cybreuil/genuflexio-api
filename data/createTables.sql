@@ -763,13 +763,22 @@ INSERT INTO liturgical_ranks (calendar_id, code, precedence)
 SELECT c.id, x.code, x.precedence
 FROM calendars c
 CROSS JOIN (VALUES
-    ('CLASS_I', 1),
-    ('CLASS_II', 2),
-    ('CLASS_III_FERIA', 3),
-    ('CLASS_III', 4),
-    ('VIGIL', 5),
-    ('CLASS_IV', 6),
-    ('COMM', 7)
+    ('CLASS_I_VIGIL', 1),
+    ('CLASS_I_FERIA', 2),
+    ('CLASS_I_SUNDAY', 3),
+    ('CLASS_I_FEAST', 4),
+    ('CLASS_II_FEAST_UNIVERSAL', 5),
+    ('CLASS_II_SUNDAY', 6),
+    ('CLASS_II_FERIA', 7),
+    ('CLASS_II_FEAST_PARTICULAR', 8),
+    ('CLASS_II_VIGIL', 9),
+    ('CLASS_III_FERIA_LENT', 10),
+    ('CLASS_III_FEAST_PARTICULAR', 11),
+    ('CLASS_III_FEAST_UNIVERSAL', 12),
+    ('CLASS_III_FERIA_ADVENT', 13),
+	('CLASS_III_VIGIL', 14),
+    ('CLASS_IV_FERIA', 15),
+    ('COMM', 16)
 ) AS x(code, precedence)
 WHERE c.code = 'ROMAN_1960';
 
@@ -779,13 +788,22 @@ SELECT r.id, 'fr', x.label
 FROM liturgical_ranks r
 JOIN calendars c ON c.id = r.calendar_id
 JOIN (VALUES
-    ('CLASS_I', 'Ire classe'),
-    ('CLASS_II', 'IIe classe'),
-    ('CLASS_III_FERIA', 'IIIe classe / férie'),
-    ('CLASS_III', 'IIIe classe'),
-    ('VIGIL', 'Vigile'),
-    ('CLASS_IV', 'IVe classe / férie'),
-    ('COMM', 'Commémoraison')
+    ('CLASS_I_VIGIL', 'Vigile de Ire classe'),
+	('CLASS_I_FERIA', 'Férie de Ire classe'),
+	('CLASS_I_SUNDAY', 'Dimanche de Ire classe'),
+	('CLASS_I_FEAST', 'Fête de Ire classe'),
+	('CLASS_II_FEAST_UNIVERSAL', 'Fête de IIe classe universelle'),
+	('CLASS_II_SUNDAY', 'Dimanche de IIe classe'),
+	('CLASS_II_FERIA', 'Férie de IIe classe'),
+	('CLASS_II_FEAST_PARTICULAR', 'Fête de IIe classe particulière'),
+	('CLASS_II_VIGIL', 'Vigile de IIe classe'),
+	('CLASS_III_FERIA_LENT', 'Férie de IIIe classe du Carême'),
+	('CLASS_III_FEAST_PARTICULAR', 'Fête de IIIe classe'),
+	('CLASS_III_FEAST_UNIVERSAL', 'Fête de IIIe classe universelle'),
+	('CLASS_III_FERIA_ADVENT', 'Férie de IIIe classe de l''Avent'),
+	('CLASS_III_VIGIL', 'Vigile de IIIe classe'),
+	('CLASS_IV_FERIA', 'Férie de IVe classe'),
+	('COMM', 'Commémoration')
 ) AS x(code, label)
 ON r.code = x.code
 WHERE c.code = 'ROMAN_1960';
@@ -796,29 +814,47 @@ SELECT r.id, 'en', x.label
 FROM liturgical_ranks r
 JOIN calendars c ON c.id = r.calendar_id
 JOIN (VALUES
-    ('CLASS_I', 'First Class'),
-    ('CLASS_II', 'Second Class'),
-    ('CLASS_III_FERIA', 'Third Class / Feria'),
-    ('CLASS_III', 'Third Class'),
-    ('VIGIL', 'Vigil'),
-    ('CLASS_IV', 'Fourth Class / Feria'),
-    ('COMM', 'Commemoration')
+    ('CLASS_I_VIGIL', 'Vigil of the First Class'),
+	('CLASS_I_FERIA', 'Feria of the First Class'),
+	('CLASS_I_SUNDAY', 'Sunday of the First Class'),
+	('CLASS_I_FEAST', 'Feast of the First Class'),
+	('CLASS_II_FEAST_UNIVERSAL', 'Feast of the Second Class (Universal)'),
+	('CLASS_II_SUNDAY', 'Sunday of the Second Class'),
+	('CLASS_II_FERIA', 'Feria of the Second Class'),
+	('CLASS_II_FEAST_PARTICULAR', 'Feast of the Second Class (Particular)'),
+	('CLASS_II_VIGIL', 'Vigil of the Second Class'),
+	('CLASS_III_FERIA_LENT', 'Feria of the Third Class (Lent)'),
+	('CLASS_III_FEAST_PARTICULAR', 'Feast of the Third Class (Particular)'),
+	('CLASS_III_FEAST_UNIVERSAL', 'Feast of the Third Class (Universal)'),
+	('CLASS_III_FERIA_ADVENT', 'Feria of the Third Class (Advent)'),
+	('CLASS_III_VIGIL', 'Vigil of the Third Class'),
+	('CLASS_IV_FERIA', 'Feria of the Fourth Class'),
+	('COMM', 'Commemoration')
 ) AS x(code, label)
 ON r.code = x.code
 WHERE c.code = 'ROMAN_1960';
 
--- Traductions LA des rangs 1962
+-- Traductions latines des rangs liturgiques 1960
 INSERT INTO liturgical_rank_translations (rank_id, locale_code, label)
 SELECT r.id, 'la', x.label
 FROM liturgical_ranks r
 JOIN calendars c ON c.id = r.calendar_id
 JOIN (VALUES
-    ('CLASS_I', 'Classis I'),
-    ('CLASS_II', 'Classis II'),
-    ('CLASS_III_FERIA', 'Classis III / Feria'),
-    ('CLASS_III', 'Classis III'),
-    ('VIGIL', 'Vigilia'),
-    ('CLASS_IV', 'Classis IV / Feria'),
+    ('CLASS_I_VIGIL', 'Vigilia I classis'),
+    ('CLASS_I_FERIA', 'Feria I classis'),
+    ('CLASS_I_SUNDAY', 'Dominica I classis'),
+    ('CLASS_I_FEAST', 'Festum I classis'),
+    ('CLASS_II_FEAST_UNIVERSAL', 'Festum universale II classis'),
+    ('CLASS_II_SUNDAY', 'Dominica II classis'),
+    ('CLASS_II_FERIA', 'Feria II classis'),
+    ('CLASS_II_FEAST_PARTICULAR', 'Festum particulare II classis'),
+    ('CLASS_II_VIGIL', 'Vigilia II classis'),
+    ('CLASS_III_FERIA_LENT', 'Feria III classis in Quadragesima'),
+    ('CLASS_III_FEAST_PARTICULAR', 'Festum particulare III classis'),
+    ('CLASS_III_FEAST_UNIVERSAL', 'Festum universale III classis'),
+    ('CLASS_III_FERIA_ADVENT', 'Feria III classis in Adventu'),
+    ('CLASS_III_VIGIL', 'Vigilia III classis'),
+    ('CLASS_IV_FERIA', 'Feria IV classis'),
     ('COMM', 'Commemoratio')
 ) AS x(code, label)
 ON r.code = x.code

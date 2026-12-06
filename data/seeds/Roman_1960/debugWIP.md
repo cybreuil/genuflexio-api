@@ -126,3 +126,13 @@ Il faut donc distinguer :
     Le transfert prévu par la rubrique 18 : les dimanches après l'Épiphanie empêchés par la Septuagésime.
 
     L'empêchement ordinaire d'un dimanche : le dimanche cède éventuellement sa place selon les règles de préséance, sans être reporté.
+
+---
+
+'exception concerne l'Immaculée Conception, pas l'Assomption ni l'Annonciation.
+
+La rubrique 15 indique :
+
+    The feast of the Immaculate Conception of the Blessed Virgin Mary, however, is preferred to the Sunday of Advent on which it may occur.
+
+Autrement dit, la fête de l'Immaculée Conception (8 décembre) passe devant un dimanche de l'Avent de première classe lorsqu'elles coïncident.
