@@ -1423,7 +1423,7 @@ FROM feasts f
 JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = 'COMM'
 LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
-WHERE f.slug = 'the-seven-sorrows-of-the-blessed-virgin-mary'
+WHERE f.slug = 'our-lady-of-sorrows'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
 -- Ash wednesday(class I) + thursday + friday + saturday after ash (class III)
