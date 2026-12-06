@@ -171,22 +171,24 @@ fn roman_1960_feria_rank_code(
         || (date >= easter && date <= easter + Duration::days(6))
         || (date >= pentecost && date <= pentecost + Duration::days(6))
     {
-        return "CLASS_I";
+        return "CLASS_I_FERIA";
     }
 
     if (date.month() == 12 && (17..=23).contains(&date.day()))
         || (date.month() == 12 && (29..=31).contains(&date.day()))
     {
-        return "CLASS_II";
+        return "CLASS_II_FERIA";
     }
 
-    if (date >= first_advent && date < NaiveDate::from_ymd_opt(year, 12, 17).unwrap())
-        || (date >= ash_wednesday && date < holy_thursday)
-    {
-        return "CLASS_III_FERIA";
+    if date >= first_advent && date < NaiveDate::from_ymd_opt(year, 12, 17).unwrap() {
+        return "CLASS_III_FERIA_ADVENT";
     }
 
-    "CLASS_IV"
+    if date >= ash_wednesday && date < holy_thursday {
+        return "CLASS_III_FERIA_LENT";
+    }
+
+    "CLASS_IV_FERIA"
 }
 
 fn roman_1960_sunday_rank_code(
@@ -202,9 +204,9 @@ fn roman_1960_sunday_rank_code(
         || (date >= first_advent && date < NaiveDate::from_ymd_opt(year, 12, 25).unwrap())
         || (date >= first_lent_sunday && date < easter)
     {
-        "CLASS_I"
+        "CLASS_I_SUNDAY"
     } else {
-        "CLASS_II"
+        "CLASS_II_SUNDAY"
     }
 }
 
@@ -330,13 +332,13 @@ pub async fn get_celebrations_by_date(
 
         let should_add_marian_saturday = is_saturday
             && !has_principal_celebration(&celebrations_with_saints)
-            && rank_code == "CLASS_IV";
+            && rank_code == "CLASS_IV_FERIA";
 
         if should_add_marian_saturday {
             let feast = repo::get_feast_by_slug(pool, "saturday-of-the-virgin", lang)
                 .await?
                 .ok_or(ApiError::NotFound)?;
-            let rank = repo::get_rank_by_code(pool, "ROMAN_1960", "CLASS_IV", lang).await?;
+            let rank = repo::get_rank_by_code(pool, "ROMAN_1960", "CLASS_IV_FERIA", lang).await?;
             let color_white = repo::get_white_liturgical_color_by_code(pool, lang)
                 .await?
                 .ok_or(ApiError::NotFound)?;
