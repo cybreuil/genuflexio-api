@@ -814,21 +814,21 @@ SELECT r.id, 'en', x.label
 FROM liturgical_ranks r
 JOIN calendars c ON c.id = r.calendar_id
 JOIN (VALUES
-    ('CLASS_I_VIGIL', 'Vigil of the First Class'),
-	('CLASS_I_FERIA', 'Feria of the First Class'),
-	('CLASS_I_SUNDAY', 'Sunday of the First Class'),
-	('CLASS_I_FEAST', 'Feast of the First Class'),
-	('CLASS_II_FEAST_UNIVERSAL', 'Feast of the Second Class (Universal)'),
-	('CLASS_II_SUNDAY', 'Sunday of the Second Class'),
-	('CLASS_II_FERIA', 'Feria of the Second Class'),
-	('CLASS_II_FEAST_PARTICULAR', 'Feast of the Second Class (Particular)'),
-	('CLASS_II_VIGIL', 'Vigil of the Second Class'),
-	('CLASS_III_FERIA_LENT', 'Feria of the Third Class (Lent)'),
-	('CLASS_III_FEAST_PARTICULAR', 'Feast of the Third Class (Particular)'),
-	('CLASS_III_FEAST_UNIVERSAL', 'Feast of the Third Class (Universal)'),
-	('CLASS_III_FERIA_ADVENT', 'Feria of the Third Class (Advent)'),
-	('CLASS_III_VIGIL', 'Vigil of the Third Class'),
-	('CLASS_IV_FERIA', 'Feria of the Fourth Class'),
+    ('CLASS_I_VIGIL', 'Vigil of the 1st Class'),
+	('CLASS_I_FERIA', 'Feria of the 1st Class'),
+	('CLASS_I_SUNDAY', 'Sunday of the 1st Class'),
+	('CLASS_I_FEAST', 'Feast of the 1st Class'),
+	('CLASS_II_FEAST_UNIVERSAL', 'Feast of the 2nd Class (Universal)'),
+	('CLASS_II_SUNDAY', 'Sunday of the 2nd Class'),
+	('CLASS_II_FERIA', 'Feria of the 2nd Class'),
+	('CLASS_II_FEAST_PARTICULAR', 'Feast of the 2nd Class (Particular)'),
+	('CLASS_II_VIGIL', 'Vigil of the 2nd Class'),
+	('CLASS_III_FERIA_LENT', 'Feria of the 3rd Class (Lent)'),
+	('CLASS_III_FEAST_PARTICULAR', 'Feast of the 3rd Class (Particular)'),
+	('CLASS_III_FEAST_UNIVERSAL', 'Feast of the 3rd Class (Universal)'),
+	('CLASS_III_FERIA_ADVENT', 'Feria of the 3rd Class (Advent)'),
+	('CLASS_III_VIGIL', 'Vigil of the 3rd Class'),
+	('CLASS_IV_FERIA', 'Feria of the 4th Class'),
 	('COMM', 'Commemoration')
 ) AS x(code, label)
 ON r.code = x.code
