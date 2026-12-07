@@ -140,3 +140,7 @@ Autrement dit, la fête de l'Immaculée Conception (8 décembre) passe devant un
 ---
 
 attention on utilise saint peter apostle com deux fois en celebrations avec contrainte unique, a verifier
+
+---
+
+need movable logic for faithful departed
