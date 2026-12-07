@@ -144,3 +144,26 @@ attention on utilise saint peter apostle com deux fois en celebrations avec cont
 ---
 
 need movable logic for faithful departed
+
+---
+
+dans ma logique actuelle le class 1 gagne automatiquement contre les dimanches, a verifier sur les propres si jamais, pour l'instant pas de soucis vu qu'on deplace les cas manuellement ou ca pourrait etre prolematique, saint joseph annonciation
+par contre :
+Ce qui casse : une fête mobile de I classe contre une fête fixe de I classe
+Le Sacré-Cœur (Pentecôte + 19) et la Fête-Dieu (Pentecôte + 11) peuvent tomber sur une fête fixe de I classe. Ton API afficherait alors deux fêtes principales de même rang (4), dans un ordre arbitraire, sans transfert.
+Collision
+Pâques le…
+Années
+Sacré-Cœur et Nativité de saint Jean-Baptiste (24/06)
+17 avril
+2033 (et 2022 dans le passé)
+Fête-Dieu et Nativité de saint Jean-Baptiste (24/06)
+25 avril
+2038
+Sacré-Cœur et saints Pierre et Paul (29/06)
+22 avril
+2057, si je ne me trompe pas sur la date de Pâques
+Sacré-Cœur et Précieux Sang (01/07)
+24 avril
+2095 (et 2011 dans le passé)
+En 1960, la fête qui cède est transférée au premier jour libre, ce qui donnerait saint Jean-Baptiste le 25/06. Je pense que c’est la fête du Seigneur (Sacré-Cœur, Fête-Dieu) qui l’emporte, mais je n’en suis pas certain. Tu pourras vérifier sur l’ordo FSSP ou FSSPX de 2022, au 24 juin, qui est le cas réel le plus récent.
