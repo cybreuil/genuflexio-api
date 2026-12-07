@@ -147,6 +147,9 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
 ('commemoration-of-saints-primus-and-felician', 'Commemoration of Saints Primus and Felician, Martyrs', 'saint'),
 ('commemoration-of-saint-silverius', 'Commemoration of Saint Silverius, Pope and Martyr', 'saint'),
 ('commemoration-of-saints-vitus-modestus-and-crescentia', 'Commemoration of Saints Vitus, Modestus and Crescentia, Martyrs', 'saint'),
+('commemoration-of-saints-basilides-cyrinus-nabor-and-nazarius', 'Commemoration of Saints Basilides, Cyrinus, Nabor and Nazarius, Martyrs', 'saint'),
+('commemoration-of-saints-mark-and-marcellian', 'Commemoration of Saints Mark and Marcellian, Martyrs', 'saint'),
+('commemoration-of-saints-gervase-and-protase', 'Commemoration of Saints Gervase and Protase, Martyrs', 'saint'),
 -- July
 ('the-most-precious-blood-of-our-lord', 'The Most Precious Blood of Our Lord Jesus Christ', 'christological'),
 ('seven-holy-brothers-martyrs', 'The Seven Holy Brothers, Martyrs, with Saints Rufina and Secunda', 'saint'),
@@ -408,7 +411,10 @@ JOIN (VALUES
 ('commemoration-of-saint-pudentiana', 'Commemoration of Saint Pudentiana, Virgin'),
 ('commemoration-of-saint-urban-i-pope-and-martyr', 'Commemoration of Saint Urban I, Pope and Martyr'),
 ('commemoration-of-saint-eleutherius-pope-and-martyr', 'Commemoration of Saint Eleutherius, Pope and Martyr'),
-('commemoration-of-saint-petronilla', 'Commemoration of Saint Petronilla, Virgin and Martyr')
+('commemoration-of-saint-petronilla', 'Commemoration of Saint Petronilla, Virgin and Martyr'),
+('commemoration-of-saints-basilides-cyrinus-nabor-and-nazarius', 'Commemoration of Saints Basilides, Cyrinus, Nabor and Nazarius, Martyrs'),
+('commemoration-of-saints-mark-and-marcellian', 'Commemoration of Saints Mark and Marcellian, Martyrs'),
+('commemoration-of-saints-gervase-and-protase', 'Commemoration of Saints Gervase and Protase, Martyrs')
 ) AS x(slug, name)
 ON f.slug = x.slug
 ON CONFLICT (feast_id, locale_code) DO NOTHING;
@@ -601,7 +607,10 @@ JOIN (VALUES
 ('commemoration-of-saint-pudentiana', 'Commémoration de sainte Pudencienne, vierge'),
 ('commemoration-of-saint-urban-i-pope-and-martyr', 'Commémoration de saint Urbain Ier, pape et martyr'),
 ('commemoration-of-saint-eleutherius-pope-and-martyr', 'Commémoration de saint Éleuthère, pape et martyr'),
-('commemoration-of-saint-petronilla', 'Commémoration de sainte Pétronille, vierge et martyre')
+('commemoration-of-saint-petronilla', 'Commémoration de sainte Pétronille, vierge et martyre'),
+('commemoration-of-saints-basilides-cyrinus-nabor-and-nazarius', 'Commémoration des saints Basile, Cyrin, Nabor et Nazaire, martyrs'),
+('commemoration-of-saints-mark-and-marcellian', 'Commémoration des saints Marc et Marcellien, martyrs'),
+('commemoration-of-saints-gervase-and-protase', 'Commémoration des saints Gervais et Protais, martyrs')
 ) AS x(slug, name)
 ON f.slug = x.slug
 ON CONFLICT (feast_id, locale_code) DO NOTHING;
@@ -794,7 +803,10 @@ JOIN (VALUES
 ('commemoration-of-saint-pudentiana', 'Commemoratio Sanctae Pudentianae, virginis et martyris'),
 ('commemoration-of-saint-urban-i-pope-and-martyr', 'Commemoratio Sancti Urbani I, papae et martyris'),
 ('commemoration-of-saint-eleutherius-pope-and-martyr', 'Commemoratio Sancti Eleutherii, papae et martyris'),
-('commemoration-of-saint-petronilla', 'Commemoratio Sanctae Petronillae, virginis et martyris')
+('commemoration-of-saint-petronilla', 'Commemoratio Sanctae Petronillae, virginis et martyris'),
+('commemoration-of-saints-basilides-cyrinus-nabor-and-nazarius', 'Commemoratio Sanctorum Basilii, Cyrini, Naboris et Nazarii, martyrum'),
+('commemoration-of-saints-mark-and-marcellian', 'Commemoratio Sanctorum Marci et Marcelliani, martyrum'),
+('commemoration-of-saints-gervase-and-protase', 'Commemoratio Sanctorum Gervasii et Protasii, martyrum')
 ) AS x(slug, name)
 ON f.slug = x.slug
 ON CONFLICT (feast_id, locale_code) DO NOTHING;
@@ -881,10 +893,13 @@ JOIN (VALUES
 ('commemoration-of-saints-primus-and-felician',       6,  9, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-margaret-of-scotland-queen',                  6, 10, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-john-of-san-facundo-confessor',               6, 12, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saints-basilides-cyrinus-nabor-and-nazarius', 6, 12, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-basil-the-great-bishop-and-doctor',           6, 14, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saints-vitus-modestus-and-crescentia', 6, 15, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-gregory-barbarigo-bishop',                    6, 17, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saints-mark-and-marcellian',       6, 18, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-juliana-falconieri-virgin',                   6, 19, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saints-gervase-and-protase',       6, 19, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saint-silverius',                  6, 20, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('vigil-of-saint-john-the-baptist',                   6, 23, 'CLASS_II_VIGIL',  			'PURPLE','normal', FALSE, 'Wikipedia 1960'),
 ('saint-william-abbot',                               6, 25, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
@@ -915,6 +930,7 @@ JOIN (VALUES
 ('commemoration-of-saint-agapitus-martyr',            8, 18, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-philip-benizi-confessor',                     8, 23, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saint-zephyrinus',                 8, 26, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saint-peter-apostle',              8, 30, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-raymond-nonnatus-confessor',                  8, 31, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- SEPTEMBER
 ('commemoration-of-saint-giles-abbot',                9,  1, 'COMM',      					'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
