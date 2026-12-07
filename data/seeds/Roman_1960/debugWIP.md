@@ -136,3 +136,7 @@ La rubrique 15 indique :
     The feast of the Immaculate Conception of the Blessed Virgin Mary, however, is preferred to the Sunday of Advent on which it may occur.
 
 Autrement dit, la fête de l'Immaculée Conception (8 décembre) passe devant un dimanche de l'Avent de première classe lorsqu'elles coïncident.
+
+---
+
+attention on utilise saint peter apostle com deux fois en celebrations avec contrainte unique, a verifier
