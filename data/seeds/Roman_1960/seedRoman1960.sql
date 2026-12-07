@@ -149,6 +149,8 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
 ('commemoration-of-saints-basilides-cyrinus-nabor-and-nazarius', 'Commemoration of Saints Basilides, Cyrinus, Nabor and Nazarius, Martyrs', 'saint'),
 ('commemoration-of-saints-mark-and-marcellian', 'Commemoration of Saints Mark and Marcellian, Martyrs', 'saint'),
 ('commemoration-of-saints-gervase-and-protase', 'Commemoration of Saints Gervase and Protase, Martyrs', 'saint'),
+--  doublon de saint pierre june pour eviter le on conflict sur le slug
+('commemoration-of-saint-peter-apostle-june', 'Commemoration of Saint Peter, Apostle', 'saint'),
 -- July
 ('the-most-precious-blood-of-our-lord', 'The Most Precious Blood of Our Lord Jesus Christ', 'christological'),
 ('seven-holy-brothers-martyrs', 'The Seven Holy Brothers, Martyrs, with Saints Rufina and Secunda', 'saint'),
@@ -486,7 +488,9 @@ JOIN (VALUES
 ('commemoration-of-saint-peter-of-alexandria', 'Commemoration of Saint Peter of Alexandria, Bishop and Martyr'),
 ('commemoration-of-saint-barbara-virgin-and-martyr', 'Commemoration of Saint Barbara, Virgin and Martyr'),
 ('commemoration-of-saint-anastasia-virgin-and-martyr', 'Commemoration of Saint Anastasia, Virgin and Martyr'),
-('commemoration-of-saint-thomas-becket-bishop-and-martyr', 'Commemoration of Saint Thomas Becket, Bishop and Martyr')
+('commemoration-of-saint-thomas-becket-bishop-and-martyr', 'Commemoration of Saint Thomas Becket, Bishop and Martyr'),
+('commemoration-of-saint-peter-apostle-june', 'Commemoration of Saint Peter, Apostle')
+
 ) AS x(slug, name)
 ON f.slug = x.slug
 ON CONFLICT (feast_id, locale_code) DO NOTHING;
@@ -718,7 +722,8 @@ JOIN (VALUES
 ('commemoration-of-saint-peter-of-alexandria', 'Commémoration de saint Pierre d’Alexandrie, évêque et martyr'),
 ('commemoration-of-saint-barbara-virgin-and-martyr', 'Commémoration de sainte Barbe, vierge et martyre'),
 ('commemoration-of-saint-anastasia-virgin-and-martyr', 'Commémoration de sainte Anastasie, vierge et martyre'),
-('commemoration-of-saint-thomas-becket-bishop-and-martyr', 'Commémoration de saint Thomas Becket, évêque et martyr')
+('commemoration-of-saint-thomas-becket-bishop-and-martyr', 'Commémoration de saint Thomas Becket, évêque et martyr'),
+('commemoration-of-saint-peter-apostle-june', 'Commémoration de saint Pierre, apôtre')
 ) AS x(slug, name)
 ON f.slug = x.slug
 ON CONFLICT (feast_id, locale_code) DO NOTHING;
@@ -950,7 +955,8 @@ JOIN (VALUES
 ('commemoration-of-saint-peter-of-alexandria', 'Commemoratio Sancti Petri Alexandrini, episcopi et martyris'),
 ('commemoration-of-saint-barbara-virgin-and-martyr', 'Commemoratio Sanctae Barbarae, virginis et martyris'),
 ('commemoration-of-saint-anastasia-virgin-and-martyr', 'Commemoratio Sanctae Anastasiae, virginis et martyris'),
-('commemoration-of-saint-thomas-becket-bishop-and-martyr', 'Commemoratio Sancti Thomae Becket, episcopi et martyris')
+('commemoration-of-saint-thomas-becket-bishop-and-martyr', 'Commemoratio Sancti Thomae Becket, episcopi et martyris'),
+('commemoration-of-saint-peter-apostle-june', 'Commemoratio Sancti Petri, Apostoli')
 ) AS x(slug, name)
 ON f.slug = x.slug
 ON CONFLICT (feast_id, locale_code) DO NOTHING;
@@ -1050,7 +1056,7 @@ JOIN (VALUES
 ('saints-john-and-paul-martyrs',                      6, 26, 'CLASS_III_FEAST_UNIVERSAL', 	'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('vigil-of-saints-peter-and-paul',                    6, 28, 'CLASS_II_VIGIL',  			'PURPLE','normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saint-paul-apostle',          	  6, 30, 'CLASS_III_FEAST_UNIVERSAL', 	'RED',   'normal', FALSE, 'Wikipedia 1960'),
-('commemoration-of-saint-peter-apostle',              6, 30, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
+('commemoration-of-saint-peter-apostle-june',              6, 30, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 -- JULY
 ('the-most-precious-blood-of-our-lord',               7,  1, 'CLASS_I_FEAST',   			'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saints-processus-and-martinian',   7,  2, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
