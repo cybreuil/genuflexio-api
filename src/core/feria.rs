@@ -1,5 +1,6 @@
 use crate::core::movable_dates::{
-    easter_sunday, palm_sunday, passion_sunday, pentecost, LiturgicalConfig,
+    easter_sunday, palm_sunday, passion_sunday, pentecost, pentecost_sunday_mass_1960,
+    LiturgicalConfig, PentecostSundayMass1960,
 };
 use chrono::{Datelike, Duration, NaiveDate, Weekday};
 
@@ -35,6 +36,11 @@ pub fn build_feria_info_1960(
     if date > ascension && date < pentecost(year, config) {
         let after_sunday = date >= ascension + Duration::days(3);
         return build_post_ascension_info(date, language_code, after_sunday);
+    }
+
+    // Sundays after Pentecost: resumed Epiphany Sundays and last Sunday (Mass of the 24th)
+    if let (Some(mass), Some(n)) = (pentecost_sunday_mass_1960(date, year, config), week_number) {
+        return build_post_pentecost_sunday_info(language_code, n, mass);
     }
 
     build_feria_info(date, language_code, season_label, week_number)
@@ -378,6 +384,56 @@ fn build_post_ascension_info(
                 }
             }
         }
+    };
+
+    FeriaInfo { label }
+}
+
+/// 1960: Sundays after Pentecost whose Mass differs from their number.
+fn build_post_pentecost_sunday_info(
+    language_code: &str,
+    n: u32,
+    mass: PentecostSundayMass1960,
+) -> FeriaInfo {
+    let label = match (language_code, mass) {
+        ("fr", PentecostSundayMass1960::ResumedEpiphany(k)) => format!(
+            "{} dimanche après la Pentecôte ({} dimanche après l'Épiphanie repris)",
+            ordinal_fr(n),
+            ordinal_fr(k)
+        ),
+        ("fr", PentecostSundayMass1960::Last) if n == 24 => {
+            "24e et dernier dimanche après la Pentecôte".to_string()
+        }
+        ("fr", PentecostSundayMass1960::Last) => format!(
+            "{} et dernier dimanche après la Pentecôte (messe du 24e)",
+            ordinal_fr(n)
+        ),
+
+        ("la", PentecostSundayMass1960::ResumedEpiphany(k)) => format!(
+            "Dominica {} post Pentecosten – {} quae superfuit post Epiphaniam",
+            roman(n),
+            roman(k)
+        ),
+        ("la", PentecostSundayMass1960::Last) if n == 24 => {
+            "Dominica XXIV et ultima post Pentecosten".to_string()
+        }
+        ("la", PentecostSundayMass1960::Last) => format!(
+            "Dominica {} et ultima post Pentecosten – Missa Dominicae XXIV",
+            roman(n)
+        ),
+
+        (_, PentecostSundayMass1960::ResumedEpiphany(k)) => format!(
+            "{} Sunday after Pentecost ({} Sunday after Epiphany, resumed)",
+            ordinal_en(n),
+            ordinal_en(k)
+        ),
+        (_, PentecostSundayMass1960::Last) if n == 24 => {
+            "24th and Last Sunday after Pentecost".to_string()
+        }
+        (_, PentecostSundayMass1960::Last) => format!(
+            "{} and Last Sunday after Pentecost (Mass of the 24th)",
+            ordinal_en(n)
+        ),
     };
 
     FeriaInfo { label }

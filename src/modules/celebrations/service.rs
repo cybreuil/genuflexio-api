@@ -148,12 +148,20 @@ fn has_principal_celebration(celebrations: &[CelebrationWithSaints]) -> bool {
         .any(|c| c.rank_code.as_deref() != Some("COMM"))
 }
 
-// Precedence 9 is for vigil 2class,
+// Precedence 10 is for vigil 2class,
 // if we change ranks we need to tweak this !
 fn has_class_i_or_ii(celebrations: &[CelebrationWithSaints]) -> bool {
     celebrations
         .iter()
-        .any(|c| matches!(c.rank_precedence, Some(precedence) if precedence <= 9))
+        .any(|c| matches!(c.rank_precedence, Some(precedence) if precedence <= 10))
+}
+
+/// 1960: a Sunday is impeded only by days ranking at least as high as a
+/// II class Sunday (class I, II class feasts of the Lord, or the Sunday itself).
+fn impedes_sunday_1960(celebrations: &[CelebrationWithSaints]) -> bool {
+    celebrations
+        .iter()
+        .any(|c| matches!(c.rank_precedence, Some(precedence) if precedence <= 6))
 }
 
 fn roman_1960_feria_rank_code(
@@ -357,7 +365,7 @@ pub async fn get_celebrations_by_date(
         }
 
         let should_add_fallback = !has_principal_celebration(&celebrations_with_saints)
-            || (is_sunday && !has_class_i_or_ii(&celebrations_with_saints))
+            || (is_sunday && !impedes_sunday_1960(&celebrations_with_saints))
             || (!is_sunday
                 && is_roman_1960_lent_or_passion_feria(date, year, config)
                 && !has_class_i_or_ii(&celebrations_with_saints));

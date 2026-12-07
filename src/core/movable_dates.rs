@@ -405,7 +405,8 @@ pub fn saint_joseph(year: i32, config: LiturgicalConfig) -> NaiveDate {
 }
 
 /// Returns the date of the Annunciation for the given year, considering the liturgical rules.
-/// If March 25 falls within Holy Week or the Easter Octave, the feast is moved to the Monday after the Octave of Easter. Otherwise, it is celebrated on March 25.
+/// If March 25 falls within Holy Week or the Easter Octave, the feast is moved to the Monday after the Octave of Easter.
+/// Otherwise, it is celebrated on March 25.
 pub fn annunciation(year: i32, config: LiturgicalConfig) -> NaiveDate {
     let march_25 = NaiveDate::from_ymd_opt(year, 3, 25).unwrap();
 
@@ -734,6 +735,56 @@ pub fn week_number_roman_1960(date: NaiveDate, year: i32, config: LiturgicalConf
     }
 
     // Christmas Time and the Triduum have proper celebrations.
+    None
+}
+
+/// 1960: which Mass a Sunday after Pentecost takes when it differs from its number.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum PentecostSundayMass1960 {
+    /// Mass of a Sunday after Epiphany omitted in winter (e.g. 5 = V post Epiphaniam).
+    ResumedEpiphany(u32),
+    /// Last Sunday before Advent: always the Mass of the 24th Sunday after Pentecost.
+    Last,
+}
+
+/// 1960 rubrics: there are 23 to 28 Sundays after Pentecost, but only 24 Masses.
+///
+/// - The last Sunday before Advent always takes the Mass of the 24th Sunday.
+/// - If there are more than 24 Sundays, the Sundays after Epiphany omitted
+///   because of Septuagesima are resumed between the 23rd and the last one,
+///   in order, ending with the VIth. Those that don't fit are lost.
+///
+/// Returns None for ordinary Sundays (Mass = their own number).
+pub fn pentecost_sunday_mass_1960(
+    date: NaiveDate,
+    year: i32,
+    config: LiturgicalConfig,
+) -> Option<PentecostSundayMass1960> {
+    if date.weekday() != Weekday::Sun {
+        return None;
+    }
+
+    let pentecost = pentecost(year, config);
+    let advent = first_advent_sunday(year);
+
+    if date <= pentecost || date >= advent {
+        return None;
+    }
+
+    // Trinity Sunday = 1st Sunday after Pentecost
+    let total = ((advent - pentecost).num_days() / 7 - 1) as u32;
+    let n = ((date - pentecost).num_days() / 7) as u32;
+
+    if n == total {
+        return Some(PentecostSundayMass1960::Last);
+    }
+
+    if total > 24 && n >= 24 {
+        let resumed = total - 24; // number of resumed Sundays (1 to 4)
+        let epiphany_sunday = 6 - resumed + 1 + (n - 24);
+        return Some(PentecostSundayMass1960::ResumedEpiphany(epiphany_sunday));
+    }
+
     None
 }
 

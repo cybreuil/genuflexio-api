@@ -987,7 +987,7 @@ JOIN (VALUES
 ('commemoration-of-saint-agnes',                      1, 28, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-martina-virgin-and-martyr',                   1, 30, 'CLASS_III_FEAST_UNIVERSAL', 	'RED',   'normal', FALSE, 'Wikipedia 1960'),
 -- FEBRUARY
-('purification-of-the-blessed-virgin-mary',           2,  2, 'CLASS_II_FEAST_UNIVERSAL',  	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('purification-of-the-blessed-virgin-mary',           2,  2, 'CLASS_II_FEAST_OF_THE_LORD',  	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('commemoration-of-saint-blaise-bishop-and-martyr',   2,  3, 'COMM',      					'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-andrew-corsini-bishop-and-confessor',         2,  4, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-titus-bishop-and-confessor',                  2,  6, 'CLASS_III_FEAST_UNIVERSAL', 	'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
@@ -1176,7 +1176,7 @@ JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
 JOIN (VALUES
 -- January
 ('the-epiphany-of-the-lord',                              1,  6, 'CLASS_I_FEAST',   'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('the-baptism-of-the-lord',                               1, 13, 'CLASS_II_FEAST_UNIVERSAL',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('the-baptism-of-the-lord',                               1, 13, 'CLASS_II_FEAST_OF_THE_LORD',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-hilary-bishop-and-doctor-of-the-church',          1, 14, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-anthony-abbot',                                   1, 17, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- Note: saints-fabian-and-sebastian (1, 20) is a new combined feast in ROMAN_1960 (Section 5a)
@@ -1275,7 +1275,7 @@ JOIN (VALUES
 ('saint-alphonsus-liguori-bishop-and-doctor-of-the-church', 8,  2, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-dominic-priest',                                  8,  4, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('the-dedication-of-the-basilica-of-saint-mary-major',   8,  5, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('the-transfiguration-of-the-lord',                       8,  6, 'CLASS_II_FEAST_UNIVERSAL',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('the-transfiguration-of-the-lord',                       8,  6, 'CLASS_II_FEAST_OF_THE_LORD',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-cajetan-priest',                                  8,  7, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-jean-vianney-priest',                             8,  8, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-lawrence-deacon-and-martyr',                      8, 10, 'CLASS_II_FEAST_UNIVERSAL',  'RED',   'normal', FALSE, 'Wikipedia 1960'),
@@ -1296,7 +1296,7 @@ JOIN (VALUES
 ('saint-pius-x-pope',                                     9,  3, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('the-nativity-of-the-blessed-virgin-mary',               9,  8, 'CLASS_II_FEAST_UNIVERSAL',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('the-most-holy-name-of-mary',                            9, 12, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('the-exaltation-of-the-holy-cross',                      9, 14, 'CLASS_II_FEAST_UNIVERSAL',  'RED',   'normal', FALSE, 'Wikipedia 1960'),
+('the-exaltation-of-the-holy-cross',                      9, 14, 'CLASS_II_FEAST_OF_THE_LORD',  'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saints-cornelius-pope-and-cyprian-bishop-martyrs',      9, 16, 'CLASS_III_FEAST_UNIVERSAL', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-januarius-bishop-and-martyr',                     9, 19, 'CLASS_III_FEAST_UNIVERSAL', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-matthew-apostle-and-evangelist',                  9, 21, 'CLASS_II_FEAST_UNIVERSAL',  'RED',   'normal', FALSE, 'Wikipedia 1960'),
@@ -1323,7 +1323,7 @@ JOIN (VALUES
 -- need movable logic for faithful departed
 -- ('the-commemoration-of-all-the-faithful-departed',        11,  2, 'CLASS_I_FEAST',   'BLACK', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-charles-borromeo-bishop',                         11,  4, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('the-dedication-of-the-lateran-basilica',                11,  9, 'CLASS_II_FEAST_UNIVERSAL',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+('the-dedication-of-the-lateran-basilica',                11,  9, 'CLASS_II_FEAST_OF_THE_LORD',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-martin-of-tours-bishop',                          11, 11, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-martin-i-pope-and-martyr',                        11, 12, 'CLASS_III_FEAST_UNIVERSAL', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
 ('saint-josaphat-bishop-and-martyr',                      11, 14, 'CLASS_III_FEAST_UNIVERSAL', 'RED',   'normal', FALSE, 'Wikipedia 1960'),
