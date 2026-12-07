@@ -1325,7 +1325,7 @@ JOIN (VALUES
 -- November
 ('all-saints',                                            11,  1, 'CLASS_I_FEAST',   'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- need movable logic for faithful departed
-('the-commemoration-of-all-the-faithful-departed',        11,  2, 'CLASS_I_FEAST',   'BLACK', 'normal', FALSE, 'Wikipedia 1960'),
+-- ('the-commemoration-of-all-the-faithful-departed',        11,  2, 'CLASS_I_FEAST',   'BLACK', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-charles-borromeo-bishop',                         11,  4, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('the-dedication-of-the-lateran-basilica',                11,  9, 'CLASS_II_FEAST_UNIVERSAL',  'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-martin-of-tours-bishop',                          11, 11, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
@@ -1813,6 +1813,7 @@ SELECT f.id, c.id, r.id, lc.id, 'movable', x.movable_base, x.movable_offset_days
 FROM feasts f
 JOIN calendars c ON c.code = 'ROMAN_1960'
 JOIN (VALUES
+('the-commemoration-of-all-the-faithful-departed', 'FAITHFUL_DEPARTED_1960', 0, 'CLASS_I_FEAST', 'BLACK'),
 ('pentecost-sunday', 'PENTECOST', 0, 'CLASS_I_SUNDAY', 'RED'),
 ('the-most-holy-trinity', 'PENTECOST', 7, 'CLASS_I_FEAST', 'WHITE'),
 ('the-most-holy-body-and-blood-of-christ', 'PENTECOST', 11, 'CLASS_I_FEAST', 'WHITE'),

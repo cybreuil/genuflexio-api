@@ -42,6 +42,7 @@ pub enum MovableBase {
     ChristTheKing,
     CorpusChristi,
     ThirdSundayOfSeptember,
+    FaithfulDeparted1960, // November 2, but if it falls on a Sunday, moved to November 3
 }
 
 impl TryFrom<&str> for MovableBase {
@@ -74,7 +75,8 @@ impl TryFrom<&str> for MovableBase {
             "PASSION_SUNDAY" => Ok(Self::PassionSunday),
             "MOST_HOLY_NAME_OF_JESUS_1960" => Ok(Self::MostHolyNameOfJesus1960),
             "CHRIST_THE_KING" => Ok(Self::ChristTheKing),
-            "ThirdSundayOfSeptember" => Ok(Self::ThirdSundayOfSeptember),
+            "THIRD_SUNDAY_OF_SEPTEMBER" => Ok(Self::ThirdSundayOfSeptember),
+            "FAITHFUL_DEPARTED_1960" => Ok(Self::FaithfulDeparted1960),
             _ => Err(()),
         }
     }
@@ -453,6 +455,16 @@ pub fn third_sunday_of_september(year: i32) -> NaiveDate {
 
     date
 }
+/// Returns the date of the Faithful Departed (All Souls) for the given year, considering the liturgical rules.
+/// If November 2 falls on a Sunday, the feast is moved to November 3.
+pub fn faithful_departed_1960(year: i32) -> NaiveDate {
+    let nov_2 = NaiveDate::from_ymd_opt(year, 11, 2).unwrap();
+    if nov_2.weekday() == Weekday::Sun {
+        nov_2 + Duration::days(1)
+    } else {
+        nov_2
+    }
+}
 
 /// Returns the Sunday between January 2 and January 5
 /// for the traditional Roman Calendar (1960 rubrics / 1962 Missal).
@@ -784,5 +796,6 @@ pub fn resolve_movable_date(
         MovableBase::ChristTheKing => offset(christ_the_king(year, config), offset_days),
         MovableBase::CorpusChristi => offset(corpus_christi(year, config), offset_days),
         MovableBase::ThirdSundayOfSeptember => offset(third_sunday_of_september(year), offset_days),
+        MovableBase::FaithfulDeparted1960 => offset(faithful_departed_1960(year), offset_days),
     }
 }
