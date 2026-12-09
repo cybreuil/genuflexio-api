@@ -805,7 +805,7 @@ JOIN (VALUES
 	('CLASS_III_FERIA_ADVENT', 'Férie de IIIe classe de l''Avent'),
 	('CLASS_III_VIGIL', 'Vigile de IIIe classe'),
 	('CLASS_IV_FERIA', 'Férie de IVe classe'),
-	('COMM', 'Commémoration')
+	('COMM', 'Commémoraison'
 ) AS x(code, label)
 ON r.code = x.code
 WHERE c.code = 'ROMAN_1960';

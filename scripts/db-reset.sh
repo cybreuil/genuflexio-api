@@ -199,6 +199,9 @@ echo "✅ Roman 1960 seasons seeded."
 run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960Saints.sql"
 echo "✅ Roman 1960 saints seeded."
 
+run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960FeastImages.sql"
+echo "✅ Roman 1960 feast cover images seeded."
+
 # France Traditional Calendar seeding
 run_sql "$ROOT_DIR/data/seeds/Roman_1960France/seedRoman1960France.sql"
 echo "✅ Roman France 1960 seeded."
