@@ -15,17 +15,17 @@ FROM (
     VALUES
 
     -- Fixed feasts of the Lord
-    ('the-most-holy-name-of-jesus',       '/images/feats/holy-name-of-jesus.webp'),
-    ('the-epiphany-of-the-lord',          '/images/feats/epiphany.webp'),
-    ('the-baptism-of-the-lord',           '/images/feats/baptism-of-the-lord.webp'),
-    ('the-presentation-of-the-lord',      '/images/feats/presentation-of-the-lord.webp'),
-    ('the-annunciation-of-the-lord',      '/images/feats/annunciation.webp'),
-    ('the-transfiguration-of-the-lord',   '/images/feats/transfiguration.webp'),
-    ('the-exaltation-of-the-holy-cross',  '/images/feats/exaltation-of-the-cross.webp'),
+    ('the-most-holy-name-of-jesus',       '/images/feasts/holy-name-of-jesus.webp'),
+    ('the-epiphany-of-the-lord',          '/images/feasts/epiphany.webp'),
+    ('the-baptism-of-the-lord',           '/images/feasts/baptism-of-the-lord.webp'),
+    ('the-presentation-of-the-lord',      '/images/feasts/presentation-of-the-lord.webp'),
+    ('the-annunciation-of-the-lord',      '/images/feasts/annunciation.webp'),
+    ('the-transfiguration-of-the-lord',   '/images/feasts/transfiguration.webp'),
+    ('the-exaltation-of-the-holy-cross',  '/images/feasts/exaltation-of-the-cross.webp'),
 
     -- Christmas time
-    ('christmas-vigil',                          '/images/feats/christmas-vigil.webp'),
-    ('nativity-of-the-lord',                     '/images/feats/nativity.webp'),
+    ('christmas-vigil',                          '/images/feasts/christmas-vigil.webp'),
+    ('nativity-of-the-lord',                     '/images/feasts/nativity.webp'),
     ('the-holy-family-of-jesus-mary-and-joseph', '/images/saints/saint-joseph_carracci.webp'),
     ('sixth-day-in-the-octave-of-christmas',     '/images/feasts/christmas-octave.webp'),
 
