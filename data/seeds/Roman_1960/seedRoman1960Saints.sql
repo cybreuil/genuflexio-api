@@ -85,13 +85,6 @@ INSERT INTO saints (
   228, NULL, NULL, TRUE,
   3,
   NULL, NULL, NULL
-),
-(
-  'saint-timothy-of-ephesus', 'Saint Timothy of Ephesus',
-  NULL, NULL, NULL, TRUE,
-  97, NULL, NULL, TRUE,
-  1,
-  NULL, NULL, NULL
 )
 ON CONFLICT (slug) DO NOTHING;
 
@@ -108,13 +101,6 @@ INSERT INTO saints (
   place_of_birth_id, place_of_death_id, place_of_activity_id
 ) VALUES
 (
-  'saint-ignatius-of-antioch', 'Saint Ignatius of Antioch',
-  35, NULL, NULL, TRUE,
-  108, NULL, NULL, TRUE,
-  2,
-  NULL, NULL, NULL
-),
-(
   'saint-andrew-corsini', 'Saint Andrew Corsini',
   1302, 11, 30, FALSE,
   1373, 1, 6, FALSE,
@@ -122,38 +108,10 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saint-titus-bishop', 'Saint Titus',
-  NULL, NULL, NULL, TRUE,
-  NULL, NULL, NULL, TRUE,
-  1,
-  NULL, NULL, NULL
-),
-(
-  'saint-romuald', 'Saint Romuald',
-  951, NULL, NULL, TRUE,
-  1027, 6, 19, FALSE,
-  11,
-  NULL, NULL, NULL
-),
-(
   'saint-john-of-matha', 'Saint John of Matha',
   1154, 6, 23, FALSE,
   1213, 12, 17, FALSE,
   13,
-  NULL, NULL, NULL
-),
-(
-  'saint-cyril-of-alexandria', 'Saint Cyril of Alexandria',
-  376, NULL, NULL, TRUE,
-  444, 6, 27, FALSE,
-  5,
-  NULL, NULL, NULL
-),
-(
-  'saint-matthias', 'Saint Matthias',
-  NULL, NULL, NULL, TRUE,
-  80, NULL, NULL, TRUE,
-  1,
   NULL, NULL, NULL
 ),
 (
@@ -205,20 +163,7 @@ INSERT INTO saints (
 --   4,
 --   NULL, NULL, NULL
 -- ),
-(
-  'saint-john-damascene', 'Saint John Damascene',
-  675, NULL, NULL, TRUE,
-  749, 12, 4, FALSE,
-  8,
-  NULL, NULL, NULL
-),
-(
-  'saint-john-capistran', 'Saint John Capistran',
-  1386, 6, 24, FALSE,
-  1456, 10, 23, FALSE,
-  15,
-  NULL, NULL, NULL
-)
+()
 ON CONFLICT (slug) DO NOTHING;
 
 -- ==============
@@ -233,27 +178,6 @@ INSERT INTO saints (
   place_of_birth_id, place_of_death_id, place_of_activity_id
 ) VALUES
 (
-  'saint-leo-i-the-great', 'Saint Leo I the Great',
-  400, NULL, NULL, TRUE,
-  461, 11, 10, FALSE,
-  5,
-  NULL, NULL, NULL
-),
-(
-  'saint-hermenegild', 'Saint Hermenegild',
-  564, NULL, NULL, TRUE,
-  585, 4, 13, FALSE,
-  6,
-  NULL, NULL, NULL
-),
-(
-  'saint-justin-martyr', 'Saint Justin Martyr',
-  100, NULL, NULL, TRUE,
-  165, NULL, NULL, TRUE,
-  2,
-  NULL, NULL, NULL
-),
-(
   'saints-soter-and-cajus', 'Saints Soter and Cajus',
   NULL, NULL, NULL, TRUE,
   296, NULL, NULL, TRUE,
@@ -265,20 +189,6 @@ INSERT INTO saints (
   NULL, NULL, NULL, TRUE,
   304, NULL, NULL, TRUE,
   4,
-  NULL, NULL, NULL
-),
-(
-  'saint-peter-canisius', 'Saint Peter Canisius',
-  1521, 5, 8, FALSE,
-  1597, 12, 21, FALSE,
-  16,
-  NULL, NULL, NULL
-),
-(
-  'saint-paul-of-the-cross', 'Saint Paul of the Cross',
-  1694, 1, 3, FALSE,
-  1775, 10, 18, FALSE,
-  18,
   NULL, NULL, NULL
 ),
 (
@@ -324,13 +234,6 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saint-paschal-baylon', 'Saint Paschal Baylon',
-  1540, 5, 16, FALSE,
-  1592, 5, 17, FALSE,
-  16,
-  NULL, NULL, NULL
-),
-(
   'saint-venantius', 'Saint Venantius',
   NULL, NULL, NULL, TRUE,
   250, NULL, NULL, TRUE,
@@ -365,13 +268,6 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saint-margaret-of-scotland', 'Saint Margaret of Scotland',
-  1045, NULL, NULL, TRUE,
-  1093, 11, 16, FALSE,
-  11,
-  NULL, NULL, NULL
-),
-(
   'saint-john-of-sahagun', 'Saint John of Sahagún',
   1430, 6, 24, FALSE,
   1479, 6, 11, FALSE,
@@ -383,13 +279,6 @@ INSERT INTO saints (
   1625, 9, 16, FALSE,
   1697, 6, 18, FALSE,
   17,
-  NULL, NULL, NULL
-),
-(
-  'saint-ephraem-the-syrian', 'Saint Ephraem the Syrian',
-  306, NULL, NULL, TRUE,
-  373, 6, 9, FALSE,
-  4,
   NULL, NULL, NULL
 ),
 (
@@ -442,26 +331,12 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saint-henry-ii', 'Saint Henry II',
-  972, 5, 6, FALSE,
-  1024, 7, 13, FALSE,
-  11,
-  NULL, NULL, NULL
-),
-(
   'saints-nazarius-and-celsus', 'Saints Nazarius and Celsus',
   NULL, NULL, NULL, TRUE,
   68, NULL, NULL, TRUE,
   1,
   NULL, NULL, NULL
 ),
-(
-  'saint-apollinaris-of-ravenna', 'Saint Apollinaris of Ravenna',
-  NULL, NULL, NULL, TRUE,
-  75, NULL, NULL, TRUE,
-  1,
-  NULL, NULL, NULL
-)
 ON CONFLICT (slug) DO NOTHING;
 
 -- ==============
@@ -475,20 +350,6 @@ INSERT INTO saints (
   century,
   place_of_birth_id, place_of_death_id, place_of_activity_id
 ) VALUES
-(
-  'saint-cajetan', 'Saint Cajetan',
-  1480, 10, 1, FALSE,
-  1547, 8, 7, FALSE,
-  16,
-  NULL, NULL, NULL
-),
-(
-  'saint-hyacinth-of-krakow', 'Saint Hyacinth of Kraków',
-  1185, NULL, NULL, TRUE,
-  1257, 8, 15, FALSE,
-  13,
-  NULL, NULL, NULL
-),
 (
   'saint-philip-benizi', 'Saint Philip Benizi',
   1233, 8, 15, FALSE,
@@ -573,20 +434,6 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saint-callistus-i', 'Saint Callistus I',
-  NULL, NULL, NULL, TRUE,
-  222, 10, 14, FALSE,
-  3,
-  NULL, NULL, NULL
-),
-(
-  'saint-peter-of-alcantara', 'Saint Peter of Alcantara',
-  1499, 6, 19, FALSE,
-  1562, 10, 18, FALSE,
-  16,
-  NULL, NULL, NULL
-),
-(
   'saint-hilarion', 'Saint Hilarion',
   291, NULL, NULL, TRUE,
   371, 10, 21, FALSE,
@@ -665,20 +512,6 @@ INSERT INTO saints (
   'saint-bibiana', 'Saint Bibiana',
   NULL, NULL, NULL, TRUE,
   363, 12, 2, FALSE,
-  4,
-  NULL, NULL, NULL
-),
-(
-  'saint-thomas-becket', 'Saint Thomas Becket',
-  1118, 12, 21, FALSE,
-  1170, 12, 29, FALSE,
-  12,
-  NULL, NULL, NULL
-),
-(
-  'saint-sylvester-i', 'Saint Sylvester I',
-  NULL, NULL, NULL, TRUE,
-  335, 12, 31, FALSE,
   4,
   NULL, NULL, NULL
 ),
@@ -770,13 +603,6 @@ JOIN (VALUES
   'Martina is one of the most ancient martyrs of Rome, venerated since at least the seventh century in the church at the foot of the Capitol near the Roman Forum. According to her Acts—historically uncertain but spiritually rich—she was a noble Roman Christian who refused to sacrifice to idols and endured prolonged tortures before being beheaded. Pope Honorius I built a church in her honor in 625. Her veneration received renewed impetus in 1634 when her relics were rediscovered during construction work. Urban VIII composed hymns in her honor and decreed a solemn feast. She remains a patron saint of Rome.',
   '3rd c.'
 ),
-(
-  'saint-timothy-of-ephesus',
-  'Saint Timothy of Ephesus',
-  'Bishop of Ephesus and beloved disciple of Saint Paul, to whom two New Testament epistles are addressed.',
-  'Timothy was born in Lystra in Asia Minor of a Greek father and a Jewish mother named Eunice. He encountered Saint Paul on the apostle''s second missionary journey and became his closest companion and spiritual son. Paul circumcised him to make him acceptable to Jewish communities and took him on his travels throughout Macedonia, Greece, and Asia. Two of Paul''s epistles are addressed to him, containing instructions on Church governance and pastoral care. Timothy became the first bishop of Ephesus, where he governed the community with fidelity and zeal. According to tradition, he was martyred around 97 AD while opposing a pagan festival, beaten to death by the crowd. His relics were later transferred to Constantinople.',
-  'c. 17–97'
-)
 ) AS x(slug, name, short_description, full_biography, life_label)
 ON s.slug = x.slug
 ON CONFLICT (saint_id, locale_code) DO UPDATE SET
@@ -790,13 +616,6 @@ SELECT s.id, 'en', x.name, x.short_description, x.full_biography, x.life_label
 FROM saints s
 JOIN (VALUES
 (
-  'saint-ignatius-of-antioch',
-  'Saint Ignatius of Antioch',
-  'Bishop of Antioch and apostolic Father, martyred in Rome around 108, who wrote seven celebrated letters on the way to his death.',
-  'Ignatius was the third Bishop of Antioch, possibly a disciple of the Apostle John. Condemned to die in Rome, he was transported under guard and en route wrote seven letters to various Christian communities—Ephesus, Magnesia, Tralles, Rome, Philadelphia, Smyrna, and to Bishop Polycarp—which became foundational texts of early Christian theology. In them he defended the real presence of Christ in the Eucharist, insisted on unity around the bishop, and coined the word "Catholic" to describe the universal Church. His letter to the Romans begged them not to intercede for his release, as he longed to be "ground by the teeth of beasts" to become pure bread for Christ. He was thrown to the lions in the Colosseum, becoming one of the most celebrated martyrs of antiquity.',
-  'c. 35–108'
-),
-(
   'saint-andrew-corsini',
   'Saint Andrew Corsini',
   'Carmelite friar and Bishop of Fiesole, known for his conversion from a dissolute youth to a life of extraordinary holiness.',
@@ -804,39 +623,11 @@ JOIN (VALUES
   '1302–1373'
 ),
 (
-  'saint-titus-bishop',
-  'Saint Titus',
-  'Apostolic companion of Saint Paul and first bishop of Crete, to whom an epistle in the New Testament is addressed.',
-  'Titus was a Gentile Greek who became one of Saint Paul''s most trusted collaborators. He appears in the Acts of the Apostles and in Paul''s letters as a skilled diplomat sent to resolve crises in the Corinthian church. Paul''s epistle to Titus, addressed to him as bishop of Crete, contains instructions on appointing elders, refuting false teachers, and ordering the life of the Christian community. Titus traveled to Dalmatia as a missionary and tradition holds that he returned to Crete, where he governed the Church until an advanced old age. He is venerated as the first bishop of Crete and a model of the apostolic pastor.',
-  '1st c.'
-),
-(
-  'saint-romuald',
-  'Saint Romuald',
-  'Founder of the Camaldolese Order, who reformed Benedictine monasticism through a radical embrace of the hermit life.',
-  'Romuald was born around 951 in Ravenna into the noble Onesti family. Witnessing his father kill a relative in a duel, he was overwhelmed by remorse and fled to a Benedictine monastery. After years of wandering and seeking stricter reform, he founded around 1012 the hermitage of Camaldoli in the Apennines, combining cenobitic community life with the solitary eremitic ideal. His rule blended the Rule of Saint Benedict with the traditions of the Eastern desert fathers. He reportedly aspired to martyrdom in Hungary and was prevented only by illness. He founded numerous monasteries throughout Italy and died alone in his cell in 1027. The Camaldolese congregation he founded still exists today.',
-  '951–1027'
-),
-(
   'saint-john-of-matha',
   'Saint John of Matha',
   'French theologian and co-founder of the Order of the Most Holy Trinity (Trinitarians) for the ransom of Christian captives.',
   'John of Matha was born in 1154 in Faucon, Provence. A brilliant scholar, he studied theology in Paris where he was ordained a priest. During his first Mass he received a vision of Christ with two captive men—one white, one Moorish—which he interpreted as a call to found a religious order dedicated to ransoming Christian slaves. With the hermit Felix of Valois, he obtained papal approval from Innocent III in 1198 for the Order of the Most Holy Trinity. The Trinitarians devoted a third of their revenues to redeeming captives from Muslim lands. John himself led ransom missions to Morocco and Tunisia, reportedly liberating hundreds of prisoners. He died in Rome in 1213. His order continues its charitable work to this day.',
   '1154–1213'
-),
-(
-  'saint-cyril-of-alexandria',
-  'Saint Cyril of Alexandria',
-  'Archbishop of Alexandria and Doctor of the Church, champion of the title Theotokos (Mother of God) against the Nestorian heresy.',
-  'Cyril of Alexandria was born around 376 and became Archbishop of Alexandria in 412, succeeding his uncle Theophilus. He is one of the most formidable theologians of the patristic era. His central achievement was defending, against Nestorius of Constantinople, the teaching that Mary is truly Theotokos—God-bearer or Mother of God—a title that affirms the unity of Christ''s divine and human natures. He presided at the Council of Ephesus in 431, which condemned Nestorianism and defined the Theotokos dogma. His extensive writings on the Trinity, the Incarnation, and biblical commentary have made him one of the foremost Doctors of the Church. Pope Leo XIII declared him a Doctor in 1883. His theology remains foundational for both Catholic and Orthodox Christology.',
-  'c. 376–444'
-),
-(
-  'saint-matthias',
-  'Saint Matthias',
-  'Apostle chosen by lot to replace Judas Iscariot among the Twelve, a witness to the Resurrection from the beginning.',
-  'Matthias was among the disciples of Jesus from the time of his baptism by John and was a witness to the Resurrection. After the Ascension, the community of disciples gathered in Jerusalem chose him by lot from among two candidates to fill the place left by Judas. He thus became the twelfth apostle, completing the symbolic number representing the twelve tribes of Israel. Tradition assigns him various missionary fields: Ethiopia, Colchis (modern Georgia), or Judea. According to one tradition he was stoned and beheaded by the Jews; according to another he died peacefully. His relics are venerated in Trier, Germany, at the Basilica of Saint Matthias, and in Rome at Santa Maria Maggiore.',
-  '1st c.'
 ),
 (
   'saint-gabriel-of-our-lady-of-sorrows',
@@ -886,41 +677,6 @@ JOIN (VALUES
   '†320'
 ),
 (
-  'saint-john-damascene',
-  'Saint John Damascene',
-  'Syrian monk, theologian, and Doctor of the Church, the great defender of sacred images during the Iconoclast controversy.',
-  'John of Damascus was born around 675 in Damascus into a prominent Christian family that had served the Umayyad caliphate. Educated in philosophy, theology, and the sciences, he served as a high official at the Muslim court before resigning around 706 to become a monk at the monastery of Saint Sabas near Jerusalem. From this secure position beyond Byzantine imperial reach, he composed his monumental Fount of Knowledge—a systematic summary of Christian doctrine that would profoundly influence both Eastern and Western theology. His three Discourses Against Those Who Calumniate Holy Images were a decisive defense of sacred art against Byzantine iconoclasm. He also wrote hymns, biblical commentaries, and philosophical works. Pope Leo XIII declared him a Doctor of the Church in 1890.',
-  'c. 675–749'
-),
-(
-  'saint-john-capistran',
-  'Saint John Capistran',
-  'Franciscan friar and papal legate whose preaching rallied Christian Europe and helped defeat the Ottoman siege of Belgrade in 1456.',
-  'John Capistran was born in 1386 in Capestrano in the Abruzzo. He began his career as a lawyer and governor of Perugia before a religious conversion after a period of imprisonment led him to enter the Franciscan order. He became one of the most celebrated preachers of the fifteenth century, drawing vast crowds across Italy and central Europe in campaigns against heresy and moral laxity. As papal legate he supported the crusade against the Ottoman advance and personally led contingents of Christian forces at the Battle of Belgrade in 1456, where the Ottoman besiegers under Sultan Mehmed II were decisively repelled—an event attributed widely to miraculous intervention. He died of plague a few months later at Ilok. Alexander VIII canonized him in 1690.',
-  '1386–1456'
-),
-(
-  'saint-leo-i-the-great',
-  'Saint Leo I the Great',
-  'Pope and Doctor of the Church who defined the two natures of Christ at Chalcedon and famously turned back Attila the Hun from Rome.',
-  'Leo I was born around 400 and served as pope from 440 to 461, one of the most consequential pontificates in history. A consummate theologian, his Tome—a letter to the Council of Chalcedon in 451—defined the orthodox doctrine of Christ''s two natures in one person, the foundational Christological definition of Catholic faith. With equal courage he faced the temporal crises of his era: in 452 he met Attila the Hun near Mantua and persuaded him to turn back from Rome, and in 455 he negotiated with Genseric the Vandal to spare the lives of the Roman population. His sermons and letters, marked by rhetorical power and theological depth, earned him the title "the Great." He is one of only three popes so designated.',
-  'c. 400–461'
-),
-(
-  'saint-hermenegild',
-  'Saint Hermenegild',
-  'Visigoth prince who converted from Arianism to Catholicism and was executed by his own father for refusing communion from an Arian bishop.',
-  'Hermenegild was the son of the Visigoth King Leovigild of Spain, raised in Arianism. His marriage to the Frankish Catholic princess Ingundis and the influence of Saint Leander of Seville led to his conversion to Catholic orthodoxy. When his father discovered the conversion, Hermenegild led a rebellion centered in Seville, which was eventually suppressed. Imprisoned in Tarragona, he refused on Easter Sunday 585 to receive communion from an Arian bishop sent by his father, for which Leovigild had him executed. Gregory the Great and later Pope Gregory XIII championed his veneration as a martyr for the faith. His story was pivotal in the eventual conversion of the Visigoths to Catholicism under his brother Recared.',
-  '564–585'
-),
-(
-  'saint-justin-martyr',
-  'Saint Justin Martyr',
-  'Second-century philosopher and apologist who used Greek philosophy to defend Christianity and was martyred in Rome around 165.',
-  'Justin was born around 100 AD in Flavia Neapolis (modern Nablus) in Samaria of pagan Greek parents. After studying various philosophical schools—Stoicism, Aristotelianism, Pythagoreanism—he found intellectual and spiritual fulfillment in Christianity, which he embraced as the true philosophy. He opened a school in Rome and wrote two Apologies addressed to the Emperor Antoninus Pius and the Senate, defending Christians against slanders and arguing for freedom of religion, and his Dialogue with Trypho, a debate with a Jewish scholar. His descriptions of early Christian liturgy are among our most valuable historical sources. He was denounced by a rival philosopher, tried before the prefect Rusticus, and beheaded around 165. His feast was added to the Roman calendar in 1882.',
-  'c. 100–165'
-),
-(
   'saints-soter-and-cajus',
   'Saints Soter and Cajus',
   'Two early popes honored together in the Roman calendar: Soter (†175), known for charity to prisoners, and Cajus (†296).',
@@ -933,20 +689,6 @@ JOIN (VALUES
   'Two early popes of Rome honored together: Cletus (†88), the third successor of Peter, and Marcellinus (†304), martyr of the Diocletian persecution.',
   'Cletus (also called Anacletus) was the third Bishop of Rome, succeeding Linus after Peter, governing the Church from approximately 68 to 88 AD. He is associated with the organization of the Roman presbyterate and the building of a shrine over Peter''s tomb. Marcellinus served as pope from 296 to 304, a period culminating in the Great Persecution of Diocletian. His memory was complicated by accusations of apostasy made by Donatists, though these are disputed by Catholic tradition. Both popes'' names appear in the Roman Canon of the Mass, attesting to their deep integration into Roman liturgical memory from the earliest centuries.',
   'Cletus †c. 88, Marcellinus †304'
-),
-(
-  'saint-peter-canisius',
-  'Saint Peter Canisius',
-  'Jesuit theologian and Doctor of the Church, the "Second Apostle of Germany," whose catechisms consolidated the Catholic Reformation.',
-  'Peter Canisius was born in Nijmegen in 1521 and entered the Society of Jesus after studying under Peter Faber at Cologne. He became one of the most effective instruments of the Catholic Reformation in German-speaking lands, working tirelessly in Bavaria, Austria, Bohemia, and Switzerland as a preacher, teacher, and organizer. His three catechisms—from the small children''s summary to the comprehensive Summa—were translated into fifteen languages and ran to hundreds of editions, countering Protestant influence at the popular level. He founded colleges and revitalized Catholic intellectual life across the region. Pius IX canonized and declared him a Doctor of the Church simultaneously in 1925.',
-  '1521–1597'
-),
-(
-  'saint-paul-of-the-cross',
-  'Saint Paul of the Cross',
-  'Founder of the Passionists, Italian mystic whose spirituality centered on contemplation of Christ''s Passion.',
-  'Paul Danei was born in Ovada, Liguria, in 1694. After a period of intense mystical prayer and penance, he received in a vision the inspiration to found a congregation dedicated to preaching the Passion of Christ and to maintaining perpetual memory of his sufferings. He wrote a rule in 1720, and after years of delay and trial the Congregation of the Passion (Passionists) was formally approved in 1741. He spent decades as an itinerant missionary in central Italy, renowned for conversions, miracles, and mystical gifts. He also worked for the reconciliation of England to the Church, a cause close to his heart. He died in Rome in 1775 and was canonized by Pius IX in 1867.',
-  '1694–1775'
 ),
 (
   'saint-peter-of-verona',
@@ -989,13 +731,6 @@ JOIN (VALUES
   '1084–1160'
 ),
 (
-  'saint-paschal-baylon',
-  'Saint Paschal Baylon',
-  'Franciscan lay brother of Spain whose burning love for the Eucharist made him the patron of Eucharistic congresses.',
-  'Paschal Baylon was born in 1540 in Torre Hermosa, Aragon, on Whit Sunday—which gave him his name. He spent his youth as a shepherd before entering the Franciscan order as a lay brother around 1564. Stationed in various friaries in Valencia, he was characterized by extreme humility, austerity, and above all a mystical devotion to the Blessed Sacrament. He would spend hours kneeling before the tabernacle in states of ecstasy. He was sent on a diplomatic mission to France during a dangerous period of religious wars, and tradition holds he defended the Catholic doctrine of the Eucharist before hostile Calvinist crowds. He died in 1592 in the act of adoration as Mass was being sung. Leo XIII proclaimed him patron of all Eucharistic congresses in 1897.',
-  '1540–1592'
-),
-(
   'saint-venantius',
   'Saint Venantius',
   'Teenage martyr of Camerino, Italy, who suffered a series of ingenious tortures before being beheaded around 250.',
@@ -1016,13 +751,7 @@ JOIN (VALUES
   'Ascanio Caracciolo was born in 1563 in Villa Santa Maria, Abruzzo, of a noble family. After a serious skin disease he attributed to miraculous cure, he devoted himself to God and was ordained a priest. Through a mistaken delivery of a letter intended for another Ascanio Caracciolo, he was drawn into co-founding with John Augustine Adorno the Clerks Regular Minor in 1588, confirmed by Sixtus V. The congregation was distinctive for its fourth vow never to accept any ecclesiastical dignities and for introducing perpetual adoration before the Blessed Sacrament, alternating day and night. Francis refused the generalship of his order multiple times and all episcopal appointments. He died in 1608 at Agnone. He was canonized by Pius VII in 1807.',
   '1563–1608'
 ),
-(
-  'saint-margaret-of-scotland',
-  'Saint Margaret of Scotland',
-  'Queen of Scotland, born a princess of the English royal house, who reformed the Scottish Church and was a mother of remarkable piety.',
-  'Margaret was born around 1045 in Hungary where her father, Edward the Exile, was in hiding. She came to England around 1057 and after the Norman Conquest fled to Scotland, where she married King Malcolm III around 1070. As queen she had enormous spiritual and civilizing influence: she reformed Scottish liturgical practice to conform to Roman usage, introduced regular confession and communion, promoted care of the poor—personally serving orphans and beggars before eating herself—and supported monastic foundations including Dunfermline Abbey. She bore eight children, three of whom became saints or pious rulers. She died on November 16, 1093, four days after hearing of her husband''s death in battle. Innocent IV canonized her in 1250.',
-  'c. 1045–1093'
-),
+
 (
   'saint-john-of-sahagun',
   'Saint John of Sahagun',
@@ -1036,13 +765,6 @@ JOIN (VALUES
   'Bishop of Padua and Cardinal, champion of reform and education, who promoted Church unity and friendship with scholars of his day.',
   'Gregory Barbarigo was born in Venice in 1625 to a noble family. Educated in law, he was drawn to religious life through the influence of Fabio Chigi (later Alexander VII) at the Congress of Munster. Ordained priest, he became Bishop of Bergamo in 1657 and then of Padua in 1664, where he served until his death in 1697. His episcopate was a model of Tridentine reform: he founded a seminary with a remarkable printing press producing books in Eastern languages to promote dialogue with Eastern Christians, built up the diocesan library, and maintained warm relationships with thinkers of his day. He was deeply committed to the reunion of separated Eastern Christians with Rome. John XXIII canonized him in 1960.',
   '1625–1697'
-),
-(
-  'saint-ephraem-the-syrian',
-  'Saint Ephraem the Syrian',
-  'Deacon, Doctor of the Church, and greatest poet of early Christianity, who composed vast hymns to combat heresy and teach the faith.',
-  'Ephraem was born around 306 in Nisibis, in what is now southeastern Turkey, possibly of Christian parents. He spent most of his life in Nisibis as a teacher and writer. When Nisibis was ceded to Persia in 363 he moved to Edessa, where he lived as a deacon until his death in 373. His literary output was extraordinary: commentaries on Scripture, doctrinal prose works, and above all hymns—hundreds of them—written to counter Gnostic and Arian songs circulating among the people, and to convey orthodox teaching through poetry. His Nativity and Epiphany hymns are among the masterpieces of early Christian literature. He also organized charitable relief during a famine shortly before his death. Benedict XV declared him a Doctor of the Church in 1920.',
-  'c. 306–373'
 ),
 (
   'saint-juliana-falconieri',
@@ -1092,39 +814,11 @@ JOIN (VALUES
   'c. 995–1073'
 ),
 (
-  'saint-henry-ii',
-  'Saint Henry II',
-  'Holy Roman Emperor, the last of the Ottonian dynasty, who governed with piety and is the only German emperor canonized by the Church.',
-  'Henry II was born in 972 and became Holy Roman Emperor in 1014, the last of the Saxon Ottonian line. His reign was marked by constant military campaigns to preserve the empire, but equally by deep religious engagement. He worked closely with Pope Benedict VIII in the reform of the Church, supported the Cluny reform movement, founded the diocese of Bamberg to Christianize Slavic territories, and endowed numerous abbeys and churches. He and his wife Cunigunde lived, according to tradition, in a Josephite marriage of mutual continence. He died in 1024 without heirs. Eugenius III canonized him in 1146 and Innocent III canonized Cunigunde in 1200.',
-  '972–1024'
-),
-(
   'saints-nazarius-and-celsus',
   'Saints Nazarius and Celsus',
   'Roman martyr Nazarius and his young companion Celsus, whose relics were discovered by Saint Ambrose in Milan in 395.',
   'Nazarius was a Roman Christian of the apostolic era, the son of a pagan father and a Christian mother, who undertook missionary journeys through Gaul and northern Italy before being arrested and executed in Milan under Nero around 68 AD. His young companion Celsus, a boy he had baptized, was martyred with him. Their cult was largely forgotten until Saint Ambrose, guided by a dream, discovered their relics near Milan in 395—finding the blood still liquid and the head intact, which he interpreted as a miracle. He placed their relics in the Basilica Apostolorum (now San Nazaro Maggiore) in Milan. Ambrose''s letter describing the discovery is one of the earliest accounts of relic translation.',
   'c. 1st c.'
-),
-(
-  'saint-apollinaris-of-ravenna',
-  'Saint Apollinaris of Ravenna',
-  'First bishop and patron of Ravenna, traditionally a disciple of Saint Peter, martyred around 75 AD.',
-  'Apollinaris is venerated as the first bishop of Ravenna and one of the earliest martyrs of northern Italy. According to tradition, he was a native of Antioch brought to Rome by Saint Peter himself and sent to evangelize Ravenna, where he established the Christian community. His Acts describe multiple arrests, tortures, and exiles before his final martyrdom around 75 AD. The great Basilica of Sant''Apollinare in Classe outside Ravenna, built in the sixth century, is one of the jewels of Byzantine art and architecture and a testament to the antiquity of his cult. Though the historical details of his life are uncertain, his veneration as founder and patron of the Church of Ravenna is among the most ancient in the Latin West.',
-  'c. 1st c.'
-),
-(
-  'saint-cajetan',
-  'Saint Cajetan',
-  'Co-founder of the Theatines, Italian reformer who renewed priestly life through apostolic poverty and founded pawnshops for the poor.',
-  'Gaetano di Thiene was born in 1480 in Vicenza to a noble Venetian family. After studies in Padua and service in the papal curia, he was ordained a priest and devoted himself entirely to charitable works and apostolic ministry. In 1524, with Gian Pietro Carafa (later Paul IV), he co-founded the Congregation of Clerks Regular (Theatines), a community of priests living in apostolic poverty without fixed revenues to renew priestly life by example. He also founded the first Christian monte di pieta (pawnshop) in Venice and Naples to combat usury. His spirituality centered on profound devotion to the Infant Jesus and to Providence. He died in Naples in 1547 and was canonized by Clement X in 1671.',
-  '1480–1547'
-),
-(
-  'saint-hyacinth-of-krakow',
-  'Saint Hyacinth of Krakow',
-  'Polish Dominican friar called the "Apostle of Poland," who evangelized vast regions of northern and eastern Europe.',
-  'Hyacinth was born around 1185 of a noble Polish family and was received into the Dominican order personally by Saint Dominic in Rome around 1220. Returning to Poland, he became the instrument by which the Dominican order spread through Poland, Prussia, Pomerania, Denmark, Sweden, Norway, Lithuania, Russia, and beyond. He founded the Dominican province of Poland and traveled tirelessly through pagan and schismatic territories. A celebrated episode at Kiev describes him carrying the Blessed Sacrament and a heavy alabaster statue of the Virgin across a river while Mongols sacked the city. He died in Krakow in 1257. Clement VIII canonized him in 1594.',
-  'c. 1185–1257'
 ),
 (
   'saint-philip-benizi',
@@ -1195,20 +889,6 @@ JOIN (VALUES
   '1003–1066'
 ),
 (
-  'saint-callistus-i',
-  'Saint Callistus I',
-  'Pope and martyr, former slave who became Bishop of Rome and whose merciful policies toward sinners caused controversy with the rigorists.',
-  'Callistus had a dramatic life before his papacy: born a slave, he was entrusted with a bank by his master which failed, was imprisoned, freed, again arrested, and sent to the mines of Sardinia before being freed through the influence of Pope Victor I. Under Zephyrinus he administered the Roman cemetery on the Appian Way now bearing his name. Elected pope in 217, he was opposed by the rigorist Hippolytus who disputed both his theology and his pastoral policies—particularly his readiness to reconcile apostates and adulterers through penance. His decrees on marriage, recognizing unions between free women and slaves as valid, were seen as revolutionary. He was martyred around 222, reportedly thrown into a well. The Catacombs of Callistus on the Appian Way are among the most important Christian archaeological sites in Rome.',
-  '†c. 222'
-),
-(
-  'saint-peter-of-alcantara',
-  'Saint Peter of Alcantara',
-  'Spanish Franciscan mystic and reformer, spiritual director of Saint Teresa of Avila, who lived in legendary austerity.',
-  'Peter Garavito was born in 1499 in Alcantara, Extremadura. He entered the Franciscan order at sixteen and pursued a path of radical austerity that became legendary: he slept only one and a half hours per night, ate once every three days, wore no shoes, and his cell was reportedly too small to lie down in. He reformed the Franciscan order in Spain, founding the "Alcantarine" stricter observance. His most celebrated contribution to Church history was his role as spiritual director and advocate of Saint Teresa of Avila, whose mystical experiences he examined and confirmed when others doubted her. Teresa described him as wasted and emaciated, seeming made of roots and bark rather than flesh. He was canonized by Clement IX in 1669.',
-  '1499–1562'
-),
-(
   'saint-hilarion',
   'Saint Hilarion',
   'Father of Palestinian monasticism, disciple of Saint Anthony the Great, who brought the eremitic life from Egypt to the Holy Land.',
@@ -1276,20 +956,7 @@ JOIN (VALUES
   'Bibiana (also known as Viviana) was a Roman Christian maiden who suffered martyrdom, according to tradition, around 363 during the persecution of Julian the Apostate. Her Acts describe how her family was destroyed: her father Flavian, a former prefect, was branded with a hot iron and left to die; her mother Dafrosa was beheaded; and Bibiana and her sister Demetria were left without resources to renounce their faith by want. Demetria died of shock at the judge''s feet; Bibiana was tied to a column and beaten with leaded cords until dead. Pope Simplicius built a basilica over her burial place on the Esquiline Hill. Pope Urban VIII renovated it in 1625 and commissioned the famous statue of the saint by Bernini, which still stands in the church. She is invoked against headaches and epilepsy.',
   '†c. 363'
 ),
-(
-  'saint-thomas-becket',
-  'Saint Thomas Becket',
-  'Archbishop of Canterbury and martyr, murdered in his cathedral by knights of King Henry II in 1170 for defending the freedom of the Church.',
-  'Thomas Becket was born in London in 1118 of Norman parents. He rose through royal service to become Chancellor of England and close friend of Henry II, who appointed him Archbishop of Canterbury in 1162 hoping to control the Church through him. Instead, Thomas underwent a conversion of life and became a fierce defender of ecclesiastical liberties against royal encroachment. A prolonged conflict over the Constitutions of Clarendon drove him into exile in France for six years. Returning in 1170 after a partial reconciliation, he resumed the struggle. On December 29, 1170, four knights acting on the king''s angry words entered Canterbury Cathedral and struck him down at the altar steps. He was canonized by Alexander III in 1173—less than three years after his death—and his shrine at Canterbury became the most popular pilgrimage site in England until its destruction by Henry VIII.',
-  '1118–1170'
-),
-(
-  'saint-sylvester-i',
-  'Saint Sylvester I',
-  'Pope who governed the Church during the reign of Constantine the Great, overseeing the Council of Nicaea and the first great basilicas of Rome.',
-  'Sylvester I served as Bishop of Rome from 314 to 335, during the transformative reign of the Emperor Constantine. Though he did not personally preside at the Council of Nicaea in 325 (he was represented by legates), that foundational council occurred during his pontificate and defined the Nicene Creed against Arianism. Constantine''s patronage enabled the construction of the first great Christian basilicas of Rome: the Lateran Basilica (consecrated in 324), Old Saint Peter''s on the Vatican, Santa Croce in Gerusalemme, and others. Rich legends accumulated around him, including the false Donation of Constantine; the historical Sylvester was primarily a consolidator of the Church''s new public status. He died on December 31, 335, and his feast is kept on the last day of the year.',
-  '†335'
-),
+
 (
   'saint-giles-abbot',
   'Saint Giles',
