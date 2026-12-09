@@ -406,8 +406,12 @@ pub async fn get_feast_by_slug(
 			f.default_name,
 			f.feast_type,
 			ft.name,
-			ft.description
+			ft.description,
+			f.cover_image_id,
+			fci.image_url AS cover_image_url
 		FROM feasts f
+		LEFT JOIN images fci
+			ON f.cover_image_id = fci.id
 		LEFT JOIN feast_translations ft
 			ON f.id = ft.feast_id
 			AND ft.locale_code = $2

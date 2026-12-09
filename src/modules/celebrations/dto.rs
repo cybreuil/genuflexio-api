@@ -194,8 +194,8 @@ impl CelebrationRow {
             feast_type: Some(feast.feast_type),
             feast_name: Some(feast.name),
             feast_description: feast.description,
-            feast_cover_image_id: None,
-            feast_cover_image_url: None,
+            feast_cover_image_id: feast.cover_image_id,
+            feast_cover_image_url: feast.cover_image_url,
             liturgical_color_name: Some(color.label),
             liturgical_color_hex: Some(color.hex),
             rank_code: Some(rank.code),
@@ -212,6 +212,8 @@ pub struct FeastRow {
     pub name: String,
     pub description: Option<String>,
     pub feast_type: String,
+    pub cover_image_id: Option<i32>,
+    pub cover_image_url: Option<String>,
 }
 
 #[derive(Debug, Serialize, FromRow)]
