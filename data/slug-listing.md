@@ -282,14 +282,18 @@ tuesday-in-the-octave-of-easter
 tuesday-of-holy-week
 wednesday-in-the-octave-of-easter
 wednesday-of-holy-week
+our-lady-of-mount-carmel
+saint-joseph-spouse-of-mary
+saint-joseph-the-worker
 
 -- Saints seeded in seedRomanSaints
 
-// dedication-basilica-santa-maria-maggiore
-first-martyrs-of-holy-roman-church
-holy-guardian-angels
 holy-innocents
-our-lady-of-mount-carmel
+saint-mary
+saint-joseph
+saint-john-the-baptist
+saint-anne
+saint-joachim
 saint-achilleus
 saint-adalbert
 saint-agatha
@@ -404,8 +408,6 @@ saint-john-xxiii
 saint-josaphat
 saint-joseph-calasanz
 saint-josephine-bakhita
-saint-joseph-spouse-of-mary
-saint-joseph-the-worker
 saint-juan-diego-cuauhtlatoatzin
 saint-jude-apostle
 saint-justin-martyr
@@ -473,7 +475,6 @@ saint-sebastian
 saint-sharbel-makhluf
 saint-simon-apostle
 saint-sixtus-ii-and-companions
-saints-michael-gabriel-and-raphael
 saint-stanislaus
 saint-stephen-martyr
 saint-stephen-of-hungary
@@ -533,13 +534,12 @@ jesus-christ-the-eternal-high-priest
 our-lady-of-mercy
 our-lady-of-the-pillar
 saint-eulalia-of-merida-virgin-and-martyr
-saint-eulogius-of-cordoba-bishop
+saint-eulogius-of-cordoba-bishop-and-martyr
 saint-ezequiel-moreno-bishop
 saint-ferdinand
 saint-francis-borgia-priest
 saint-hermenegild-martyr
 saint-ildephonsus-of-toledo-bishop
-saint-isidore-of-seville-bishop-and-doctor
 saint-isidore-the-farmer
 saint-joaquina-vedruna
 saint-jose-de-anchieta-missionary
@@ -566,7 +566,6 @@ saint-francis-borgia
 saint-fructuosus
 saint-hermenegild
 saint-ildephonsus-of-toledo
-saint-isidore-of-seville
 saint-isidore-the-farmer
 saint-joaquina-vedruna
 saint-jose-de-anchieta

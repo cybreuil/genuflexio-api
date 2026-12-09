@@ -198,13 +198,13 @@ INSERT INTO saints (
   century,
   place_of_birth_id, place_of_death_id, place_of_activity_id
 ) VALUES
-(
-  'the-forty-martyrs-of-sebaste', 'The Forty Martyrs of Sebaste',
-  NULL, NULL, NULL, TRUE,
-  320, 3, 10, FALSE,
-  4,
-  NULL, NULL, NULL
-),
+-- (
+--   'the-forty-martyrs-of-sebaste', 'The Forty Martyrs of Sebaste',
+--   NULL, NULL, NULL, TRUE,
+--   320, 3, 10, FALSE,
+--   4,
+--   NULL, NULL, NULL
+-- ),
 (
   'saint-john-damascene', 'Saint John Damascene',
   675, NULL, NULL, TRUE,
