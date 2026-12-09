@@ -59,7 +59,28 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saints-marius-martha-audifax-abachum', 'Saints Marius, Martha, Audifax and Abachum',
+  'saint-marius', 'Saint Marius',
+  NULL, NULL, NULL, TRUE,
+  270, NULL, NULL, TRUE,
+  3,
+  NULL, NULL, NULL
+),
+(
+  'saint-martha-of-persia', 'Saint Martha',
+  NULL, NULL, NULL, TRUE,
+  270, NULL, NULL, TRUE,
+  3,
+  NULL, NULL, NULL
+),
+(
+  'saint-audifax', 'Saint Audifax',
+  NULL, NULL, NULL, TRUE,
+  270, NULL, NULL, TRUE,
+  3,
+  NULL, NULL, NULL
+),
+(
+  'saint-abachum', 'Saint Abachum',
   NULL, NULL, NULL, TRUE,
   270, NULL, NULL, TRUE,
   3,
@@ -129,7 +150,14 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saints-faustinus-and-jovita', 'Saints Faustinus and Jovita',
+  'saint-faustinus-of-brescia', 'Saint Faustinus',
+  NULL, NULL, NULL, TRUE,
+  121, NULL, NULL, TRUE,
+  2,
+  NULL, NULL, NULL
+),
+(
+  'saint-jovita', 'Saint Jovita',
   NULL, NULL, NULL, TRUE,
   121, NULL, NULL, TRUE,
   2,
@@ -149,13 +177,7 @@ ON CONFLICT (slug) DO NOTHING;
 -- MARCH
 -- ==============
 
-INSERT INTO saints (
-  slug, default_name,
-  birth_year, birth_month, birth_day, birth_is_approximate,
-  death_year, death_month, death_day, death_is_approximate,
-  century,
-  place_of_birth_id, place_of_death_id, place_of_activity_id
-) VALUES
+
 -- (
 --   'the-forty-martyrs-of-sebaste', 'The Forty Martyrs of Sebaste',
 --   NULL, NULL, NULL, TRUE,
@@ -163,8 +185,6 @@ INSERT INTO saints (
 --   4,
 --   NULL, NULL, NULL
 -- ),
-()
-ON CONFLICT (slug) DO NOTHING;
 
 -- ==============
 -- APRIL
@@ -178,14 +198,28 @@ INSERT INTO saints (
   place_of_birth_id, place_of_death_id, place_of_activity_id
 ) VALUES
 (
-  'saints-soter-and-cajus', 'Saints Soter and Cajus',
+  'saint-soter', 'Saint Soter',
+  NULL, NULL, NULL, TRUE,
+  175, NULL, NULL, TRUE,
+  2,
+  NULL, NULL, NULL
+),
+(
+  'saint-cajus', 'Saint Cajus',
   NULL, NULL, NULL, TRUE,
   296, NULL, NULL, TRUE,
   3,
   NULL, NULL, NULL
 ),
 (
-  'saints-cletus-and-marcellinus', 'Saints Cletus and Marcellinus',
+  'saint-cletus', 'Saint Cletus',
+  NULL, NULL, NULL, TRUE,
+  88, NULL, NULL, TRUE,
+  1,
+  NULL, NULL, NULL
+),
+(
+  'saint-marcellinus-pope', 'Saint Marcellinus',
   NULL, NULL, NULL, TRUE,
   304, NULL, NULL, TRUE,
   4,
@@ -219,8 +253,9 @@ INSERT INTO saints (
   15,
   NULL, NULL, NULL
 ),
+-- Nereus, Achilleus and Pancras are already seeded in ROMAN_GENERAL
 (
-  'saints-nereus-achilleus-domitilla-pancras', 'Saints Nereus, Achilleus, Domitilla and Pancras',
+  'saint-domitilla', 'Saint Domitilla',
   NULL, NULL, NULL, TRUE,
   NULL, NULL, NULL, TRUE,
   2,
@@ -289,7 +324,14 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saints-john-and-paul-martyrs', 'Saints John and Paul',
+  'saint-john-martyr-of-rome', 'Saint John',
+  NULL, NULL, NULL, TRUE,
+  362, 6, 26, FALSE,
+  4,
+  NULL, NULL, NULL
+),
+(
+  'saint-paul-martyr-of-rome', 'Saint Paul',
   NULL, NULL, NULL, TRUE,
   362, 6, 26, FALSE,
   4,
@@ -316,6 +358,7 @@ INSERT INTO saints (
   century,
   place_of_birth_id, place_of_death_id, place_of_activity_id
 ) VALUES
+-- Exception: kept as a group (like the Holy Innocents)
 (
   'seven-holy-brothers-martyrs', 'The Seven Holy Brothers',
   NULL, NULL, NULL, TRUE,
@@ -331,12 +374,19 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 (
-  'saints-nazarius-and-celsus', 'Saints Nazarius and Celsus',
+  'saint-nazarius', 'Saint Nazarius',
   NULL, NULL, NULL, TRUE,
   68, NULL, NULL, TRUE,
   1,
   NULL, NULL, NULL
 ),
+(
+  'saint-celsus', 'Saint Celsus',
+  NULL, NULL, NULL, TRUE,
+  68, NULL, NULL, TRUE,
+  1,
+  NULL, NULL, NULL
+)
 ON CONFLICT (slug) DO NOTHING;
 
 -- ==============
@@ -453,6 +503,13 @@ INSERT INTO saints (
   century,
   place_of_birth_id, place_of_death_id, place_of_activity_id
 ) VALUES
+(
+  'saint-felicity-of-rome', 'Saint Felicity of Rome',
+  NULL, NULL, NULL, TRUE,
+  165, NULL, NULL, TRUE,
+  2,
+  NULL, NULL, NULL
+),
 (
   'saint-andrew-avellino', 'Saint Andrew Avellino',
   1521, NULL, NULL, TRUE,
@@ -576,10 +633,31 @@ JOIN (VALUES
   '3rd c.'
 ),
 (
-  'saints-marius-martha-audifax-abachum',
-  'Saints Marius, Martha, Audifax and Abachum',
-  'A Persian noble family who came to Rome on pilgrimage and were martyred for burying Christian martyrs.',
-  'Marius was a Persian nobleman who, with his wife Martha and their two sons Audifax and Abachum, traveled to Rome around 270 AD drawn by devotion to the apostles'' tombs and to the martyrs of their age. They ministered to Christians condemned to forced labor in the quarries and collected the relics of those executed. Arrested for their pious work, they were tortured and executed: the sons by beheading, Martha by drowning, and Marius by being burned alive. Their story, preserved in acts of uncertain historical value, reflects the reality of Persian Christians who venerated the Roman martyrs. They are honored as a family united in faith and sacrifice.',
+  'saint-marius',
+  'Saint Marius',
+  'Persian nobleman who came to Rome on pilgrimage with his family and was martyred for burying Christian martyrs.',
+  'Marius was a Persian nobleman who, with his wife Martha and their two sons Audifax and Abachum, traveled to Rome around 270 AD drawn by devotion to the apostles'' tombs and to the martyrs of their age. They ministered to Christians condemned to forced labor in the quarries and collected the relics of those executed. Arrested for their pious work, the family was tortured and executed; Marius himself was burned alive. His story, preserved in acts of uncertain historical value, reflects the reality of Persian Christians who venerated the Roman martyrs. He is honored with his family on January 19.',
+  '†c. 270'
+),
+(
+  'saint-martha-of-persia',
+  'Saint Martha',
+  'Persian noblewoman, wife of Saint Marius, martyred in Rome with her husband and sons for caring for persecuted Christians.',
+  'Martha was the wife of the Persian nobleman Marius and mother of Audifax and Abachum. Around 270 AD the family came to Rome on pilgrimage to the tombs of the apostles and devoted themselves to assisting imprisoned Christians and burying the bodies of the martyrs. Arrested for this work, Martha was tortured and, according to her Acts, drowned. She is venerated together with her husband and sons as a family united in faith and sacrifice, and her name is distinct from that of Saint Martha of Bethany.',
+  '†c. 270'
+),
+(
+  'saint-audifax',
+  'Saint Audifax',
+  'Son of Saints Marius and Martha, martyred in Rome around 270 AD with his family for burying Christian martyrs.',
+  'Audifax was one of the two sons of the Persian nobles Marius and Martha. He accompanied his parents and his brother Abachum on pilgrimage to Rome around 270 AD, where the family dedicated themselves to the care of persecuted Christians and the burial of the martyrs. Arrested for this charity, Audifax was tortured and beheaded along with his brother. He is honored with his family on January 19 in the traditional Roman calendar.',
+  '†c. 270'
+),
+(
+  'saint-abachum',
+  'Saint Abachum',
+  'Son of Saints Marius and Martha, martyred in Rome around 270 AD with his family for burying Christian martyrs.',
+  'Abachum was the brother of Audifax and son of the Persian nobles Marius and Martha. The family traveled to Rome around 270 AD out of devotion to the tombs of the apostles and spent themselves in service to imprisoned Christians and in the burial of those executed for the faith. Arrested for this work, Abachum was tortured and beheaded with his brother. He is venerated with his whole family on January 19 as a witness of filial faith and martyrdom.',
   '†c. 270'
 ),
 (
@@ -602,7 +680,7 @@ JOIN (VALUES
   'Roman virgin and martyr, patron of Rome, venerated from early Christian times on the Forum.',
   'Martina is one of the most ancient martyrs of Rome, venerated since at least the seventh century in the church at the foot of the Capitol near the Roman Forum. According to her Acts—historically uncertain but spiritually rich—she was a noble Roman Christian who refused to sacrifice to idols and endured prolonged tortures before being beheaded. Pope Honorius I built a church in her honor in 625. Her veneration received renewed impetus in 1634 when her relics were rediscovered during construction work. Urban VIII composed hymns in her honor and decreed a solemn feast. She remains a patron saint of Rome.',
   '3rd c.'
-),
+)
 ) AS x(slug, name, short_description, full_biography, life_label)
 ON s.slug = x.slug
 ON CONFLICT (saint_id, locale_code) DO UPDATE SET
@@ -644,10 +722,17 @@ JOIN (VALUES
   '†269'
 ),
 (
-  'saints-faustinus-and-jovita',
-  'Saints Faustinus and Jovita',
-  'Brothers from Brescia who were martyred under the Emperor Hadrian around 121 AD for preaching the Christian faith.',
-  'Faustinus and Jovita were brothers from Brescia in northern Italy who lived during the reign of the Emperor Hadrian. According to their Acts—whose historicity is not certain—Faustinus was a priest and Jovita a deacon, and they were arrested for openly preaching Christianity and refusing to offer sacrifice to the pagan gods. They endured numerous tortures with miraculous steadfastness before being beheaded around 121 AD. The ancient basilica of Brescia, one of the earliest Christian buildings in northern Italy, was dedicated to them. They remain the principal patron saints of the city of Brescia and their cult has been continuous since the earliest Christian centuries there.',
+  'saint-faustinus-of-brescia',
+  'Saint Faustinus',
+  'Priest of Brescia, martyred with his brother Jovita under the Emperor Hadrian around 121 AD for preaching the Christian faith.',
+  'Faustinus was a Christian of Brescia in northern Italy who lived during the reign of the Emperor Hadrian. According to his Acts—whose historicity is not certain—he was a priest and, together with his brother the deacon Jovita, was arrested for openly preaching Christianity and refusing to offer sacrifice to the pagan gods. The brothers endured numerous tortures with miraculous steadfastness before being beheaded around 121 AD. The ancient basilica of Brescia, one of the earliest Christian buildings in northern Italy, was dedicated to them, and Faustinus remains with his brother a principal patron saint of the city.',
+  '†c. 121'
+),
+(
+  'saint-jovita',
+  'Saint Jovita',
+  'Deacon of Brescia, martyred with his brother Faustinus under the Emperor Hadrian around 121 AD.',
+  'Jovita was the brother of Saint Faustinus and, according to their Acts, a deacon of the Church of Brescia. Arrested with his brother for preaching Christianity and refusing to sacrifice to the pagan gods, he endured a series of tortures and was finally beheaded around 121 AD during the reign of Hadrian. The two brothers have been venerated together in Brescia since the earliest Christian centuries, and they are honored as co-patrons of the city on February 15.',
   '†c. 121'
 ),
 (
@@ -677,18 +762,32 @@ JOIN (VALUES
   '†320'
 ),
 (
-  'saints-soter-and-cajus',
-  'Saints Soter and Cajus',
-  'Two early popes honored together in the Roman calendar: Soter (†175), known for charity to prisoners, and Cajus (†296).',
-  'Soter served as Bishop of Rome from about 166 to 175. Dionysius of Corinth praised him for his generosity in sending material aid to all the churches and for welcoming and consoling Christians condemned to mines. Cajus served as Bishop of Rome from 283 to 296, during the reigns of Numerianus and Diocletian. According to tradition he was related to the Emperor Diocletian and used his position to protect Christians. He is said to have lived hidden in catacombs for eight years and was venerated as a martyr, though his martyrdom is not historically certain. Both popes were honored together in the traditional Roman calendar on April 22.',
-  'Soter †175, Cajus †296'
+  'saint-soter',
+  'Saint Soter',
+  'Pope from about 166 to 175, remembered for his generosity toward poor churches and Christians condemned to the mines.',
+  'Soter served as Bishop of Rome from about 166 to 175. Dionysius of Corinth, in a letter preserved by Eusebius, praised him for continuing the Roman custom of sending material aid to all the churches and for welcoming and consoling Christians condemned to the mines with fatherly affection. He is sometimes credited with establishing Easter as an annual festival in Rome. Though honored as a martyr in the traditional calendar, the circumstances of his death are not known with certainty. He was commemorated together with Pope Cajus on April 22.',
+  '†175'
 ),
 (
-  'saints-cletus-and-marcellinus',
-  'Saints Cletus and Marcellinus',
-  'Two early popes of Rome honored together: Cletus (†88), the third successor of Peter, and Marcellinus (†304), martyr of the Diocletian persecution.',
-  'Cletus (also called Anacletus) was the third Bishop of Rome, succeeding Linus after Peter, governing the Church from approximately 68 to 88 AD. He is associated with the organization of the Roman presbyterate and the building of a shrine over Peter''s tomb. Marcellinus served as pope from 296 to 304, a period culminating in the Great Persecution of Diocletian. His memory was complicated by accusations of apostasy made by Donatists, though these are disputed by Catholic tradition. Both popes'' names appear in the Roman Canon of the Mass, attesting to their deep integration into Roman liturgical memory from the earliest centuries.',
-  'Cletus †c. 88, Marcellinus †304'
+  'saint-cajus',
+  'Saint Cajus',
+  'Pope from 283 to 296, said to be a relative of Diocletian, who protected Christians during the years before the Great Persecution.',
+  'Cajus (or Gaius) served as Bishop of Rome from 283 to 296, during the reigns of Numerianus and Diocletian. According to tradition he was of Dalmatian origin and related to the Emperor Diocletian, and he used his position to protect Christians. He is said to have decreed that a man must pass through the minor orders before becoming a bishop, and to have lived hidden in the catacombs for eight years. He was venerated as a martyr, though his martyrdom is not historically certain. He was commemorated with Pope Soter on April 22 in the traditional Roman calendar.',
+  '†296'
+),
+(
+  'saint-cletus',
+  'Saint Cletus',
+  'Third Bishop of Rome after Peter, who governed the Church from about 76 to 88 and is named in the Roman Canon.',
+  'Cletus (also called Anacletus) was the third Bishop of Rome, succeeding Linus after Peter and governing the Church from approximately 76 to 88 AD. Tradition associates him with the organization of the Roman presbyterate, dividing the city into twenty-five parishes, and with the building of a memorial shrine over the tomb of Saint Peter. His name appears in the Roman Canon of the Mass, attesting to his deep integration into Roman liturgical memory from the earliest centuries. He was commemorated with Pope Marcellinus on April 26 in the traditional calendar.',
+  '†c. 88'
+),
+(
+  'saint-marcellinus-pope',
+  'Saint Marcellinus',
+  'Pope from 296 to 304, who died during the Great Persecution of Diocletian and is named in the Roman Canon.',
+  'Marcellinus served as Bishop of Rome from 296 to 304, a period culminating in the Great Persecution of Diocletian. His memory was complicated by later accusations, spread by Donatists, that he had handed over sacred books or offered incense to idols; Catholic tradition disputes these claims and honors him as having died a confessor of the faith. He was buried in the catacomb of Priscilla on the Via Salaria. His name appears in the Roman Canon of the Mass, and he was commemorated with Pope Cletus on April 26 in the traditional Roman calendar.',
+  '†304'
 ),
 (
   'saint-peter-of-verona',
@@ -717,11 +816,11 @@ JOIN (VALUES
   '1389–1459'
 ),
 (
-  'saints-nereus-achilleus-domitilla-pancras',
-  'Saints Nereus, Achilleus, Domitilla and Pancras',
-  'Roman martyrs of the first and second centuries venerated together since antiquity: two soldiers, a noblewoman, and a youth.',
-  'Nereus and Achilleus were Roman soldiers, traditionally said to have been of the Praetorian Guard who converted to Christianity, threw down their weapons, and were subsequently martyred under Domitian around 100 AD. Their tomb on the Appian Way at the cemetery of Domitilla was identified by Pope Damasus in the fourth century and a basilica was built over it. Domitilla was a noble Christian woman, niece of the Emperor Domitian, exiled for her faith and later martyred. Pancras was a young Roman Christian martyred around 304 at the age of fourteen; the great basilica on the Janiculum in Rome bears his name. Together they represent the breadth of the Roman martyrology—soldier, aristocrat, and youth—all witnesses to Christ.',
-  '1st–2nd c.'
+  'saint-domitilla',
+  'Saint Domitilla',
+  'Roman noblewoman of the imperial family, exiled for her Christian faith under Domitian and venerated as a martyr.',
+  'Flavia Domitilla was a member of the Flavian imperial family, the niece of the Emperor Domitian and wife of the consul Flavius Clemens. Around 95 AD she was banished to the island of Pandateria (or Pontia) on a charge of "atheism"—a term commonly used for adherence to Christianity. Tradition holds that she later died a martyr. The great cemetery on the Via Ardeatina in Rome, where Saints Nereus and Achilleus were buried, was on land she owned and bears her name. In the traditional Roman calendar she was honored with Nereus, Achilleus and Pancras on May 12.',
+  '1st c.'
 ),
 (
   'saint-ubald-of-gubbio',
@@ -774,10 +873,17 @@ JOIN (VALUES
   'c. 1270–1341'
 ),
 (
-  'saints-john-and-paul-martyrs',
-  'Saints John and Paul',
-  'Roman officers martyred in their own home on the Caelian Hill in 362 under Julian the Apostate for refusing to serve a pagan army.',
-  'John and Paul were Roman officers, reportedly former soldiers of Constantine''s household who had distinguished themselves in war. Under the Emperor Julian the Apostate, they were offered positions in the army of the general Terrentianus but refused to serve a pagan commander, professing their Christian faith. They were secretly executed in their house on the Caelian Hill, the bodies buried in the garden to prevent a public martyrdom and cult. Pammachius, a Christian senator, later built a basilica over their home, which still stands today as the Basilica of Saints John and Paul in Rome. The discovery of their house beneath the basilica has been confirmed by archaeology.',
+  'saint-john-martyr-of-rome',
+  'Saint John',
+  'Roman officer martyred in his own home on the Caelian Hill in 362 under Julian the Apostate, together with his companion Paul.',
+  'John was a Roman officer, reportedly a former soldier of Constantine''s household who had distinguished himself in war. Under the Emperor Julian the Apostate, he and his companion Paul were offered positions in the army of the general Terentianus but refused to serve a pagan commander, professing their Christian faith. They were secretly executed in their house on the Caelian Hill, the bodies buried in the garden to prevent a public martyrdom and cult. The senator Pammachius later built a basilica over their home, which still stands today as the Basilica of Saints John and Paul in Rome; the ancient house beneath it has been confirmed by archaeology.',
+  '†362'
+),
+(
+  'saint-paul-martyr-of-rome',
+  'Saint Paul',
+  'Roman officer martyred in his own home on the Caelian Hill in 362 under Julian the Apostate, together with his companion John.',
+  'Paul was a Roman officer and companion of Saint John, both reportedly former soldiers of Constantine''s household. When the Emperor Julian the Apostate sought to enlist them in the service of the general Terentianus, they refused to serve under a pagan commander and openly professed the Christian faith. To avoid creating public martyrs, they were executed secretly in their own house on the Caelian Hill and buried in its garden. Their cult nonetheless spread quickly, and the Basilica of Saints John and Paul, built over their home by the senator Pammachius, remains one of the great titular churches of Rome. Their names are recited in the Roman Canon of the Mass.',
   '†362'
 ),
 (
@@ -814,10 +920,17 @@ JOIN (VALUES
   'c. 995–1073'
 ),
 (
-  'saints-nazarius-and-celsus',
-  'Saints Nazarius and Celsus',
-  'Roman martyr Nazarius and his young companion Celsus, whose relics were discovered by Saint Ambrose in Milan in 395.',
-  'Nazarius was a Roman Christian of the apostolic era, the son of a pagan father and a Christian mother, who undertook missionary journeys through Gaul and northern Italy before being arrested and executed in Milan under Nero around 68 AD. His young companion Celsus, a boy he had baptized, was martyred with him. Their cult was largely forgotten until Saint Ambrose, guided by a dream, discovered their relics near Milan in 395—finding the blood still liquid and the head intact, which he interpreted as a miracle. He placed their relics in the Basilica Apostolorum (now San Nazaro Maggiore) in Milan. Ambrose''s letter describing the discovery is one of the earliest accounts of relic translation.',
+  'saint-nazarius',
+  'Saint Nazarius',
+  'Roman missionary martyred in Milan under Nero, whose relics were discovered by Saint Ambrose in 395.',
+  'Nazarius was a Roman Christian of the apostolic era, the son of a pagan father and a Christian mother, who undertook missionary journeys through Gaul and northern Italy before being arrested and executed in Milan under Nero around 68 AD, together with his young companion Celsus. His cult was largely forgotten until Saint Ambrose, guided by a dream, discovered his relics near Milan in 395—finding the blood still liquid and the head intact, which he interpreted as a miracle. Ambrose placed the relics in the Basilica Apostolorum (now San Nazaro Maggiore) in Milan, and his letter describing the discovery is one of the earliest accounts of a relic translation.',
+  'c. 1st c.'
+),
+(
+  'saint-celsus',
+  'Saint Celsus',
+  'Young companion of Saint Nazarius, baptized by him and martyred with him in Milan under Nero.',
+  'Celsus was a boy of Gaul whom, according to tradition, Saint Nazarius baptized and took with him as a companion on his missionary journeys through Gaul and northern Italy. The two were arrested in Milan and executed under Nero around 68 AD. Their relics were discovered by Saint Ambrose in 395 and placed in the Basilica Apostolorum in Milan, now known as San Nazaro Maggiore. Celsus has been honored together with Nazarius ever since, and in the traditional Roman calendar both were commemorated on July 28 together with Popes Victor I and Innocent I.',
   'c. 1st c.'
 ),
 (
@@ -907,6 +1020,13 @@ INSERT INTO saint_translations (saint_id, locale_code, name, short_description, 
 SELECT s.id, 'en', x.name, x.short_description, x.full_biography, x.life_label
 FROM saints s
 JOIN (VALUES
+(
+  'saint-felicity-of-rome',
+  'Saint Felicity of Rome',
+  'Roman widow and martyr, mother of the Seven Holy Brothers, put to death after witnessing the execution of her sons.',
+  'Felicity was a wealthy Roman widow who, according to her Acts, devoted herself to prayer and good works after the death of her husband and raised her seven sons in the Christian faith. Denounced to the Emperor Antoninus Pius by pagan priests, she was brought before the prefect Publius with her sons and urged them to remain steadfast rather than sacrifice to the gods. She watched each of them die—Januarius, Felix, Philip, Sylvanus, Alexander, Vitalis and Martial—and was herself beheaded some months later, around 165 AD. She was buried in the cemetery of Maximus on the Via Salaria. Distinct from Saint Felicity of Carthage, the companion of Perpetua, she was commemorated in the traditional Roman calendar on November 23, while her sons were honored on July 10.',
+  '†c. 165'
+),
 (
   'saint-andrew-avellino',
   'Saint Andrew Avellino',
