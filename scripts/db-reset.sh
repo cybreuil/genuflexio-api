@@ -199,6 +199,9 @@ echo "✅ Roman 1960 seasons seeded."
 run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960Saints.sql"
 echo "✅ Roman 1960 saints seeded."
 
+run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960Images.sql"
+echo "✅ Roman 1960 images seeded."
+
 run_sql "$ROOT_DIR/data/seeds/Roman_1960/seedRoman1960FeastImages.sql"
 echo "✅ Roman 1960 feast cover images seeded."
 
@@ -221,6 +224,9 @@ echo "✅ Roman Portugal image dimensions updated."
 
 run_sql "$ROOT_DIR/data/seeds/updateImageDimensions/updateRomanPolandImageDimensions.sql"
 echo "✅ Roman Poland image dimensions updated."
+
+run_sql "$ROOT_DIR/data/seeds/updateImageDimensions/updateRoman1960ImageDimensions.sql"
+echo "✅ Roman 1960 image dimensions updated."
 
 #seed Admin
 run_sql "$ROOT_DIR/data/seeds/seedAdmin.sql"
