@@ -75,6 +75,7 @@ INSERT INTO images (
 ('/images/saints/saint-john-the-baptist_leonardo-da-vinci.webp', 'Saint John the Baptist', 'painting', 'Saint John the Baptist Painting', 'Leonardo da Vinci', '1513-1516', 16, 'Musée du Louvre', NULL, 'Public Domain', NULL),
 ('/images/saints/saint-john-the-baptist_lemoine.webp', 'Saint John the Baptist', 'painting', 'Saint John the Baptist Painting', 'François Lemoine', '1726', 18, 'Saint-Eustache (Paris)', NULL, 'Public Domain', NULL),
 ('/images/saints/saint-john-the-baptist_tanzio.webp', 'Saint John the Baptist', 'painting', 'Saint John the Baptist Painting', 'Tanzio da Varallo', '1627-1629', 17, 'Philbrook Museum of Art', NULL, 'Public Domain', NULL),
+('/images/saints/saint-john-the-baptist_fra-angelico.webp', 'The Naming of Saint John the Baptist', 'painting', 'The Naming of Saint John the Baptist Painting', 'Fra Angelico', '1450', 15, 'Museo Nazionale di San Marco', NULL, 'Public Domain', NULL),
 
 -- =========================
 -- January saints
@@ -554,6 +555,7 @@ INSERT INTO images (
 ('/images/saints/saint-peter-apostle_velazquez.webp', 'The Tears of Saint Peter the Apostle', 'painting', 'The Tears of Saint Peter Apostle Painting', 'Diego Velázquez', '1617-1619', 17, 'Private Collection', NULL, 'Public Domain', NULL),
 ('/images/saints/saint-peter-apostle_zurbaran.webp', 'Saint Peter the Apostle', 'painting', 'Saint Peter Apostle Painting', 'Francisco de Zurbarán', '1633', 17, 'National Museum of Ancient Art (Lisbon)', NULL, 'Public Domain', NULL),
 ('/images/saints/saint-peter-apostle_brion.webp', 'Jesus and Peter on the Water', 'painting', 'Jesus and Peter on the Water Painting', 'Gustave Brion', '1863', 19, 'Private Collection', NULL, 'Public Domain', NULL),
+('/images/saints/saint-peter-apostle_coerson.webp', 'The Preaching of Saint Peter in Jerusalem', 'painting', 'The Preaching of Saint Peter in Jerusalem Painting', 'Charles Coerson', '1642', 17, 'Notre-Dame de Paris', NULL, 'Public Domain', NULL),
 
 -- Saint Cyril of Alexandria
 ('/images/saints/saint-cyril-of-alexandria_fresco.webp', 'Saint Cyril of Alexandria', 'fresco', 'Saint Cyril of Alexandria Fresco', NULL, '14th Century', 14, 'Kariye Camii (Istanbul)', NULL, 'Public Domain', NULL),

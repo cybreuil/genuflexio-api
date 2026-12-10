@@ -13,7 +13,10 @@ set -euo pipefail
 # IMPORTANT TURN FORCE TRUE FOR ALL CONVERSION
 # --force=false    (force writing even if webp larger than original)
 # Example real run:
-# rip@t470s genuflexio-api $ ./scripts/convertImagesBash.sh --src=/home/rip/Pictures/genuflexio/feasts --out=/home/rip/Documents/work/genuflexio-app/public/feasts --dry=false --force=true --sizes=1600
+# ./scripts/convertImagesBash.sh --src=/home/rip/Pictures/genuflexio/feasts --out=/home/rip/Documents/work/genuflexio-app/public/images/feasts --dry=false --force=true --sizes=1600
+# for smaller ones, 800 400
+# ./scripts/convertImagesBash.sh --src=/home/rip/Pictures/genuflexio/feasts --out=/home/rip/Documents/work/genuflexio-app/public/images/feasts/400 --dry=false --force=true --sizes=400 --quality=90
+
 
 # Parse args (simple)
 for arg in "$@"; do

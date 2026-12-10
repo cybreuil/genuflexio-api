@@ -89,6 +89,7 @@ JOIN (
 ('saint-john-the-baptist', '/images/saints/saint-john-the-baptist_leonardo-da-vinci.webp', 2, FALSE, 'subject'),
 ('saint-john-the-baptist', '/images/saints/saint-john-the-baptist_lemoine.webp', 3, FALSE, 'subject'),
 ('saint-john-the-baptist', '/images/saints/saint-john-the-baptist_tanzio.webp', 4, FALSE, 'subject'),
+('saint-john-the-baptist', '/images/saints/saint-john-the-baptist_fra-angelico.webp', 5, FALSE, 'subject'),
 
 -- =========================
 -- January saints
@@ -572,6 +573,7 @@ JOIN (
 ('saint-peter-apostle', '/images/saints/saint-peter-apostle_velazquez.webp', 14, FALSE, 'subject'),
 ('saint-peter-apostle', '/images/saints/saint-peter-apostle_zurbaran.webp', 15, FALSE, 'subject'),
 ('saint-peter-apostle', '/images/saints/saint-peter-apostle_brion.webp', 16, FALSE, 'subject'),
+('saint-peter-apostle', '/images/saints/saint-peter-apostle_coerson.webp', 17, FALSE, 'subject'),
 
 -- Saint Cyril of Alexandria
 ('saint-cyril-of-alexandria', '/images/saints/saint-cyril-of-alexandria_fresco.webp', 1, TRUE, 'subject'),

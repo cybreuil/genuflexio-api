@@ -17,6 +17,9 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
 ('saturday-of-the-virgin', 'Saturday of the Blessed Virgin Mary', 'marian'),
 ('in-albis-sunday', 'In Albis Sunday', 'liturgical'),
 ('passion-sunday', 'Passion Sunday', 'liturgical'),
+('commemoration-of-the-seven-sorrows-of-the-blessed-virgin-mary', 'The Seven Sorrows of the Blessed Virgin Mary', 'marian'),
+('palm-sunday-1960', 'Palm Sunday', 'liturgical'),
+
 -- quatre temps
 ('ember-wednesday-of-advent', 'Ember Wednesday in Advent', 'liturgical'),
 ('ember-friday-of-advent', 'Ember Friday in Advent', 'liturgical'),
@@ -131,7 +134,7 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
 ('saint-gregory-barbarigo-bishop-and-confessor', 'Saint Gregory Barbarigo, Bishop and Confessor', 'saint'),
 ('saint-juliana-falconieri-virgin', 'Saint Juliana Falconieri, Virgin', 'saint'),
 ('vigil-of-saint-john-the-baptist', 'Vigil of the Nativity of Saint John the Baptist', 'saint'),
-('saint-william-abbot', 'Saint William, Abbot and Confessor', 'saint'),
+('saint-william-abbot', 'Saint William, Abbot', 'saint'),
 ('saints-john-and-paul-martyrs', 'Saints John and Paul, Martyrs', 'saint'),
 ('vigil-of-saints-peter-and-paul', 'Vigil of Saints Peter and Paul, Apostles', 'saint'),
 ('commemoration-of-saint-paul-apostle', 'Commemoration of Saint Paul, Apostle', 'saint'),
@@ -146,7 +149,7 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
 -- July
 ('the-most-precious-blood-of-our-lord', 'The Most Precious Blood of Our Lord Jesus Christ', 'christological'),
 ('seven-holy-brothers-martyrs', 'The Seven Holy Brothers, Martyrs, with Saints Rufina and Secunda', 'saint'),
-('saint-john-gualbert-abbot', 'Saint John Gualbert, Abbot and Confessor', 'saint'),
+('saint-john-gualbert-abbot', 'Saint John Gualbert, Abbot', 'saint'),
 ('saint-anne-mother-of-the-blessed-virgin-mary', 'Saint Anne, Mother of the Blessed Virgin Mary', 'saint'),
 ('saint-martha-virgin', 'Saint Martha, Virgin', 'saint'),
 ('saints-nazarius-and-celsus-martyrs-victor-i-and-innocent-i-popes', 'Saints Nazarius and Celsus, Martyrs, Victor I, Pope and Martyr, and Innocent I, Pope and Confessor', 'saint'),
@@ -210,7 +213,7 @@ INSERT INTO feasts (slug, default_name, feast_type) VALUES
 ('saint-edward-king-and-confessor', 'Saint Edward, King and Confessor', 'saint'),
 ('saint-raphael-archangel', 'Saint Raphael the Archangel', 'christological'),
 
--- ('our-lord-jesus-christ-the-king', 'Our Lord Jesus Christ the King', 'christological'),
+('our-lord-jesus-christ-the-king', 'Our Lord Jesus Christ the King', 'christological'),
 ('saint-hilarion', 'Saint Hilarion, Abbot', 'saint'),
 ('saints-chrysanthus-and-daria', 'Saints Chrysanthus and Daria, Martyrs', 'saint'),
 ('saint-evaristus', 'Saint Evaristus, Pope and Martyr', 'saint'),
@@ -254,6 +257,9 @@ JOIN (VALUES
 ('saturday-of-the-virgin', 'Saturday of the Blessed Virgin Mary'),
 ('in-albis-sunday', 'In Albis Sunday'),
 ('passion-sunday', 'Passion Sunday'),
+('commemoration-of-the-seven-sorrows-of-the-blessed-virgin-mary', 'The Seven Sorrows of the Blessed Virgin Mary'),
+('palm-sunday-1960', 'Palm Sunday'),
+
 -- Quatre temps
 -- Ember Days of Advent
 ('ember-wednesday-of-advent', 'Ember Wednesday in Advent'),
@@ -342,7 +348,7 @@ JOIN (VALUES
 ('saint-gregory-barbarigo-bishop-and-confessor', 'Saint Gregory Barbarigo, Bishop and Confessor'),
 ('saint-juliana-falconieri-virgin', 'Saint Juliana Falconieri, Virgin'),
 ('vigil-of-saint-john-the-baptist', 'Vigil of the Nativity of Saint John the Baptist'),
-('saint-william-abbot', 'Saint William, Abbot and Confessor'),
+('saint-william-abbot', 'Saint William, Abbot'),
 ('saints-john-and-paul-martyrs', 'Saints John and Paul, Martyrs'),
 ('vigil-of-saints-peter-and-paul', 'Vigil of Saints Peter and Paul, Apostles'),
 ('commemoration-of-saint-paul-apostle', 'Commemoration of Saint Paul, Apostle'),
@@ -350,7 +356,7 @@ JOIN (VALUES
 ('saint-silverius', 'Saint Silverius, Pope and Martyr'),
 ('the-most-precious-blood-of-our-lord', 'The Most Precious Blood of Our Lord Jesus Christ'),
 ('seven-holy-brothers-martyrs', 'The Seven Holy Brothers, Martyrs, with Saints Rufina and Secunda'),
-('saint-john-gualbert-abbot', 'Saint John Gualbert, Abbot and Confessor'),
+('saint-john-gualbert-abbot', 'Saint John Gualbert, Abbot'),
 ('saint-anne-mother-of-the-blessed-virgin-mary', 'Saint Anne, Mother of the Blessed Virgin Mary'),
 ('saint-martha-virgin', 'Saint Martha, Virgin'),
 ('saints-nazarius-and-celsus-martyrs-victor-i-and-innocent-i-popes', 'Saints Nazarius and Celsus, Martyrs, Victor I, Pope and Martyr, and Innocent I, Pope and Confessor'),
@@ -383,7 +389,7 @@ JOIN (VALUES
 ('maternity-of-the-blessed-virgin-mary', 'The Maternity of the Blessed Virgin Mary'),
 ('saint-edward-king-and-confessor', 'Saint Edward, King and Confessor'),
 ('saint-raphael-archangel', 'Saint Raphael the Archangel'),
--- ('our-lord-jesus-christ-the-king', 'Our Lord Jesus Christ the King'),
+('our-lord-jesus-christ-the-king', 'Our Lord Jesus Christ the King'),
 ('saint-hilarion', 'Saint Hilarion, Abbot'),
 ('saints-chrysanthus-and-daria', 'Saints Chrysanthus and Daria, Martyrs'),
 ('saint-evaristus', 'Saint Evaristus, Pope and Martyr'),
@@ -468,6 +474,8 @@ JOIN (VALUES
 ('saturday-of-the-virgin', 'Samedi de la Sainte Vierge Marie'),
 ('in-albis-sunday', 'Dimanche in Albis'),
 ('passion-sunday', 'Dimanche de la Passion'),
+('commemoration-of-the-seven-sorrows-of-the-blessed-virgin-mary', 'Les Sept Douleurs de la Bienheureuse Vierge Marie'),
+('palm-sunday-1960', 'Dimanche des Rameaux'),
 
 -- Quatre-Temps de l'Avent
 ('ember-wednesday-of-advent', 'Mercredi des Quatre-Temps de l’Avent'),
@@ -556,7 +564,7 @@ JOIN (VALUES
 ('saint-gregory-barbarigo-bishop-and-confessor', 'Saint Grégoire Barbarigo, évêque et confesseur'),
 ('saint-juliana-falconieri-virgin', 'Sainte Julienne Falconieri, vierge'),
 ('vigil-of-saint-john-the-baptist', 'Vigile de la Nativité de saint Jean-Baptiste'),
-('saint-william-abbot', 'Saint Guillaume, abbé et confesseur'),
+('saint-william-abbot', 'Saint Guillaume, abbé'),
 ('saints-john-and-paul-martyrs', 'Saints Jean et Paul, martyrs'),
 ('vigil-of-saints-peter-and-paul', 'Vigile des saints Pierre et Paul, apôtres'),
 ('commemoration-of-saint-paul-apostle', 'Commémoraison de saint Paul, apôtre'),
@@ -564,7 +572,7 @@ JOIN (VALUES
 ('saint-silverius', 'Saint Silvère, pape et martyr'),
 ('the-most-precious-blood-of-our-lord', 'Le Très Précieux Sang de Notre-Seigneur Jésus-Christ'),
 ('seven-holy-brothers-martyrs', 'Les sept saints frères martyrs, avec saintes Rufine et Seconde'),
-('saint-john-gualbert-abbot', 'Saint Jean Gualbert, abbé et confesseur'),
+('saint-john-gualbert-abbot', 'Saint Jean Gualbert, abbé'),
 ('saint-anne-mother-of-the-blessed-virgin-mary', 'Sainte Anne, mère de la Bienheureuse Vierge Marie'),
 ('saint-martha-virgin', 'Sainte Marthe, vierge'),
 ('saints-nazarius-and-celsus-martyrs-victor-i-and-innocent-i-popes', 'Saints Nazaire et Celse, martyrs, Victor Ier, pape et martyr, et Innocent Ier, pape et confesseur'),
@@ -597,7 +605,7 @@ JOIN (VALUES
 ('maternity-of-the-blessed-virgin-mary', 'La Maternité de la Bienheureuse Vierge Marie'),
 ('saint-edward-king-and-confessor', 'Saint Édouard, roi et confesseur'),
 ('saint-raphael-archangel', 'Saint Raphaël, archange'),
--- ('our-lord-jesus-christ-the-king', 'Notre-Seigneur Jésus-Christ, Roi'),
+('our-lord-jesus-christ-the-king', 'Notre-Seigneur Jésus-Christ, Roi'),
 ('saint-hilarion', 'Saint Hilarion, abbé'),
 ('saints-chrysanthus-and-daria', 'Saints Chrysanthe et Daria, martyrs'),
 ('saint-evaristus', 'Saint Évariste, pape et martyr'),
@@ -681,6 +689,8 @@ JOIN (VALUES
 ('saturday-of-the-virgin', 'Sabbato Sanctae Virginis Mariae'),
 ('in-albis-sunday', 'Dominica in Albis'),
 ('passion-sunday', 'Dominica Passionis'),
+('commemoration-of-the-seven-sorrows-of-the-blessed-virgin-mary', 'Septem Dolorum Beatae Mariae Virginis'),
+('palm-sunday-1960', 'Dominica in Palmis'),
 
 -- Quattuor Tempora Adventus
 ('ember-wednesday-of-advent', 'Feria quarta Quattuor Temporum Adventus'),
@@ -769,7 +779,7 @@ JOIN (VALUES
 ('saint-gregory-barbarigo-bishop-and-confessor', 'Sanctus Gregorius Barbarigo, episcopus et confessor'),
 ('saint-juliana-falconieri-virgin', 'Sancta Iuliana Falconieri, virgo'),
 ('vigil-of-saint-john-the-baptist', 'Vigilia Nativitatis Sancti Ioannis Baptistae'),
-('saint-william-abbot', 'Sanctus Guilelmus, abbas et confessor'),
+('saint-william-abbot', 'Sanctus Guilelmus, abbas'),
 ('saints-john-and-paul-martyrs', 'Sancti Ioannes et Paulus, martyres'),
 ('vigil-of-saints-peter-and-paul', 'Vigilia Sanctorum Petri et Pauli, Apostolorum'),
 ('commemoration-of-saint-paul-apostle', 'Commemoratio Sancti Pauli, Apostoli'),
@@ -777,7 +787,7 @@ JOIN (VALUES
 ('saint-silverius', 'Sanctus Silverius, papa et martyr'),
 ('the-most-precious-blood-of-our-lord', 'Pretiosissimi Sanguinis Domini Nostri Iesu Christi'),
 ('seven-holy-brothers-martyrs', 'Septem Sancti Fratres, martyres, cum Sanctis Rufina et Secunda'),
-('saint-john-gualbert-abbot', 'Sanctus Ioannes Gualbert, abbas et confessor'),
+('saint-john-gualbert-abbot', 'Sanctus Ioannes Gualbert, abbas'),
 ('saint-anne-mother-of-the-blessed-virgin-mary', 'Sancta Anna, Mater Beatae Mariae Virginis'),
 ('saint-martha-virgin', 'Sancta Martha, virgo'),
 ('saints-nazarius-and-celsus-martyrs-victor-i-and-innocent-i-popes', 'Sancti Nazarius et Celsus, martyres, Victor I, papa et martyr, ac Innocentius I, papa et confessor'),
@@ -810,7 +820,7 @@ JOIN (VALUES
 ('maternity-of-the-blessed-virgin-mary', 'Maternitas Beatae Mariae Virginis'),
 ('saint-edward-king-and-confessor', 'Sanctus Eduardus, rex et confessor'),
 ('saint-raphael-archangel', 'Sanctus Raphael Archangelus'),
--- ('our-lord-jesus-christ-the-king', 'Dominus Noster Iesus Christus Rex'),
+('our-lord-jesus-christ-the-king', 'Dominus Noster Iesus Christus Rex'),
 ('saint-hilarion', 'Sanctus Hilarion, abbas'),
 ('saints-chrysanthus-and-daria', 'Sancti Chrysanthus et Daria, martyres'),
 ('saint-evaristus', 'Sanctus Evaristus, papa et martyr'),
@@ -1131,7 +1141,8 @@ JOIN (VALUES
 ('saint-gregory-the-great-pope-and-doctor-of-the-church', 3, 12, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-patrick-bishop',                                  3, 17, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-cyril-of-jerusalem-bishop-and-doctor-of-the-church', 3, 18, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
-('saint-joseph-spouse-of-the-blessed-virgin-mary',        3, 19, 'CLASS_I_FEAST',   'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
+-- seeded at the end as movable
+-- ('saint-joseph-spouse-of-the-blessed-virgin-mary',        3, 19, 'CLASS_I_FEAST',   'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-benedict-abbot',                                  3, 21, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 ('saint-john-damascene-priest-and-doctor-of-the-church',  3, 27, 'CLASS_III_FEAST_UNIVERSAL', 'WHITE', 'normal', FALSE, 'Wikipedia 1960'),
 -- April
@@ -1630,17 +1641,17 @@ FROM feasts f
 JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = 'CLASS_I_FEAST'
 LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
-WHERE f.slug = 'our-lord-jesus-christ-king-of-the-universe'
+WHERE f.slug = 'our-lord-jesus-christ-the-king'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
--- Seven Sorrows of BVM (movable): Friday after First Sunday in Passiontide (2nd Sunday of Passion)
+-- Commemoration of Seven Sorrows of BVM (movable): Friday after First Sunday in Passiontide (2nd Sunday of Passion)
 INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
 SELECT f.id, tcal.id, r.id, lc.id, 'movable', 'PASSION_SUNDAY', 5, 'normal', FALSE, 'Wikipedia 1960 movable - Friday after I Sunday in Passiontide'
 FROM feasts f
 JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
 JOIN liturgical_ranks r ON r.calendar_id = tcal.id AND r.code = 'COMM'
 LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
-WHERE f.slug = 'our-lady-of-sorrows'
+WHERE f.slug = 'commemoration-of-the-seven-sorrows-of-the-blessed-virgin-mary'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
 -- Ash wednesday(class I) + thursday + friday + saturday after ash (class III)
@@ -1658,6 +1669,7 @@ JOIN (
 		('second-sunday-of-lent', 11, 'CLASS_I_SUNDAY', 'PURPLE'),
 		('third-sunday-of-lent', 18, 'CLASS_I_SUNDAY', 'PURPLE'),
 		('fourth-sunday-of-lent', 25, 'CLASS_I_SUNDAY', 'ROSE'),
+		--specific 1960 is passion sunday instead of 5th sunday of lent
 		('passion-sunday', 32, 'CLASS_I_SUNDAY', 'PURPLE')
 	) AS x(slug, movable_offset_days, rank_code, color_code)
 	ON f.slug = x.slug
@@ -1672,7 +1684,7 @@ FROM feasts f
 JOIN calendars tcal ON tcal.code = 'ROMAN_1960'
 JOIN (
 	VALUES
-		('palm-sunday-of-the-passion-of-the-lord', -7, 'CLASS_I_SUNDAY', 'RED'),
+		('palm-sunday-1960', -7, 'CLASS_I_SUNDAY', 'RED'),
 		('monday-of-holy-week', -6, 'CLASS_I_FERIA', 'PURPLE'),
 		('tuesday-of-holy-week', -5, 'CLASS_I_FERIA', 'PURPLE'),
 		('wednesday-of-holy-week', -4, 'CLASS_I_FERIA', 'PURPLE'),
@@ -1729,7 +1741,27 @@ LEFT JOIN liturgical_colors lc ON lc.code = 'WHITE'
 WHERE f.slug = 'in-albis-sunday'
 ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
--- LENT Sundays
+-- =========================================================
+-- Advent core block from general roman calendar
+-- - First to Fourth Sunday of Advent
+-- - Christmas Eve day (optional explicit marker)
+-- =========================================================
+
+-- CELEBRATIONS (movable Sundays: 1st Sunday of Advent + 7, +14, +21)
+INSERT INTO celebrations (feast_id, calendar_id, rank_id, color_id, date_kind, movable_base, movable_offset_days, observance_type, is_optional, notes)
+SELECT f.id, c.id, r.id, lc.id, 'movable', x.movable_base, x.movable_offset_days, x.observance_type, FALSE, 'Roman General Calendar'
+FROM feasts f
+JOIN calendars c ON c.code = 'ROMAN_1960'
+JOIN (VALUES
+('first-sunday-of-advent', 'FIRST_ADVENT_SUNDAY', 0, 'CLASS_I_SUNDAY', 'PURPLE', 'normal'),
+('second-sunday-of-advent', 'FIRST_ADVENT_SUNDAY', 7, 'CLASS_I_SUNDAY', 'PURPLE', 'normal'),
+('third-sunday-of-advent', 'FIRST_ADVENT_SUNDAY', 14, 'CLASS_I_SUNDAY', 'ROSE', 'normal'),
+('fourth-sunday-of-advent', 'FIRST_ADVENT_SUNDAY', 21, 'CLASS_I_SUNDAY', 'PURPLE', 'normal')
+) AS x(slug, movable_base, movable_offset_days, rank_code, color_code, observance_type)
+ON f.slug = x.slug
+JOIN liturgical_ranks r ON r.calendar_id = c.id AND r.code = x.rank_code
+LEFT JOIN liturgical_colors lc ON lc.code = x.color_code
+ON CONFLICT (feast_id, calendar_id) DO NOTHING;
 
 
 -- Various
@@ -1743,7 +1775,8 @@ JOIN (VALUES
 ('the-most-holy-trinity', 'PENTECOST', 7, 'CLASS_I_FEAST', 'WHITE'),
 ('the-most-holy-body-and-blood-of-christ', 'PENTECOST', 11, 'CLASS_I_FEAST', 'WHITE'),
 ('the-most-sacred-heart-of-jesus', 'PENTECOST', 19, 'CLASS_I_FEAST', 'WHITE'),
-('the-ascension-of-the-lord', 'EASTER_SUNDAY', 39, 'CLASS_I_FEAST', 'WHITE')
+('the-ascension-of-the-lord', 'EASTER_SUNDAY', 39, 'CLASS_I_FEAST', 'WHITE'),
+('saint-joseph-spouse-of-the-blessed-virgin-mary', 'SAINT_JOSEPH', 0, 'CLASS_I_FEAST', 'WHITE')
 ) AS x(slug, movable_base, movable_offset_days, rank_code, color_code)
 ON f.slug = x.slug
 JOIN liturgical_ranks r ON r.calendar_id = c.id AND r.code = x.rank_code

@@ -1,3 +1,6 @@
+-- NEED WORK ON FEBRUARY > 28
+-- need movable for lady of sorrows if on saint joseph date
+
 saint ignace antioche 20 janvier 2027 need check
 
 need this logic for february long
@@ -201,7 +204,7 @@ Commémoraison
 Et pour les 2e classe : battue par un dimanche de 2e classe ⇒ commémorée ; battue par un jour de 1re classe ⇒ omise (ex. S. Matthias un mercredi des Cendres).
 En pratique, c’est plutôt 50/50 que « quasi tout le temps » : les conflits dimanche/octaves/1re classe (⇒ omission) sont aussi fréquents que les conflits Carême/Quatre‑Temps/fêtes de 2e classe (⇒ commémoraison).
 Ce que ça implique pour ton moteur
-Bonne nouvelle : ta table liturgical_ranks 1960 avec precedence 1‑17 porte presque tout. La résolution tient en une fonction :
+Bonne nouvelle : ta table liturgical*ranks 1960 avec precedence 1‑17 porte presque tout. La résolution tient en une fonction :
 candidats du jour → tri par precedence → principal = 1er
 pour chaque perdant :
 fête 1re classe → transférer au prochain jour ni 1re ni 2e classe (n.96)
@@ -209,10 +212,10 @@ vigile 2e/3e et principal ∈ {dimanche, fête 1re cl.} → supprimer (n.33)
 férie 4e classe → supprimer (n.26)
 sinon → candidat à commémoraison, flag privilégiée (n.108)
 slots selon principal :
-CLASS_I_* → max 1, privilégiées seulement
-CLASS_II_SUNDAY → max 1, seulement CLASS_II_FEAST_* (ou une privilégiée à la place)
-autres CLASS_II_* → max 1
-CLASS_III_* / CLASS_IV_* → max 2
+CLASS_I*_ → max 1, privilégiées seulement
+CLASS*II_SUNDAY → max 1, seulement CLASS_II_FEAST*_ (ou une privilégiée à la place)
+autres CLASS*II*_ → max 1
+CLASS*III*_ / CLASS*IV*\* → max 2
 appliquer n.112 (même saint, Seigneur⇄dimanche…), ordre n.113, tronquer n.114
 → les retenus prennent le rang COMM
 Deux points d’attention sur tes données :

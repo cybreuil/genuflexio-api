@@ -5,6 +5,9 @@ set -uo pipefail
 # Usage :
 # ./scripts/extract_seed_dimensions.sh ../genuflexio-api/data/seeds/Roman_General/seedRomanImages.sql ../genuflexio-app/public/ ./data/seeds/updateImageDimensions/updateRomanGeneralImageDimensions.sql
 # ./scripts/extract_seed_dimensions.sh ../genuflexio-api/data/seeds/Roman_France/seedRomanFranceImages.sql ../genuflexio-app/public/ ./data/seeds/updateImageDimensions/updateRomanFranceImageDimensions.sql
+# 1960
+# ./scripts/extract_seed_dimensions.sh ../genuflexio-api/data/seeds/Roman_1960/seedRoman1960Images.sql ../genuflexio-app/public/ ./data/seeds/updateImageDimensions/updateRoman1960ImageDimensions.sql
+
 # etc...
 
 SEED_FILE="${1:-}"
