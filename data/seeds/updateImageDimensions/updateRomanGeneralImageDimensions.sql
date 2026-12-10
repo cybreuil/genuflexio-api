@@ -493,6 +493,7 @@ UPDATE images SET width = 462, height = 700 WHERE image_url = '/images/saints/sa
 UPDATE images SET width = 1109, height = 1600 WHERE image_url = '/images/saints/saint-john-paul-ii.webp';
 UPDATE images SET width = 1198, height = 1600 WHERE image_url = '/images/saints/saint-john_rubens.webp';
 UPDATE images SET width = 1213, height = 1600 WHERE image_url = '/images/saints/saint-john-the-baptist_caravaggio.webp';
+UPDATE images SET width = 1433, height = 1600 WHERE image_url = '/images/saints/saint-john-the-baptist_fra-angelico.webp';
 UPDATE images SET width = 1090, height = 1600 WHERE image_url = '/images/saints/saint-john-the-baptist_lemoine.webp';
 UPDATE images SET width = 1236, height = 1600 WHERE image_url = '/images/saints/saint-john-the-baptist_leonardo-da-vinci.webp';
 UPDATE images SET width = 759, height = 1087 WHERE image_url = '/images/saints/saint-john-the-baptist_tanzio.webp';
@@ -708,6 +709,7 @@ UPDATE images SET width = 1000, height = 1227 WHERE image_url = '/images/saints/
 UPDATE images SET width = 1172, height = 1600 WHERE image_url = '/images/saints/saint-perpetua_ridolfi.webp';
 UPDATE images SET width = 1200, height = 682 WHERE image_url = '/images/saints/saint-peter-apostle_brion.webp';
 UPDATE images SET width = 1242, height = 1600 WHERE image_url = '/images/saints/saint-peter-apostle_caravaggio_crucifixion.webp';
+UPDATE images SET width = 1254, height = 1600 WHERE image_url = '/images/saints/saint-peter-apostle_coerson.webp';
 UPDATE images SET width = 968, height = 1600 WHERE image_url = '/images/saints/saint-peter-apostle_dyck_penitent.webp';
 UPDATE images SET width = 1196, height = 1496 WHERE image_url = '/images/saints/saint-peter-apostle_dyck.webp';
 UPDATE images SET width = 1324, height = 1600 WHERE image_url = '/images/saints/saint-peter-apostle_guercino.webp';

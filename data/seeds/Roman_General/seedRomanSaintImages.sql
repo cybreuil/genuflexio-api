@@ -47,7 +47,7 @@ JOIN (
 ('saint-joseph', '/images/feasts/nativity.webp', 10, FALSE, 'subject'),
 ('saint-joseph', '/images/feasts/christmas-octave.webp', 11, FALSE, 'subject'),
 ('saint-joseph', '/images/feasts/advent.webp', 12, FALSE, 'subject'),
-('saint-john-the-baptist', '/images/feasts/baptism-of-the-lord.webp', 5, FALSE, 'subject'),
+('saint-john-the-baptist', '/images/feasts/baptism-of-the-lord.webp', 6, FALSE, 'subject'),
 ('saint-mary-magdalene', '/images/feasts/easter-octave-tuesday.webp', 12, FALSE, 'subject'),
 ('saint-lawrence', '/images/feasts/all-souls.webp', 8, FALSE, 'subject'),
 
