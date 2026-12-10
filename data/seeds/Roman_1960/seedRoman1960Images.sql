@@ -28,5 +28,19 @@ INSERT INTO images (
 ('/images/feasts/ember-of-lent.webp', 'The Temptation of Christ on the Mountain', 'painting', 'The Temptation of Christ on the Mountain Painting', 'Duccio di Buoninsegna', '1308-1311', 14, 'The Frick Collection', NULL, 'Public Domain', NULL),
 ('/images/feasts/our-lord-jesus-christ-the-king.webp', 'Christ Surrounded by Singing and Music-making Angels', 'painting', 'Christ Surrounded by Singing and Music-making Angels Painting', 'Hans Memling', '1483-1494', 15, 'Royal Museum of Fine Arts Antwerp', NULL, 'Public Domain', NULL),
 ('/images/feasts/vigil-of-the-ascension.webp', 'Appearance While the Apostles are at Table', 'painting', 'Appearance While the Apostles are at Table Painting', 'Duccio di Buoninsegna', '1308-1311', 14, 'Museo dell''Opera del Duomo (Siena)', NULL, 'Public Domain', NULL),
-('/images/feasts/vigil-of-pentecost.webp', 'Pentecost', 'painting', 'Pentecost Painting', 'Grão Vasco', '1534', 16, 'Monastery of the Holy Cross (Coimbra)', NULL, 'Public Domain', NULL);
+('/images/feasts/vigil-of-pentecost.webp', 'Pentecost', 'painting', 'Pentecost Painting', 'Grão Vasco', '1534', 16, 'Monastery of the Holy Cross (Coimbra)', NULL, 'Public Domain', NULL),
+
+-- saints
+('/images/saints/saint-telesphorus.webp', 'Saint Telesphorus', 'painting', 'Saint Telesphorus Painting', NULL, '17th Century', 17, 'Museo del Prado', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-hyginus.webp', 'Saint Hyginus', 'painting', 'Saint Hyginus Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-felix-of-nola.webp', 'Saint Felix of Nola', 'painting', 'Saint Felix of Nola Painting', NULL, '15th Century', 15, NULL, NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-maurus-abbot.webp', 'Saint Maurus, Abbot', 'painting', 'Saint Maurus Painting', 'Valentin Lefebre', '1673', 17, 'Abbey of Santa Giustina', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-paul-the-first-hermit.webp', 'Saint Paul the First Hermit', 'painting', 'Saint Paul the First Hermit Painting', 'Jusepe de Ribera', '1640', 17, 'Museo del Prado', NULL, 'Public Domain', NULL);
+
+--WIP
+
 COMMIT;
