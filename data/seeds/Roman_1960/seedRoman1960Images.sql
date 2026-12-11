@@ -60,6 +60,10 @@ INSERT INTO images (
 
 ('/images/saints/saint-martina.webp', 'Martyrdom of Saint Martina', 'painting', 'Martyrdom of Saint Martina Painting', 'Follower of Pietro da Cortona', '17th Century', 17, 'National Museum in Warsaw', NULL, 'Public Domain', NULL),
 
+-- February
+('/images/saints/saint-andrew-corsini.webp', 'Saint Andrew Corsini', 'painting', 'Saint Andrew Corsini Painting', 'Guido Reni', '1630-1635', 17, 'Uffizi Gallery', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-dorothy_zurbaran.webp', 'Saint Dorothy', 'painting', 'Saint Dorothy Painting', 'Francisco de Zurbarán', '1640-1650', 17, 'Museum of Fine Arts of Seville', NULL, 'Public Domain', NULL),
 
 
 --WIP
