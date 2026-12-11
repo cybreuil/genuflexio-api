@@ -39,7 +39,28 @@ INSERT INTO images (
 
 ('/images/saints/saint-maurus-abbot.webp', 'Saint Maurus, Abbot', 'painting', 'Saint Maurus Painting', 'Valentin Lefebre', '1673', 17, 'Abbey of Santa Giustina', NULL, 'Public Domain', NULL),
 
-('/images/saints/saint-paul-the-first-hermit.webp', 'Saint Paul the First Hermit', 'painting', 'Saint Paul the First Hermit Painting', 'Jusepe de Ribera', '1640', 17, 'Museo del Prado', NULL, 'Public Domain', NULL);
+('/images/saints/saint-paul-the-first-hermit.webp', 'Saint Paul the First Hermit', 'painting', 'Saint Paul the First Hermit Painting', 'Jusepe de Ribera', '1640', 17, 'Museo del Prado', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-marcellus-i.webp', 'Saint Marcellus I', 'illustration', 'Saint Marcellus I Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-prisca.webp', 'Baptism of Saint Prisca', 'painting', 'Baptism of Saint Prisca Painting', 'Domenico Cresti', '1599-1600', 16, 'Church of Santa Prisca (Rome)', NULL, 'Public Domain', NULL),
+
+-- Marius Martha Audifax And Abacus
+('/images/saints/saint-martha-of-persia.webp', 'The Martyrdom of Saint Martha of Persia', 'painting', 'Martyrdom of Saints Marius, Martha, Audifax and Abacus Painting', 'Corrado Giaquinto', '1750', 18, 'Musée Fesch', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-canute.webp', 'The death of Canute IV of Denmark in the Church of Saint Albanus', 'painting', 'Saint Canute IV of Denmark Death Painting', 'Christian Albrecht von Benzon', '1843', 19, 'Museum Odense', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-anastasius-of-persia.webp', 'Saint Anastasius of Persia', 'icon', 'Saint Anastasius of Persia Icon', 'Monk Michael', '1983', 20, 'Mount Athos', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-emerentiana.webp', 'Saint Emerentiana', 'painting', 'Saint Emerentiana Painting', 'Francisco de Zurbarán', '1635-1640', 17, 'Art Gallery of Ontario', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-peter-nolasco_ruiz.webp', 'Saint Peter Nolasco', 'painting', 'Saint Peter Nolasco Painting', 'Antonio González Ruiz', '1739', 18, 'Bilbao Fine Arts Museum', NULL, 'Public Domain', NULL),
+('/images/saints/saint-peter-nolasco_zurbaran.webp', 'Saint Peter Nolasco''s Vision of Saint Peter the Apostle', 'painting', 'Saint Peter Nolasco''s Vision of Saint Peter the Apostle Painting', 'Francisco de Zurbarán', '1629', 17, 'Museo del Prado', NULL, 'Public Domain', NULL),
+('/images/saints/saint-peter-nolasco_martinez.webp', 'Saint Peter Nolasco', 'painting', 'Saint Peter Nolasco Painting', 'Jusepe Martínez', '17th Century', 17, 'Zaragoza Museum', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-martina.webp', 'Martyrdom of Saint Martina', 'painting', 'Martyrdom of Saint Martina Painting', 'Follower of Pietro da Cortona', '17th Century', 17, 'National Museum in Warsaw', NULL, 'Public Domain', NULL),
+
+
 
 --WIP
 
