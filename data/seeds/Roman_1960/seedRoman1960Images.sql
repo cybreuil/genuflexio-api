@@ -65,6 +65,54 @@ INSERT INTO images (
 
 ('/images/saints/saint-dorothy_zurbaran.webp', 'Saint Dorothy', 'painting', 'Saint Dorothy Painting', 'Francisco de Zurbarán', '1640-1650', 17, 'Museum of Fine Arts of Seville', NULL, 'Public Domain', NULL),
 
+('/images/saints/saint-john-of-matha.webp', 'Saint John of Matha', 'painting', 'Saint John of Matha Painting', NULL, '19th Century', 19, NULL, NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-apollonia_zurbaran.webp', 'Saint Apollonia', 'painting', 'Saint Apollonia Painting', 'Francisco de Zurbarán', '1636', 17, 'Musée du Louvre', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-valentine.webp', 'Saint Valentine', 'painting', 'Saint Valentine Painting', 'Matija Bradaška', '20th Century', 20, 'Slovenian Museum of Christianity', NULL, 'Public Domain', NULL),
+
+('/images/saints/saints-faustinus-and-jovita.webp', 'Saints Faustinus and Jovita', 'painting', 'Saints Faustinus and Jovita Painting', 'Vincenzo Foppa', '16th Century', 16, 'Pinacoteca Tosio Martinengo', NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-simeon-of-jerusalem.webp', 'Saint Simeon of Jerusalem', 'painting', 'Saint Simeon of Jerusalem Painting', NULL, '11th Century', 11, NULL, NULL, 'Public Domain', NULL),
+
+('/images/saints/saint-gabriel-of-our-lady-of-sorrows.webp', 'Saint Gabriel of Our Lady of Sorrows', 'painting', 'Saint Gabriel of Our Lady of Sorrows Painting', NULL, NULL, NULL, 'Völs am Schlern Parish', NULL, 'Public Domain', NULL),
+
+-- March
+('/images/saints/saint-lucius-i.webp', 'Saint Lucius I', 'painting', 'Saint Lucius I Painting', NULL, '1771', 18, 'Collège des Jésuites de Chaumont', NULL, 'Public Domain', NULL),
+('/images/saints/saint-lucius-i_2.webp', 'Saint Lucius I', 'mosaic', 'Saint Lucius I Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+
+-- April
+('/images/saints/saints-tiburtius-and-valerian.webp', 'Saint Cecilia between Saint Valerian and Saint Tiburtius', 'painting', 'Saint Cecilia between Saint Valerian and Saint Tiburtius Painting', 'Francesco Botticini', '1470', 15, 'Thyssen-Bornemisza Museum', NULL, 'Public Domain', NULL),
+('/images/saints/saints-tiburtius-and-valerian_2.webp', 'Burial of Saints Valerian and Tiburtius', 'painting', 'Burial of Saints Valerian and Tiburtius Painting', 'Amico Aspertini', '1504-1506', 16, 'Oratorio di Santa Cecilia (Bologna)', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-tiburtius-valerian-and-maximus.webp', 'Martyrdom of Saints Valerian, Tiburtius and Maximus', 'painting', 'Martyrdom of Saints Valerian, Tiburtius and Maximus Painting', 'Pietro Sorri', '1587-1588', 16, 'Private Collection', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-anicetus.webp', 'Saint Anicetus', 'painting', 'Saint Anicetus Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+('images/saints/saint-anicetus_2.webp', 'Saint Anicetus', 'mosaic', 'Saint Anicetus Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-cajus.webp', 'The Martyrdom of Saint Cajus', 'painting', 'The Martyrdom of Saint Cajus Painting', 'Lorenzo Monaco', '1394-1395', 14, NULL, NULL, 'Public Domain', NULL),
+('images/saints/saint-cajus_2.webp', 'Saint Cajus', 'mosaic', 'Saint Cajus Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+('images/saints/saint-cajus_3.webp', 'Saint Cajus', 'illustration', 'Saint Cajus Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-soter.webp', 'Saint Soter', 'illustration', 'Saint Soter Illustration', NULL, 1853, 19, NULL, NULL, 'Public Domain', NULL),
+('images/saints/saint-soter_2.webp', 'Saint Soter', 'mosaic', 'Saint Soter Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+('images/saints/saint-soter_3.webp', 'Saint Soter', 'illustration', 'Saint Soter Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-cletus.webp', 'Saint Cletus', 'painting', 'Saint Cletus Painting', 'Palma il Giovane', 1592-1593, 16, 'I Gesuiti (Venice)', NULL, 'Public Domain', NULL),
+('images/saints/saint-cletus_2.webp', 'Saint Cletus', 'mosaic', 'Saint Cletus Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-marcellinus-pope.webp', 'The Martyrdom of Saint Marcellinus', 'illustration', 'The Martyrdom of Saint Marcellinus Illustration', 'Richard de Montbaston', 1330-1350, 14, 'Book: "Vies de saints"', NULL, 'Public Domain', NULL),
+('images/saints/saint-marcellinus-pope_2.webp', 'Saint Marcellinus', 'mosaic', 'Saint Marcellinus Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+('images/saints/saint-marcellinus-pope_3.webp', 'Saint Marcellinus', 'illustration', 'Saint Marcellinus Illustration', 'Alexis-François Artaud de Montor', 1842, 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-peter-of-verona_guercino.webp', 'Saint Peter of Verona', 'painting', 'Saint Peter of Verona Painting', 'Guercino', 1646-1647, 17, 'Pinacoteca Nazionale di Bologna', NULL, 'Public Domain', NULL),
+('images/saints/saint-peter-of-verona_lotto.webp', 'Saint Peter of Verona', 'painting', 'Saint Peter of Verona Painting', 'Lorenzo Lotto', 1549, 16, 'Fogg Art Museum', NULL, 'Public Domain', NULL),
+
+
+
+
+
+
 
 --WIP
 

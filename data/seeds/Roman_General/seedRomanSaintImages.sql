@@ -1226,6 +1226,7 @@ JOIN (
 ('saint-cecilia', '/images/saints/saint-cecilia_raphael.webp', 5, FALSE, 'subject'),
 ('saint-cecilia', '/images/saints/saint-cecilia_saraceni_martyr.webp', 6, FALSE, 'subject'),
 ('saint-cecilia', '/images/saints/saint-cecilia_madrazo.webp', 7, FALSE, 'subject'),
+('saint-cecilia', '/images/saints/saints-tiburtius-and-valerian.webp', 8, FALSE, 'subject'),
 
 -- Saint Clement I
 ('saint-clement-i', '/images/saints/saint-clement-i_fresco.webp', 1, TRUE, 'subject'),
