@@ -145,6 +145,20 @@ INSERT INTO images (
 ('images/saints/saint-petronilla.webp', 'Communion of Saint Petronilla', 'painting', 'Communion of Saint Petronilla Painting', 'Simone Pignoni', '17th Century', 17, 'Hermitage Museum', NULL, 'Public Domain', NULL),
 ('images/saints/saint-petronilla_2.webp', 'Saint Petronilla', 'painting', 'Saint Petronilla Painting', NULL, NULL, NULL, 'Musée Contes', NULL, 'Public Domain', NULL),
 
+-- June
+('images/saints/saint-francis-caracciolo.webp', 'Saint Francis Caracciolo', 'painting', 'Saint Francis Caracciolo Painting', NULL, '17th Century', 17, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saints-primus-and-felician.webp', 'The Martyrdom of Saints Primus and Felician', 'painting', 'The Martyrdom of Saints Primus and Felician Painting', 'Paolo Veronese', '1562', 16, 'Musei Civici di Padova', NULL, 'Public Domain', NULL),
+
+-- hard one basilides & compagnie...
+
+
+
+
+
+
+
+
 
 
 --WIP
