@@ -150,7 +150,48 @@ INSERT INTO images (
 
 ('images/saints/saints-primus-and-felician.webp', 'The Martyrdom of Saints Primus and Felician', 'painting', 'The Martyrdom of Saints Primus and Felician Painting', 'Paolo Veronese', '1562', 16, 'Musei Civici di Padova', NULL, 'Public Domain', NULL),
 
--- hard one basilides & compagnie...
+('images/saints/saints-basilides-cyrinus-nabor-and-nazarius.webp', 'Saints Basilides, Cyrinus, Nabor and Nazarius Illustration', 'illustration', 'Saints Basilides, Cyrinus, Nabor and Nazarius Illustration', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saints-vitus-modestus-and-crescentia.webp', 'The Martyrdom of Saints Vitus, Modestus and Crescentia', 'illustration', 'The Martyrdom of Saints Vitus, Modestus and Crescentia Illustration', NULL, '14th Century', 14, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-gregory-barbarigo.webp', 'Saint Gregory Barbarigo', 'painting', 'Saint Gregory Barbarigo Painting', NULL, '1687', 17, 'Seminario Vescovile di Padova', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-mark-and-marcellian.webp', 'The Martyrdom of Saints Mark and Marcellian', 'painting', 'The Martyrdom of Saints Mark and Marcellian Painting', 'Paolo Veronese', '1565', 16, 'Chiesa di San Sebastiano (Venice)', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-gervase-and-protase.webp', 'Saints Gervase and Protase Appearing to Saint Ambrose', 'painting', 'Saints Gervase and Protase Appearing to Saint Ambrose Painting', 'Philippe de Champaigne', '1658', 17, 'Musée du Louvre', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-juliana-falconieri.webp', 'Saint Juliana Falconieri', 'painting', 'Saint Juliana Falconieri Painting', 'Giuseppe Cassioli', '1929', 20, 'Chiesa dei Sette Santi Fondatori', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-silverius.webp', 'Saint Silverius', 'illustration', 'Saint Silverius Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-william-of-vercelli.webp', 'Saint William of Vercelli', 'painting', 'Saint William of Vercelli Painting', 'Domenico Antonio Vaccaro', '1728', 18, 'Chiesa di Santa Maria di Monteverginella (Naples)', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-john-and-paul_guercino.webp', 'The Martyrdom of Saints John and Paul', 'painting', 'The Martyrdom of Saints John and Paul Painting', 'Guercino', '1632', 17, 'Musée des Augustins', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-john-and-paul_2.webp', 'The Martyrdom of Saints John and Paul', 'painting', 'The Martyrdom of Saints John and Paul Painting', 'Guercino', '1632', 17, 'Musée des Augustins', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-john-of-sahagun.webp', 'Saint John of Sahagún', 'painting', 'Saint John of Sahagún Painting', 'Claudio Coello', '1691', 17, 'Church of El Carmen de Abajo', NULL, 'Public Domain', NULL),
+
+-- July
+('images/saints/saints-martinian-and-processus.webp', 'The Martyrdom of Saints Processus and Martinian', 'painting', 'The Martyrdom of Saints Processus and Martinian Painting', 'Valentin de Boulogne', '1629', 17, 'Pinacoteca Vaticana', NULL, 'Public Domain', NULL),
+
+('images/saints/seven-holy-brothers-martyrs.webp', 'The Martyrdom of Saint Felicitas and Her Seven Sons', 'painting', 'The Martyrdom of Saint Felicitas and Her Seven Sons Painting', 'Francesco Coghetti', '1857', 19, 'Parish Church of Santi Sette Fratelli Martiri in Ranica', NULL, 'Public Domain', NULL),
+('images/saints/seven-holy-brothers-martyrs_2.webp', 'Saint Felicitas and Her Seven Sons', 'illustration', 'Saint Felicitas and Her Seven Sons Illustration', 'Hartmann Schedel', '1493', 15, 'Book: "Nuremberg Chronicle"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-pius-i.webp', 'Saint Pius I', 'illustration', 'Saint Pius I Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+('images/saints/saint-pius-i_2.webp', 'Saint Pius I', 'mosaic', 'Saint Pius I Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-john-gualbert.webp', 'Saint John Gualbert', 'fresco', 'Saint John Gualbert Fresco', 'Neri di Bicci', '1455', 15, 'Basilica of Santa Trinita (Florence)', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-felix-and-nabor.webp', 'The Virgin Mary and Saints Nabor and Felix; Francis of Assisi; Claire of Assisi; John the Baptist; Mary Magdalene; Catherine of Alexandria.', 'painting', 'The Virgin Mary and Saints Nabor and Felix and other Saints Painting', 'Orazio Samacchini', '1570', 16, 'Pinacoteca Nazionale di Bologna', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-alexius.webp', 'Saint Alexius', 'icon', 'Saint Alexius Icon', NULL, '19th Century', 19, 'Oleg Kushnirskiy Collection', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-symphorosa.webp', 'The Martyrdom of Saint Symphorosa and Her Seven Sons', 'painting', 'The Martyrdom of Saint Symphorosa and Her Seven Sons Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-margaret-of-antioch.webp', 'Saint Margaret of Antioch', 'icon', 'Saint Margaret of Antioch Icon', 'Lazaros', '1751', 18, 'Byzantine and Christian Museum', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-praxedes.webp', 'Saint Praxedes', 'painting', 'Saint Praxedes Painting', 'Johannes Vermeer', '1655', 17, 'National Museum of Western Art', NULL, 'Public Domain', NULL),
 
 
 
@@ -161,6 +202,16 @@ INSERT INTO images (
 
 
 
---WIP
+
+
+
+
+
+
+
+-- WIP
+
+
+
 
 COMMIT;

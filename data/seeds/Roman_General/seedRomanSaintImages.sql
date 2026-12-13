@@ -1297,6 +1297,7 @@ JOIN (
 ('saint-ambrose', '/images/saints/saint-ambrose_subleyras.webp', 4, FALSE, 'subject'),
 ('saint-ambrose', '/images/saints/saint-ambrose_mosaic.webp', 5, FALSE, 'subject'),
 ('saint-ambrose', '/images/saints/saint-ambrose_mosaic_2.webp', 6, FALSE, 'subject'),
+('saint-ambrose', '/images/saints/saints-gervase-and-protase.webp', 7, FALSE, 'subject'),
 
 -- Saint Juan Diego Cuauhtlatoatzin
 ('saint-juan-diego-cuauhtlatoatzin', '/images/saints/saint-juan-diego-cuauhtlatoatzin_berzosa.webp', 1, TRUE, 'subject'),
