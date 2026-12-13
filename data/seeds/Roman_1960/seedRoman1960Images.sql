@@ -193,6 +193,7 @@ INSERT INTO images (
 
 ('images/saints/saint-praxedes.webp', 'Saint Praxedes', 'painting', 'Saint Praxedes Painting', 'Johannes Vermeer', '1655', 17, 'National Museum of Western Art', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-liborius.webp', 'Saint Liborius', 'painting', 'Saint Liborius Painting', NULL, '18th Century', 18, 'Private Collection', NULL, 'Public Domain', NULL),
 
 
 
