@@ -195,8 +195,16 @@ INSERT INTO images (
 
 ('images/saints/saint-liborius.webp', 'Saint Liborius', 'painting', 'Saint Liborius Painting', NULL, '18th Century', 18, 'Private Collection', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-christina.webp', 'The Martyrdom of Saint Christina', 'painting', 'The Martyrdom of Saint Christina Painting', 'Sante Peranda', '1602', 17, 'Santi Giovanni e Paolo (Venice)', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-christopher.webp', 'Saint Christopher Carrying the Christ Child', 'painting', 'Saint Christopher Carrying the Christ Child Painting', 'Hieronymus Bosch', '1490-1500', 15, 'Museum Boijmans Van Beuningen', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-pantaleon.webp', 'Conversion of Saint Pantaleon', 'painting', 'Conversion of Saint Pantaleon Painting', 'Paolo Veronese', '1587-1588', 16, 'Chiesa di San Pantaleone Martire', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-celsus-and-nazarius.webp', 'Saints Celsus and Nazarius', 'painting', 'Saints Celsus and Nazarius Painting', 'Bartolomeo Montagna', '1491', 15, 'Santi Nazaro e Celso Chruch (Verona)', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-innocent-i.webp', 'Saint Innocent I', 'fresco', 'Saint Innocent I Fresco', NULL, '450', 5, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+('images/saints/saint-innocent-i_2.webp', 'Saint Innocent I', 'mosaic', 'Saint Innocent I Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
 
 
 
