@@ -1,3 +1,5 @@
+marcellus apuleius disabled not finding pictures...
+
 -- NEED WORK ON FEBRUARY > 28
 -- need movable for lady of sorrows if on saint joseph date
 

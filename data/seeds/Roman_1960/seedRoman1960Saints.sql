@@ -1224,13 +1224,13 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 -- 10/07
-(
-  'saint-apuleius', 'Saint Apuleius',
-  NULL, NULL, NULL, TRUE,
-  NULL, NULL, NULL, TRUE,
-  NULL,
-  NULL, NULL, NULL
-),
+-- (
+--   'saint-apuleius', 'Saint Apuleius',
+--   NULL, NULL, NULL, TRUE,
+--   NULL, NULL, NULL, TRUE,
+--   NULL,
+--   NULL, NULL, NULL
+-- ),
 -- 10/07
 (
   'saint-bacchus', 'Saint Bacchus',
@@ -1240,13 +1240,13 @@ INSERT INTO saints (
   NULL, NULL, NULL
 ),
 -- 10/07
-(
-  'saint-marcellus-of-rome-october', 'Saint Marcellus',
-  NULL, NULL, NULL, TRUE,
-  NULL, NULL, NULL, TRUE,
-  NULL,
-  NULL, NULL, NULL
-),
+-- (
+--   'saint-marcellus-of-rome-october', 'Saint Marcellus',
+--   NULL, NULL, NULL, TRUE,
+--   NULL, NULL, NULL, TRUE,
+--   NULL,
+--   NULL, NULL, NULL
+-- ),
 -- 10/07
 (
   'saint-mark-pope', 'Saint Mark',

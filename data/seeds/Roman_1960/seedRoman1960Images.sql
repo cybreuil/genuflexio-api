@@ -253,6 +253,74 @@ INSERT INTO images (
 ('images/saints/saint-raymond-nonnatus.webp', 'Saint Raymond Nonnatus', 'painting', 'Saint Raymond Nonnatus Painting', 'Antonio del Castillo y Saavedra', '1640-1650', 17, 'Museo Camón Aznar', NULL, 'Public Domain', NULL),
 
 -- SEPTEMBER
+('images/saints/saint-lawrence-justinian.webp', 'Saint Lawrence Justinian', 'painting', 'Saint Lawrence Justinian Painting', 'Gentile Bellini', '1465', 15, 'National Museum in Warsaw', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-hadrian-and-natalia.webp', 'Saints Hadrian and Natalia', 'icon', 'Saints Hadrian and Natalia Icon', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saints-gorgonius-and-dorotheus.webp', 'The Martyrdom of Saints Gorgonius and Dorotheus', 'illustration', 'Saints Gorgonius and Dorotheus Illustration', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-nicholas-of-tolentino.webp', 'Saint Nicholas of Tolentino', 'painting', 'Saint Nicholas of Tolentino Painting', NULL, '18th Century', 18, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saints-protus-and-hyacinth.webp', 'Saints Protus and Hyacinth', 'mosaic', 'Saints Protus and Hyacinth Painting', NULL, '6th Century', 6, 'Sant''Apollinare Nuovo (Ravenna)', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-nicomedes.webp', 'Saint Nicomedes', 'stained_glass', 'Saint Nicomedes Stained Glass', 'George King', '18th Century', 18, 'Parish Church of Saint Remigius (Dunston)', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-euphemia.webp', 'Saint Euphemia', 'painting', 'Saint Euphemia Painting', 'Andrea Mantegna', '1454', 15, 'Museo di Capodimonte', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-geminianus-and-lucy.webp', 'Saints Geminianus and Lucy', 'painting', 'Saints Geminianus and Lucy Painting', NULL, '985', 10, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-cyprian-of-carthage.webp', 'Saint Cyprian of Carthage', 'painting', 'Saint Cyprian of Carthage Painting', 'Guido Reni', '1630-1635', 17, 'Uffizi Gallery', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-joseph-of-cupertino.webp', 'A Miracle of Saint Joseph of Cupertino', 'painting', 'Saint Joseph of Cupertino Painting', 'Placido Costanzi', '1750', 18, 'Metropolitan Museum of Art', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-eustace.webp', 'The Vision of Saint Eustace', 'painting', 'Saint Eustace Painting', NULL, '1520-1530', 16, 'Private Collection', NULL, 'Public Domain', NULL),
+('images/saints/saint-eustace_binder.webp', 'Saint Eustace', 'painting', 'Saint Eustace Painting', 'Joseph Binder', '1849', 19, 'Kunsthistorisches Museum', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-maurice.webp', 'Saint Maurice', 'painting', 'Saint Maurice Painting', 'Matthias Grünewald', '1520-1524', 16, 'Alte Pinakothek', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-linus.webp', 'Saint Linus', 'illustration', 'Saint Linus Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-thecla.webp', 'Saint Thecla', 'painting', 'Saint Thecla Painting', 'Antoni Szulczyński', '1910', 20, 'Church of Saint Thecla (Wilczyn)', NULL, 'Public Domain', NULL),
+('images/saints/saint-thecla_tiepolo.webp', 'Saint Thecla Praying for the Plague-Stricken', 'painting', 'Saint Thecla Painting', 'Giambattista Tiepolo', '1758-1759', 18, 'Metropolitan Museum of Art', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-cyprian-and-justina.webp', 'Saints Cyprian and Justina', 'icon', 'Saints Cyprian and Justina Icon', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+-- October
+('images/saints/saint-placidus.webp', 'Saint Placidus', 'painting', 'Saint Placidus Painting', 'Pietro Perugino', '1495-1498', 15, 'Pinacoteca Vaticana', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-sergius-and-bacchus.webp', 'Saints Sergius and Bacchus', 'icon', 'Saints Sergius and Bacchus Icon', NULL, '7th Century', 7, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-mark-pope.webp', 'Saint Mark Pope', 'illustration', 'Saint Mark Pope Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-edward-the-confessor.webp', 'Saint Edward the Confessor', 'painting', 'Saint Edward the Confessor Painting', NULL, '1395-1399', 14, 'National Gallery (London)', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-hilarion.webp', 'Temptation of Saint Hilarion', 'painting', 'Temptation of Saint Hilarion Painting', 'Octave Tassaert', '1857', 19, 'Montreal Museum of Fine Arts', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-ursula.webp', 'Saint Ursula And Her Companions', 'painting', 'Saint Ursula And Her Companions Painting', 'Moretto da Brescia', '1530-1540', 16, 'Church of San Clemente Brescia', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-chrysanthus-and-daria.webp', 'The Martyrdom of Saints Chrysanthus and Daria', 'painting', 'Saints Chrysanthus and Daria Painting', NULL, '10th Century', 10, 'Book: "Menologion of Basil II"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-evaristus.webp', 'Saint Evaristus', 'illustration', 'Saint Evaristus Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
+
+-- November
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
