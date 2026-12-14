@@ -910,28 +910,28 @@ INSERT INTO saints (
 ),
 -- 08/08
 (
-  'saint-cyriacus', 'Saint Cyriacus',
+  'saint-cyriacus-and-companions', 'Saint Cyriacus',
   NULL, NULL, NULL, TRUE,
   303, NULL, NULL, TRUE,
   4,
   NULL, NULL, NULL
 ),
 -- 08/08
-(
-  'saint-largus', 'Saint Largus',
-  NULL, NULL, NULL, TRUE,
-  303, NULL, NULL, TRUE,
-  4,
-  NULL, NULL, NULL
-),
+-- (
+--   'saint-largus', 'Saint Largus',
+--   NULL, NULL, NULL, TRUE,
+--   303, NULL, NULL, TRUE,
+--   4,
+--   NULL, NULL, NULL
+-- ),
 -- 08/08
-(
-  'saint-smaragdus', 'Saint Smaragdus',
-  NULL, NULL, NULL, TRUE,
-  303, NULL, NULL, TRUE,
-  4,
-  NULL, NULL, NULL
-),
+-- (
+--   'saint-smaragdus', 'Saint Smaragdus',
+--   NULL, NULL, NULL, TRUE,
+--   303, NULL, NULL, TRUE,
+--   4,
+--   NULL, NULL, NULL
+-- ),
 -- 08/09
 (
   'saint-romanus-of-rome', 'Saint Romanus of Rome',

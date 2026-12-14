@@ -72,6 +72,7 @@ INSERT INTO images (
 ('/images/saints/saint-valentine.webp', 'Saint Valentine', 'painting', 'Saint Valentine Painting', 'Matija Bradaška', '20th Century', 20, 'Slovenian Museum of Christianity', NULL, 'Public Domain', NULL),
 
 ('/images/saints/saints-faustinus-and-jovita.webp', 'Saints Faustinus and Jovita', 'painting', 'Saints Faustinus and Jovita Painting', 'Vincenzo Foppa', '16th Century', 16, 'Pinacoteca Tosio Martinengo', NULL, 'Public Domain', NULL),
+('/images/saints/saints-faustinus-and-jovita_2.webp', 'Saints Faustinus and Jovita', 'painting', 'Saints Faustinus and Jovita Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
 
 ('/images/saints/saint-simeon-of-jerusalem.webp', 'Saint Simeon of Jerusalem', 'painting', 'Saint Simeon of Jerusalem Painting', NULL, '11th Century', 11, NULL, NULL, 'Public Domain', NULL),
 
@@ -206,12 +207,52 @@ INSERT INTO images (
 ('images/saints/saint-innocent-i.webp', 'Saint Innocent I', 'fresco', 'Saint Innocent I Fresco', NULL, '450', 5, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
 ('images/saints/saint-innocent-i_2.webp', 'Saint Innocent I', 'mosaic', 'Saint Innocent I Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-victor-i.webp', 'Saint Victor I', 'painting', 'Saint Victor I Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+('images/saints/saint-victor-i_2.webp', 'Saint Victor I', 'mosaic', 'Saint Victor I Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
+('images/saints/saint-victor-i_3.webp', 'Saint Victor I', 'illustration', 'Saint Victor I Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-beatrix.webp', 'Saint Beatrix', 'icon', 'Saint Beatrix Icon', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
 
+('images/saints/saints-faustinus-and-simplicius.webp', 'Saints Faustinus and Simplicius', 'illustration', 'Saints Faustinus and Simplicius Illustration', 'Richard de Montbaston', '14th Century', 14, 'Book: "La Légende dorée"', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-felix-ii.webp', 'Saint Felix II', 'illustration', 'Saint Felix II Illustration', 'Johann Simon Negges', '1750-1760', 18, NULL, NULL, 'Public Domain', NULL),
 
+('images/saints/saints-abdon-and-sennen.webp', 'Saints Abdon and Sennen', 'painting', 'Saints Abdon and Sennen Painting', 'Jaume Huguet', '17459-1460', 15, 'Església de Sant Pere de Terrassa', NULL, 'Public Domain', NULL),
 
+-- August
+('images/saints/saint-stephen-i.webp', 'Saint Stephen I', 'illustration', 'Saint Stephen I Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-donatus-of-arezzo.webp', 'The Miracle of Saint Donatus of Arezzo', 'painting', 'The Miracle of Saint Donatus of Arezzo Painting', 'Jusepe de Ribera', '1652', 17, 'Musée de Picardie', NULL, 'Public Domain', NULL),
+
+('images/saints/saints-cyriacus-and-companions.webp', 'Saint Cyriacus', 'painting', 'Saint Cyriacus Painting', 'Master of Messkirch', '1535-1540', 16, 'Philadelphia Museum of Art', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-romanus-of-rome.webp', 'Saint Romanus of Rome', 'illustration', 'Saint Romanus of Rome Illustration', 'Michael Wolgemut', '1493', 15, 'Book: "Nuremberg Chronicle"', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-susanna.webp', 'Saint Susanna', 'engraving', 'Saint Susanna Engraving From a Design by Theodoor van Thulden', 'Pieter de Bailliu', '1640-1645', 17, 'Rijksmuseum', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-tiburtius-of-rome-august.webp', 'Saint Tiburtius of Rome', 'illustration', 'Saint Tiburtius of Rome Illustration', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-cassian-of-imola.webp', 'Saint Cassian of Imola', 'painting', 'Saint Cassian of Imola Painting', 'Amico Aspertini', '16th Century', 16, 'Pinacoteca di Brera', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-eusebius-of-rome.webp', 'The Glory of Saint Eusebius of Rome', 'painting', 'The Glory of Saint Eusebius of Rome Painting', 'Anton Raphael Mengs', '1757', 18, 'Church of Sant''Eusebio all''Esquilino (Rome)', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-agapitus-of-praeneste.webp', 'The Beheading of Saint Agapitus of Praeneste', 'painting', 'Saint Agapitus of Praeneste Painting', NULL, '1500-1505', 16, 'Metropolitan Museum of Art', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-timothy-of-rome.webp', 'Saint Timothy of Rome', 'mosaic', 'Saint Timothy of Rome Mosaic', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-philip-benizi.webp', 'Saint Philip Benizi', 'painting', 'Saint Philip Benizi Painting', 'Romanino', '1524', 16, 'National Gallery (London)', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-zephyrinus.webp', 'Saint Zephyrinus', 'painting', 'Saint Zephyrinus Painting', NULL, '1481-1482', 15, 'Sistine Chapel', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-hermes.webp', 'Saint James the Great, Saint Joseph, Saint Ghislain, Saint Eligius and Saint Hermes', 'painting', 'Saint Hermes and other Saints Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saint-sabina.webp', 'Saint Sabina', 'illustration', 'Saint Sabina Illustration', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+
+('images/saints/saints-felix-and-adauctus.webp', 'The Glorification of Saint Felix and Saint Adauctus', 'painting', 'Saints Felix and Adauctus Painting', 'Carlo Carlone', '1759', 18, 'National Museum of Western Art', NULL, 'Public Domain', NULL),
+
+('images/saints/saint-raymond-nonnatus.webp', 'Saint Raymond Nonnatus', 'painting', 'Saint Raymond Nonnatus Painting', 'Antonio del Castillo y Saavedra', '1640-1650', 17, 'Museo Camón Aznar', NULL, 'Public Domain', NULL),
+
+-- SEPTEMBER
 
 
 
