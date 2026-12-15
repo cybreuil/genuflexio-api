@@ -184,8 +184,6 @@ JOIN (
 
 ('saint-john-martyr-of-rome', '/images/saints/Roman1960/saints-john-and-paul_guercino.webp', 1, TRUE, 'subject'),
 ('saint-paul-martyr-of-rome', '/images/saints/Roman1960/saints-john-and-paul_guercino.webp', 1, TRUE, 'subject'),
-('saint-john-martyr-of-rome', '/images/saints/Roman1960/saints-john-and-paul_2.webp', 2, FALSE, 'subject'),
-('saint-paul-martyr-of-rome', '/images/saints/Roman1960/saints-john-and-paul_2.webp', 2, FALSE, 'subject'),
 
 ('saint-john-of-sahagun', '/images/saints/Roman1960/saint-john-of-sahagun.webp', 1, TRUE, 'subject'),
 

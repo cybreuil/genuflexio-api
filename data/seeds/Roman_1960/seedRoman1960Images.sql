@@ -169,8 +169,6 @@ INSERT INTO images (
 
 ('/images/saints/Roman1960/saints-john-and-paul_guercino.webp', 'The Martyrdom of Saints John and Paul', 'painting', 'The Martyrdom of Saints John and Paul Painting', 'Guercino', '1632', 17, 'Musée des Augustins', NULL, 'Public Domain', NULL),
 
-('/images/saints/Roman1960/saints-john-and-paul_2.webp', 'The Martyrdom of Saints John and Paul', 'painting', 'The Martyrdom of Saints John and Paul Painting', 'Guercino', '1632', 17, 'Musée des Augustins', NULL, 'Public Domain', NULL),
-
 ('/images/saints/Roman1960/saint-john-of-sahagun.webp', 'Saint John of Sahagún', 'painting', 'Saint John of Sahagún Painting', 'Claudio Coello', '1691', 17, 'Church of El Carmen de Abajo', NULL, 'Public Domain', NULL),
 
 -- July
@@ -270,8 +268,6 @@ INSERT INTO images (
 ('/images/saints/Roman1960/saint-euphemia.webp', 'Saint Euphemia', 'painting', 'Saint Euphemia Painting', 'Andrea Mantegna', '1454', 15, 'Museo di Capodimonte', NULL, 'Public Domain', NULL),
 
 ('/images/saints/Roman1960/saints-geminianus-and-lucy.webp', 'Saints Geminianus and Lucy', 'painting', 'Saints Geminianus and Lucy Painting', NULL, '985', 10, NULL, NULL, 'Public Domain', NULL),
-
-('/images/saints/Roman1960/saint-cyprian-of-carthage.webp', 'Saint Cyprian of Carthage', 'painting', 'Saint Cyprian of Carthage Painting', 'Guido Reni', '1630-1635', 17, 'Uffizi Gallery', NULL, 'Public Domain', NULL),
 
 ('/images/saints/Roman1960/saint-joseph-of-cupertino.webp', 'A Miracle of Saint Joseph of Cupertino', 'painting', 'Saint Joseph of Cupertino Painting', 'Placido Costanzi', '1750', 18, 'Metropolitan Museum of Art', NULL, 'Public Domain', NULL),
 
