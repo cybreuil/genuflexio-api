@@ -176,8 +176,8 @@ INSERT INTO images (
 -- July
 ('images/saints/saints-martinian-and-processus.webp', 'The Martyrdom of Saints Processus and Martinian', 'painting', 'The Martyrdom of Saints Processus and Martinian Painting', 'Valentin de Boulogne', '1629', 17, 'Pinacoteca Vaticana', NULL, 'Public Domain', NULL),
 
-('images/saints/seven-holy-brothers-martyrs.webp', 'The Martyrdom of Saint Felicitas and Her Seven Sons', 'painting', 'The Martyrdom of Saint Felicitas and Her Seven Sons Painting', 'Francesco Coghetti', '1857', 19, 'Parish Church of Santi Sette Fratelli Martiri in Ranica', NULL, 'Public Domain', NULL),
-('images/saints/seven-holy-brothers-martyrs_2.webp', 'Saint Felicitas and Her Seven Sons', 'illustration', 'Saint Felicitas and Her Seven Sons Illustration', 'Hartmann Schedel', '1493', 15, 'Book: "Nuremberg Chronicle"', NULL, 'Public Domain', NULL),
+('images/saints/seven-holy-brothers-martyrs.webp', 'The Martyrdom of Saint Felicity and Her Seven Sons', 'painting', 'The Martyrdom of Saint Felicity and Her Seven Sons Painting', 'Francesco Coghetti', '1857', 19, 'Parish Church of Santi Sette Fratelli Martiri in Ranica', NULL, 'Public Domain', NULL),
+('images/saints/seven-holy-brothers-martyrs_2.webp', 'Saint Felicitas and Her Seven Sons', 'illustration', 'Saint Felicity and Her Seven Sons Illustration', 'Hartmann Schedel', '1493', 15, 'Book: "Nuremberg Chronicle"', NULL, 'Public Domain', NULL),
 
 ('images/saints/saint-pius-i.webp', 'Saint Pius I', 'illustration', 'Saint Pius I Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
 ('images/saints/saint-pius-i_2.webp', 'Saint Pius I', 'mosaic', 'Saint Pius I Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
@@ -304,32 +304,42 @@ INSERT INTO images (
 
 -- November
 
+-- saint felicitas share img without seven sons
 
+('images/saints/saints-vitalis-and-agricola.webp', 'Saints Vitalis and Agricola', 'painting', 'Saints Vitalis and Agricola Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
 
+('images/saints/saint-theodore-tiro.webp', 'Saint Theodore Tiro', 'icon', 'Saint Theodore Tiro Icon', 'Angelos Akontatos', '15th Century', 15, NULL, NULL, 'Public Domain', NULL),
 
+('images/saints/saints-nympha-respicius-and-tryphon.webp', 'The Martyrdom of Saints Nympha, Respicius and Tryphon', 'painting', 'Saints Nympha, Respicius and Tryphon Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
 
+('images/saints/saint-mennas.webp', 'Saint Mennas', 'icon', 'Saint Mennas Icon', NULL, '16th Century', 16, NULL, NULL, 'Public Domain', NULL),
 
+('images/saints/saint-didacus-of-alcala_zurbaran.webp', 'Saint Didacus of Alcala', 'painting', 'Saint Didacus of Alcala Painting', 'Francisco de Zurbarán', '1651-1653', 17, 'Lázaro Galdiano Museum', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-gregory-thaumaturgus_guercino.webp', 'Madonna with Saints John the Evangelist and Gregory Thaumaturgus', 'painting', 'Saint Gregory Thaumaturgus Painting', 'Guercino', '1639', 17, 'Church of San Vincenzo (Modena)', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-felix-of-valois.webp', 'Saint Felix of Valois', 'painting', 'Saint Felix of Valois Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
+('images/saints/saints-felix-of-valois-and-john-of-matha.webp', 'Meeting of Saint John of Matha and Saint Felix of Valois', 'painting', 'Saint Felix of Valois and Saint John of Matha Painting', 'Vincenzo Carducci', '1634-1635', 17, 'Museo del Prado', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-chrysogonus.webp', 'Glory of Saint Chrysogonus', 'painting', 'Saint Chrysogonus Painting', 'Guercino', '1622', 17, 'Lancaster House', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-peter-of-alexandria.webp', 'Vision of Saint Peter of Alexandria', 'fresco', 'Saint Peter of Alexandria Fresco', 'Tzortzis Phoukas', '1547', 16, 'Dionysiou Monastery (Mount Athos)', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-sylvester-gozzolini.webp', 'The Virgin Presenting the Eucharist to Saint Sylvester Abbot', 'painting', 'Saint Sylvester Gozzolini Painting', 'Claudio Ridolfi', '1632', 17, 'Chiesa di San Silvestro Abate', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-saturninus-of-toulouse.webp', 'Saint Saturninus of Toulouse', 'illustration', 'Saint Saturninus of Toulouse Illustration', 'Maison Basset', '1805-1849', 19, 'Mucem', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-andrew-avellino.webp', 'Saint Andrew Avellino', 'painting', 'Saint Andrew Avellino Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
 
+-- December
+('images/saints/saint-giles-abbot.webp', 'Saint Giles Abbot', 'painting', 'Saint Giles Abbot Painting', 'Bartolomé Román', '1616', 17, 'Museo del Prado', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-bibiana.webp', 'Saint Bibiana', 'painting', 'Saint Bibiana Painting', 'Frederic Shields', '1875', 19, 'Hartlepool Museums and Heritage Service', NULL, 'Public Domain', NULL),
 
+('images/saints/saint-sabbas.webp', 'Saint Sabbas', 'icon', 'Saint Sabbas Icon', NULL, '13th Century', 13, NULL, NULL, 'Public Domain', NULL),
 
+('images/saints/saint-melchiades.webp', 'Saint Melchiades', 'icon', 'Saint Melchiades Icon', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
 
-
-
-
-
-
-
--- WIP
-
-
-
+('images/saints/saint-anastasia.webp', 'Saint Anastasia', 'painting', 'Saint Anastasia Painting', 'Vittore Carpaccio', '1487', 15, 'Zadar Cathedral', NULL, 'Public Domain', NULL);
 
 COMMIT;
