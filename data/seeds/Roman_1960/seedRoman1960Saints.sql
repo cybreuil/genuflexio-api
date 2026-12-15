@@ -2844,16 +2844,146 @@ ON CONFLICT (saint_id, locale_code) DO UPDATE SET
   life_label = EXCLUDED.life_label;
 
 -- Translations without a seeded saint (kept for later)
+-- INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+-- SELECT s.id, 'en', x.name, x.short_description, x.full_biography, x.life_label
+-- FROM saints s
+-- JOIN (VALUES
+-- (
+--   'the-forty-martyrs-of-sebaste',
+--   'The Forty Martyrs of Sebaste',
+--   'Forty Roman soldiers who were left to die on a frozen lake in Armenia in 320 for refusing to renounce Christianity.',
+--   'The Forty Martyrs of Sebaste were soldiers of the Thunderbolt Legion stationed at Sebaste (modern Sivas, Turkey) who refused to renounce Christianity under the Emperor Licinius. Around 320 AD, in the depths of winter, they were stripped naked and forced onto a frozen lake, while warm baths were kept ready on the shore for any who apostatized. One soldier broke and ran to the shore, but a guard, moved by the steadfastness of the others, threw off his clothes and took his place, dying with the thirty-nine. Their frozen bodies were burned and the ashes cast into the river to prevent veneration. However, Christians recovered their remains, and their cult spread rapidly. Basil the Great, Gregory of Nyssa, and John Chrysostom all preached sermons in their honor. They are among the most celebrated martyrs of the Eastern Church.',
+--   '†320'
+-- )
+-- ) AS x(slug, name, short_description, full_biography, life_label)
+-- ON s.slug = x.slug
+-- ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+--   name = EXCLUDED.name,
+--   short_description = EXCLUDED.short_description,
+--   full_biography = EXCLUDED.full_biography,
+--   life_label = EXCLUDED.life_label;
+
+
+-- ==========================================
+-- TRADUCTIONS - FRANÇAIS
+-- ==========================================
+
+-- JANVIER
 INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
-SELECT s.id, 'en', x.name, x.short_description, x.full_biography, x.life_label
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
 FROM saints s
 JOIN (VALUES
 (
-  'the-forty-martyrs-of-sebaste',
-  'The Forty Martyrs of Sebaste',
-  'Forty Roman soldiers who were left to die on a frozen lake in Armenia in 320 for refusing to renounce Christianity.',
-  'The Forty Martyrs of Sebaste were soldiers of the Thunderbolt Legion stationed at Sebaste (modern Sivas, Turkey) who refused to renounce Christianity under the Emperor Licinius. Around 320 AD, in the depths of winter, they were stripped naked and forced onto a frozen lake, while warm baths were kept ready on the shore for any who apostatized. One soldier broke and ran to the shore, but a guard, moved by the steadfastness of the others, threw off his clothes and took his place, dying with the thirty-nine. Their frozen bodies were burned and the ashes cast into the river to prevent veneration. However, Christians recovered their remains, and their cult spread rapidly. Basil the Great, Gregory of Nyssa, and John Chrysostom all preached sermons in their honor. They are among the most celebrated martyrs of the Eastern Church.',
-  '†320'
+  'saint-telesphorus',
+  'Saint Télesphore',
+  'Pape et martyr de l’Église primitive, successeur de saint Pierre au IIe siècle, mort pour sa foi.',
+  'Télesphore était d’origine grecque et fut évêque de Rome vers 125-136 apr. J.-C. Selon saint Irénée de Lyon, il est le seul pape du IIe siècle dont le martyre soit historiquement attesté. Son pontificat vit grandir l’Église malgré les persécutions romaines. On lui attribue l’introduction du Gloria in Excelsis dans la messe ainsi que l’établissement d’un jeûne préparatoire à Pâques. Il fut exécuté sous l’empereur Hadrien, devenant ainsi un témoin de la foi qu’il avait guidée.',
+  '† v. 136'
+),
+(
+  'saint-hyginus',
+  'Saint Hygin',
+  'Pape des premiers siècles et martyr, qui gouverna l’Église de Rome vers 136-142 apr. J.-C.',
+  'Hygin était un philosophe grec qui devint le neuvième évêque de Rome, succédant à Télesphore vers 136 apr. J.-C. Son pontificat est associé à la première organisation du clergé romain en différents degrés ainsi qu’à l’établissement du rôle de parrain et de marraine dans le baptême. Il dut faire face aux premiers maîtres gnostiques actifs à Rome, notamment Valentin et Cerdon. Vénéré comme martyr par la tradition, il est inscrit au Martyrologe romain, bien que les preuves historiques de son martyre soient moins certaines que celles concernant son prédécesseur.',
+  '† v. 142'
+),
+(
+  'saint-felix-of-nola',
+  'Saint Félix de Nole',
+  'Prêtre du IIIe siècle à Nole, en Campanie, qui souffrit pour sa foi durant la persécution de Dèce et mourut en paix vers 260.',
+  'Saint Félix de Nole était un prêtre de Nole, près de Naples, au IIIe siècle. Selon le récit conservé par saint Paulin de Nole, il fut emprisonné et torturé durant la persécution de Dèce, s’échappa miraculeusement, puis se cacha de ses poursuivants jusqu’à la fin des persécutions. Par humilité, il refusa l’épiscopat de Nole et passa le reste de sa vie dans la pauvreté, mourant vers l’an 260. Bien qu’il ne soit pas mort de mort violente, la tradition romaine l’honore comme martyr en raison des souffrances qu’il endura. Son tombeau à Nole devint un célèbre lieu de pèlerinage. Sa fête est célébrée le 14 janvier dans le calendrier romain traditionnel, en mémoire de saint Félix, prêtre et martyr, conjointement avec saint Hilaire. Il ne faut pas le confondre avec saint Félix de Nole, évêque et martyr, commémoré le 15 novembre.',
+  '† v. 260'
+),
+(
+  'saint-maurus-abbot',
+  'Saint Maur',
+  'Abbé bénédictin, premier disciple de saint Benoît, qui aurait marché sur les eaux pour sauver un jeune novice de la noyade.',
+  'Maur est né vers 512 apr. J.-C. dans une noble famille romaine et fut confié dès son enfance à saint Benoît, à Subiaco. Il devint le disciple préféré du saint patriarche, qui l’envoya en Gaule vers 543 afin d’y établir la règle bénédictine. Il fonda le monastère de Glanfeuil (Saint-Maur-sur-Loire), en France, contribuant à répandre la règle de saint Benoît dans toute la région. Le célèbre épisode rapporté dans les Dialogues de saint Grégoire le Grand raconte comment Maur, sur l’ordre de Benoît, courut à la surface d’un lac pour sauver de la noyade le jeune Placide. Il accomplit ce miracle sans en avoir conscience, l’attribuant entièrement à la prière de son maître. Son influence sur la christianisation de la Gaule fut considérable. La congrégation bénédictine de Saint-Maur, fondée au XVIIe siècle, prit son nom en son honneur.',
+  'v. 512–584'
+),
+(
+  'saint-paul-the-first-hermit',
+  'Saint Paul, premier ermite',
+  'Premier ermite chrétien connu, qui se réfugia dans le désert égyptien durant la persécution de Dèce et vécut près d’un siècle dans la solitude.',
+  'Paul naquit vers 228 apr. J.-C. dans la région de la Thébaïde, en Égypte. Fuyant les persécutions romaines sous l’empereur Dèce, il se retira dans le désert et trouva refuge dans une grotte située près d’un palmier et d’une source. Selon saint Jérôme, qui écrivit sa biographie, Paul y vécut plus de quatre-vingt-dix ans dans la prière et le jeûne, miraculeusement nourri par un corbeau qui lui apportait chaque jour une demi-miche de pain. Saint Antoine le Grand, guidé par une vision, partit à sa recherche alors qu’il était déjà très âgé et le trouva proche de la mort. Les deux grands ermites se rencontrèrent brièvement. Après la mort de Paul, Antoine l’ensevelit dans un manteau offert par saint Athanase, tandis que deux lions auraient creusé sa tombe. Paul est vénéré comme le père du monachisme érémitique, ayant choisi le désert comme chemin vers Dieu avant même qu’Antoine ne le rende célèbre.',
+  'v. 228–341'
+),
+(
+  'saint-marcellus-i',
+  'Saint Marcel Ier',
+  'Pape et martyr qui dirigea l’Église durant les persécutions de Dioclétien et fut controversé en raison d’accusations d’apostasie.',
+  'Marcel Ier fut évêque de Rome à partir de 308 environ jusqu’à sa mort, durant l’une des périodes les plus troublées des persécutions romaines sous Dioclétien. L’Église avait passé plusieurs années sans pape et, après son élection, Marcel dut relever l’immense défi de réorganiser une communauté profondément éprouvée. Certains, notamment les schismatiques donatistes, l’accusèrent d’avoir livré des livres sacrés ou d’avoir offert de l’encens devant des idoles durant les persécutions, bien que les preuves historiques à ce sujet soient controversées. Il fut expulsé de Rome et mourut peu après, probablement des suites des épreuves qu’il avait endurées. L’Église l’honore comme martyr et confesseur de la foi. Sa fête rappelle les souffrances de l’Église romaine à l’aube de l’époque constantinienne.',
+  'v. 256–308'
+),
+(
+  'saint-prisca',
+  'Sainte Prisca',
+  'Vierge et martyre vénérée à Rome depuis l’Antiquité, dont la fête figure parmi les plus anciennes du calendrier romain.',
+  'Prisca est l’une des plus anciennes martyres vénérées par l’Église romaine. Une basilique située sur la colline de l’Aventin, à Rome, porte son nom depuis au moins le IVe siècle. Selon la tradition, elle était une jeune Romaine qui professa la foi chrétienne et fut martyrisée pour avoir refusé d’y renoncer, peut-être sous le règne de Claude ou d’un empereur ultérieur. Certaines traditions pieuses l’associent à Aquila et Priscille du Nouveau Testament, bien que les historiens considèrent généralement qu’il s’agit de personnes distinctes. Malgré le caractère légendaire d’une grande partie de son histoire, l’ancienneté de son culte est incontestable. Elle demeure un symbole de la foi de la première communauté chrétienne de Rome.',
+  'IIIe siècle'
+),
+(
+  'saint-abachum',
+  'Saint Abachum',
+  'Fils des saints Marius et Marthe, martyrisé à Rome vers 270 avec sa famille pour avoir enseveli des martyrs chrétiens.',
+  'Abachum était le frère d’Audifax et le fils des nobles perses Marius et Marthe. Vers 270 apr. J.-C., sa famille se rendit à Rome par dévotion envers les tombeaux des apôtres. Ses membres se consacrèrent au service des chrétiens emprisonnés ainsi qu’à l’ensevelissement de ceux qui avaient été exécutés pour leur foi. Arrêté pour cette activité, Abachum fut torturé puis décapité avec son frère. Il est vénéré avec toute sa famille le 19 janvier, en témoignage de la foi familiale et du martyre.',
+  '† v. 270'
+),
+(
+  'saint-audifax',
+  'Saint Audifax',
+  'Fils des saints Marius et Marthe, martyrisé à Rome vers 270 avec sa famille pour avoir enseveli des martyrs chrétiens.',
+  'Audifax était l’un des deux fils des nobles perses Marius et Marthe. Vers 270 apr. J.-C., il accompagna ses parents et son frère Abachum en pèlerinage à Rome, où toute la famille se consacra à prendre soin des chrétiens persécutés et à ensevelir les martyrs. Arrêté pour ces œuvres de charité, Audifax fut torturé puis décapité avec son frère. Il est honoré avec sa famille le 19 janvier dans le calendrier romain traditionnel.',
+  '† v. 270'
+),
+(
+  'saint-canute',
+  'Saint Knut',
+  'Roi Knut IV de Danemark, ardent défenseur de l’Église, assassiné dans une église à Odense en 1086 et vénéré comme martyr.',
+  'Saint Knut (Canut) IV, né vers 1042, fut roi de Danemark de 1080 jusqu’à sa mort. Souverain pieux et énergique, il renforça l’Église dans son royaume, dota des églises et des monastères, imposa le paiement de la dîme et chercha à protéger les pauvres et le clergé contre les abus de la noblesse. Ses exigences, conjuguées à la préparation d’une expédition militaire contre l’Angleterre, provoquèrent une rébellion. Le 10 juillet 1086, il fut tué devant l’autel de l’église Saint-Alban d’Odense, où il s’était réfugié avec son frère Benoît et plusieurs compagnons. Considéré comme martyr, il fut canonisé par le pape Pascal II en 1101 et devint le saint patron du Danemark. Le calendrier romain traditionnel le commémore le 19 janvier avec les saints Marius, Marthe, Audifax et Abachum. Il ne faut pas le confondre avec son neveu, saint Knut Lavard, duc de Schleswig.',
+  'v. 1042–1086'
+),
+(
+  'saint-marius',
+  'Saint Marius',
+  'Noble perse venu en pèlerinage à Rome avec sa famille et martyrisé pour avoir enseveli des martyrs chrétiens.',
+  'Marius était un noble perse qui, avec son épouse Marthe et leurs deux fils Audifax et Abachum, se rendit à Rome vers 270 apr. J.-C., attiré par sa dévotion envers les tombeaux des apôtres et les martyrs de son époque. La famille apportait son aide aux chrétiens condamnés aux travaux forcés dans les carrières et recueillait les reliques de ceux qui avaient été exécutés. Arrêtés en raison de leurs œuvres pieuses, ses membres furent torturés puis mis à mort. Marius lui-même fut brûlé vif. Son histoire, conservée dans des actes dont la valeur historique demeure incertaine, témoigne de la réalité des chrétiens perses qui vénéraient les martyrs romains. Il est honoré avec sa famille le 19 janvier.',
+  '† v. 270'
+),
+(
+  'saint-martha-of-persia',
+  'Sainte Marthe',
+  'Noble perse, épouse de saint Marius, martyrisée à Rome avec son époux et ses fils pour avoir secouru les chrétiens persécutés.',
+  'Marthe était l’épouse du noble perse Marius et la mère d’Audifax et d’Abachum. Vers 270 apr. J.-C., toute la famille se rendit à Rome en pèlerinage aux tombeaux des apôtres et se consacra à l’assistance des chrétiens emprisonnés ainsi qu’à l’ensevelissement des corps des martyrs. Arrêtée pour ces activités, Marthe fut torturée puis, selon ses Actes, noyée. Elle est vénérée avec son époux et ses fils comme membre d’une famille unie dans la foi et le sacrifice. Elle doit être distinguée de sainte Marthe de Béthanie.',
+  '† v. 270'
+),
+(
+  'saint-anastasius-of-persia',
+  'Saint Anastase de Perse',
+  'Soldat perse converti au christianisme après avoir découvert la Vraie Croix, martyrisé par les Perses en 628.',
+  'Anastase naquit en Perse et servit comme soldat dans l’armée du roi Khosro II, qui pilla Jérusalem en 614 et emporta la Vraie Croix. Profondément touché par les récits relatifs à la puissance de cette relique, il se rendit à Jérusalem, reçut le baptême chrétien et devint moine au monastère de Saint-Anastase, près de la ville. De retour en Perse pour évangéliser, il fut capturé par les autorités perses. Après plusieurs mois de torture et d’emprisonnement, ayant refusé de renier sa foi, il fut étranglé puis décapité le 22 janvier 628. Sa tête fut apportée à Rome et son culte se répandit rapidement en Orient comme en Occident. Il est l’un des premiers martyrs non romains à avoir été honoré liturgiquement dans toute l’Église universelle.',
+  '† 628'
+),
+(
+  'saint-emerentiana',
+  'Sainte Émerentienne',
+  'Vierge et martyre romaine, sœur de lait de sainte Agnès, lapidée alors qu’elle priait sur son tombeau vers 304.',
+  'Sainte Émerentienne était une jeune Romaine du début du IVe siècle et la sœur de lait de sainte Agnès, les deux jeunes filles ayant été confiées à la même nourrice. Selon la tradition, elle était encore catéchumène lorsque Agnès fut martyrisée. Quelques jours plus tard, alors qu’elle priait et pleurait sur le tombeau d’Agnès, situé sur la Via Nomentana, elle fut découverte par des païens. Après leur avoir courageusement reproché leur cruauté, elle fut lapidée à mort vers l’an 304. L’Église considère qu’elle reçut le baptême dans son propre sang. Elle fut ensevelie près d’Agnès et ses reliques furent ensuite transférées dans la basilique Sainte-Agnès-hors-les-Murs. Sa fête est célébrée le 23 janvier dans le calendrier romain traditionnel, deux jours après celle de sainte Agnès, conjointement avec saint Raymond de Penyafort.',
+  '† v. 304'
+),
+(
+  'saint-peter-nolasco',
+  'Saint Pierre Nolasque',
+  'Fondateur de l’Ordre de Notre-Dame de la Merci (les Mercédaires), consacré au rachat des chrétiens captifs des Maures.',
+  'Pierre Nolasque naquit vers 1189, probablement en Languedoc, en France, bien que la tradition catalane le présente comme originaire de Barcelone. Dès sa jeunesse, il fut profondément touché par le sort des chrétiens réduits en esclavage par les souverains musulmans d’Espagne et d’Afrique du Nord. Vers 1218, avec le soutien du roi Jacques Ier d’Aragon et du dominicain Raymond de Penyafort, il fonda l’Ordre de Notre-Dame de la Merci. Ses membres prononçaient un quatrième vœu, celui de se livrer eux-mêmes en otages si nécessaire pour obtenir la libération des captifs. Pierre entreprit personnellement plusieurs expéditions de rachat à Grenade et en Afrique du Nord, au cours desquelles il aurait libéré des centaines d’esclaves. Il mourut en 1256, laissant derrière lui une institution qui poursuivit son œuvre pendant des siècles. Sa charité envers les personnes réduites en esclavage demeure au cœur de son héritage.',
+  'v. 1189–1256'
+),
+(
+  'saint-martina',
+  'Sainte Martine',
+  'Vierge et martyre romaine, patronne de Rome, vénérée depuis les premiers siècles chrétiens près du Forum romain.',
+  'Martine est l’une des plus anciennes martyres de Rome. Elle est vénérée depuis au moins le VIIe siècle dans l’église située au pied du Capitole, près du Forum romain. Selon ses Actes, dont la valeur historique est incertaine mais dont le contenu spirituel est riche, elle était une noble chrétienne romaine qui refusa de sacrifier aux idoles et endura de longues tortures avant d’être décapitée. Le pape Honorius Ier fit construire une église en son honneur en 625. Son culte connut un nouvel essor en 1634, lorsque ses reliques furent redécouvertes à l’occasion de travaux de construction. Le pape Urbain VIII composa des hymnes en son honneur et institua une fête solennelle. Elle demeure l’une des saintes patronnes de Rome.',
+  'IIIe siècle'
 )
 ) AS x(slug, name, short_description, full_biography, life_label)
 ON s.slug = x.slug
@@ -2863,6 +2993,1212 @@ ON CONFLICT (saint_id, locale_code) DO UPDATE SET
   full_biography = EXCLUDED.full_biography,
   life_label = EXCLUDED.life_label;
 
--- WIP: FR / LA translations
+-- FÉVRIER
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-andrew-corsini',
+  'Saint André Corsini',
+  'Frère carme et évêque de Fiesole, connu pour sa conversion d’une jeunesse dissolue à une vie d’une sainteté extraordinaire.',
+  'André Corsini naquit à Florence en 1302, au sein de la noble famille des Corsini. Avant sa naissance, sa mère eut une vision dans laquelle un loup se transformait en agneau en entrant dans une église carmélitaine, ce qu’elle interpréta comme une prophétie concernant la vie de son fils. Après une jeunesse dissolue, André fut touché par la tristesse de sa mère et entra dans l’ordre du Carmel. Il poursuivit ensuite ses études à Paris et à Avignon. Ordonné prêtre, puis nommé évêque, il exerça sa charge à Fiesole avec humilité et sollicitude envers les pauvres, allant souvent pieds nus et pratiquant de sévères mortifications. Le pape Urbain V l’envoya comme légat pontifical pour réconcilier les factions rivales de Bologne, mission qu’il accomplit par la prière et une patiente négociation. Il mourut en 1373 et fut canonisé par Urbain VIII en 1629.',
+  '1302–1373'
+),
+(
+  'saint-dorothy',
+  'Sainte Dorothée',
+  'Vierge et martyre de Césarée de Cappadoce, mise à mort vers 311 et célèbre dans la tradition pour les roses et les pommes envoyées du paradis.',
+  'Sainte Dorothée (Dorothée de Césarée) était une vierge de Césarée, en Cappadoce, qui subit le martyre sous le gouverneur Sapricius durant la persécution de Dioclétien, vers l’an 311. Son nom figure dans le Martyrologe de saint Jérôme, et sa légende devint très populaire au Moyen Âge. Selon cette tradition, alors qu’elle était conduite au supplice, un avocat nommé Théophile lui demanda ironiquement de lui envoyer des fruits et des fleurs du jardin de son Époux céleste. Après sa mort, un enfant lui apporta, au cœur de l’hiver, un panier rempli de roses et de pommes. Théophile se convertit alors au christianisme et fut lui-même martyrisé. Sainte Dorothée est la patronne des jardiniers et des fleuristes. Le calendrier romain traditionnel la commémore le 6 février, avec saint Titus. Elle doit être distinguée des autres saintes portant le nom de Dorothée, notamment sainte Dorothée de Montau.',
+  '† v. 311'
+),
+(
+  'saint-john-of-matha',
+  'Saint Jean de Matha',
+  'Théologien français et cofondateur de l’Ordre de la Très Sainte Trinité (Trinitaires), destiné au rachat des chrétiens captifs.',
+  'Jean de Matha naquit en 1154 à Faucon, en Provence. Brillant étudiant, il étudia la théologie à Paris, où il fut ordonné prêtre. Lors de sa première messe, il eut une vision du Christ accompagné de deux captifs, l’un blanc et l’autre maure. Il interpréta cette vision comme un appel à fonder un ordre religieux consacré au rachat des chrétiens réduits en esclavage. Avec l’ermite Félix de Valois, il obtint en 1198 l’approbation du pape Innocent III pour la fondation de l’Ordre de la Très Sainte Trinité. Les Trinitaires consacraient un tiers de leurs revenus au rachat des captifs détenus en terre musulmane. Jean dirigea lui-même plusieurs missions de rachat au Maroc et en Tunisie, au cours desquelles il aurait libéré des centaines de prisonniers. Il mourut à Rome en 1213. Son ordre poursuit encore aujourd’hui son œuvre de charité.',
+  '1154–1213'
+),
+(
+  'saint-apollonia',
+  'Sainte Apolline',
+  'Vierge âgée et diaconesse d’Alexandrie, à qui l’on brisa les dents avant qu’elle ne périsse par le feu en 249 ; patronne de ceux qui souffrent de maux de dents.',
+  'Sainte Apolline était une vierge âgée, présentée comme une diaconesse, qui subit le martyre à Alexandrie, en Égypte, en 249, lors d’un soulèvement populaire contre les chrétiens à la fin du règne de l’empereur Philippe. Son martyre est rapporté par son contemporain, saint Denys d’Alexandrie, dans une lettre conservée par Eusèbe de Césarée. La foule s’empara d’elle et la frappa avec une telle violence que toutes ses dents furent arrachées ou brisées. On la menaça ensuite de la brûler vive si elle ne prononçait pas de blasphèmes. Après avoir demandé un bref moment de répit, elle se jeta volontairement dans les flammes, un geste que les Pères de l’Église interprètent comme inspiré par le Saint-Esprit. En raison des tourments qu’elle endura, elle est invoquée contre les maux de dents et est la patronne des dentistes. Le calendrier romain traditionnel la commémore le 9 février, avec saint Cyrille d’Alexandrie.',
+  '† 249'
+),
+(
+  'saint-valentine',
+  'Saint Valentin',
+  'Prêtre et martyr romain dont la fête, célébrée le 14 février, fut associée à l’amour et aux sentiments amoureux au Moyen Âge.',
+  'Valentin était un prêtre ou un évêque de Rome qui subit le martyre vers 269 apr. J.-C., sous l’empereur Claude II. Les détails historiques de sa vie sont peu nombreux, et le Martyrologe romain mentionne deux saints Valentin, un prêtre de Rome et un évêque de Terni, qui pourraient être une seule et même personne. Ses Actes, dont la valeur historique est incertaine, le présentent comme un guérisseur et un témoin de la foi chrétienne, décapité pour avoir refusé de renier sa foi. L’association de sa fête avec l’amour romantique semble remonter à la fin du Moyen Âge, notamment aux écrits de Geoffrey Chaucer, qui relia le 14 février à la saison des amours chez les oiseaux. Quelles que soient les origines de cette tradition, le Valentin historique demeure un martyr de l’Église romaine, honoré pour sa fidélité au Christ.',
+  '† 269'
+),
+(
+  'saint-faustinus-of-brescia',
+  'Saint Faustin',
+  'Prêtre de Brescia, martyrisé avec son frère Jovite sous l’empereur Hadrien vers 121 pour avoir prêché la foi chrétienne.',
+  'Faustin était un chrétien de Brescia, dans le nord de l’Italie, qui vécut sous le règne de l’empereur Hadrien. Selon ses Actes, dont l’authenticité historique n’est pas certaine, il était prêtre et fut arrêté avec son frère Jovite, diacre, pour avoir prêché ouvertement le christianisme et refusé d’offrir des sacrifices aux dieux païens. Les deux frères endurèrent de nombreux supplices avec une constance miraculeuse avant d’être décapités vers 121 apr. J.-C. L’ancienne basilique de Brescia, l’un des premiers édifices chrétiens du nord de l’Italie, leur fut dédiée. Faustin demeure, avec son frère, l’un des principaux saints patrons de la ville.',
+  '† v. 121'
+),
+(
+  'saint-jovita',
+  'Saint Jovite',
+  'Diacre de Brescia, martyrisé avec son frère Faustin sous l’empereur Hadrien vers 121 apr. J.-C.',
+  'Jovite était le frère de saint Faustin et, selon leurs Actes, diacre de l’Église de Brescia. Arrêté avec son frère pour avoir prêché le christianisme et refusé de sacrifier aux dieux païens, il endura une série de supplices avant d’être finalement décapité vers 121 apr. J.-C., sous le règne de l’empereur Hadrien. Les deux frères sont vénérés ensemble à Brescia depuis les premiers siècles chrétiens et sont honorés comme saints patrons de la ville le 15 février.',
+  '† v. 121'
+),
+(
+  'saint-simeon-of-jerusalem',
+  'Saint Siméon de Jérusalem',
+  'Deuxième évêque de Jérusalem et parent du Seigneur, qui dirigea la communauté judéo-chrétienne jusqu’à son martyre vers 107.',
+  'Siméon était le fils de Clopas, identifié dans les Évangiles comme un frère ou un proche parent de Joseph, ce qui faisait de Siméon un cousin de Jésus. Il succéda à Jacques le Mineur comme évêque de Jérusalem et dirigea la communauté judéo-chrétienne à travers les révoltes juives dévastatrices et la destruction de Jérusalem. Selon l’historien Hégésippe, dont le récit est conservé par Eusèbe de Césarée, Siméon fut dénoncé à l’empereur Trajan comme descendant de David et chrétien. Il fut torturé devant le gouverneur Atticus, puis crucifié vers 107 apr. J.-C., à l’âge remarquable de plus de cent vingt ans. Il fut ainsi l’un des derniers témoins directs de la famille terrestre du Seigneur et l’un des martyrs les plus vénérables de l’Église primitive.',
+  'v. 1–107'
+),
+(
+  'saint-gabriel-of-our-lady-of-sorrows',
+  'Saint Gabriel de Notre-Dame des Douleurs',
+  'Jeune novice passioniste mort de la tuberculose à vingt-quatre ans, après une brève vie religieuse marquée par une profonde dévotion et une grande joie.',
+  'François Possenti naquit à Assise en 1838. Il était le onzième des treize enfants d’un gouverneur pontifical. Après avoir souffert de deux graves maladies, il sentit l’appel à la vie religieuse et entra chez les Passionistes en 1856, prenant le nom de Gabriel de Notre-Dame des Douleurs. Il accomplit son noviciat et sa formation religieuse dans la maison de retraite d’Isola del Gran Sasso, dans les montagnes des Abruzzes. Il y devint connu pour sa joie, sa piété, sa dévotion à la Vierge Marie et son respect scrupuleux de la règle. Bien qu’il n’ait jamais été ordonné prêtre ni chargé d’une mission apostolique, ses cinq années de vie religieuse furent si profondément marquées par la sainteté que tous ceux qui le connaissaient gardèrent un souvenir précieux de lui. Il mourut de la tuberculose le 27 février 1862, à l’âge de vingt-quatre ans. Pie X le béatifia en 1908 et Benoît XV le canonisa en 1920. Il est le saint patron de la jeunesse et des séminaristes.',
+  '1838–1862'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- MARS
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-lucius-i',
+  'Saint Lucius Ier',
+  'Pape de 253 à 254, exilé sous l’empereur Gallus, qui défendit une discipline miséricordieuse envers les chrétiens ayant renié leur foi et fut honoré comme martyr.',
+  'Saint Lucius Ier fut évêque de Rome de juin 253 jusqu’à sa mort, le 5 mars 254. Il succéda à saint Corneille. Peu après son élection, il fut exilé de Rome par l’empereur Gallus, mais fut autorisé à revenir lorsque Valérien accéda au pouvoir. Saint Cyprien de Carthage le félicita de ce retour dans une lettre. Comme Corneille, Lucius s’opposa au rigorisme de Novatien et soutint que les chrétiens qui avaient renié leur foi durant les persécutions pouvaient être réadmis à la communion après avoir accompli une pénitence appropriée. Bien que les premières sources ne mentionnent pas de mort violente, il fut vénéré comme martyr. Il fut enseveli dans la crypte papale de la catacombe de Saint-Calixte, où son épitaphe a été retrouvée. Le calendrier romain traditionnel le commémore le 4 mars, conjointement avec saint Casimir. Il ne faut pas le confondre avec Lucius II ou Lucius III, papes du XIIe siècle.',
+  '† 254'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- AVRIL
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-maximus-of-rome',
+  'Saint Maxime de Rome',
+  'Officier romain chargé de l’exécution des saints Valérien et Tiburce, converti par leur courage et mort sous les coups de fouets pour sa foi.',
+  'Saint Maxime était un fonctionnaire romain, présenté dans les Actes de sainte Cécile comme l’intendant ou l’officier du préfet Almachius. Il reçut l’ordre de conduire les frères Valérien et Tiburce à leur supplice. Touché par leur courage serein et par leurs paroles sur la vie éternelle, il se déclara chrétien. Après leur martyre, il témoigna avoir vu leurs âmes emportées au ciel par des anges. Pour cette profession de foi, il fut battu à mort à coups de fouets garnis de plomb, vers l’an 229. Sainte Cécile l’ensevelit auprès des deux frères dans le cimetière de Prétextat, sur la voie Appienne. Le calendrier romain traditionnel le commémore le 14 avril avec les saints Tiburce et Valérien. Il ne faut pas le confondre avec les nombreux autres martyrs portant le nom de Maxime, comme saint Maxime d’Éphèse ou saint Maxime, compagnon de saint Alexandre, honoré au mois de septembre.',
+  '† v. 229'
+),
+(
+  'saint-tiburtius-of-rome',
+  'Saint Tiburce de Rome',
+  'Martyr romain du IIIe siècle, frère de saint Valérien et beau-frère de sainte Cécile, décapité avec son frère sur la voie Appienne.',
+  'Saint Tiburce était un jeune noble romain du IIIe siècle, frère de saint Valérien, l’époux de sainte Cécile. Selon les Actes de sainte Cécile, il se convertit grâce à l’exemple et à la prédication de son frère et de sa belle-sœur. Il reçut le baptême des mains du pape Urbain et se consacra avec Valérien à l’ensevelissement des corps des chrétiens martyrisés. Arrêtés pour cette activité, les deux frères refusèrent de sacrifier à Jupiter et furent décapités au quatrième mille de la voie Appienne, vers l’an 229, avec l’officier Maxime qu’ils avaient converti. Tiburce fut enseveli dans le cimetière de Prétextat, où son tombeau fut vénéré dès les premiers siècles. Le calendrier romain traditionnel le commémore le 14 avril avec les saints Valérien et Maxime, durant l’octave de Pâques. Il doit être distingué de saint Tiburce, martyr romain honoré le 11 août avec sainte Suzanne.',
+  '† v. 229'
+),
+(
+  'saint-valerian',
+  'Saint Valérien',
+  'Noble romain, époux de sainte Cécile, converti le soir de ses noces et martyrisé par décapitation sur la voie Appienne au IIIe siècle.',
+  'Saint Valérien était un jeune patricien romain du IIIe siècle, fiancé à la vierge chrétienne Cécile. Selon les Actes de celle-ci, le soir de leurs noces, elle lui révéla qu’elle avait consacré sa virginité à Dieu et qu’un ange veillait sur elle. Touché par ses paroles, Valérien se rendit auprès du pape Urbain, qui l’instruisit et le baptisa. À son retour, il vit l’ange qui les couronnait tous deux de fleurs. Il convertit ensuite son frère Tiburce, et tous deux se consacrèrent à l’ensevelissement des corps des martyrs. Arrêtés par le préfet Almachius, ils refusèrent de sacrifier aux idoles et furent flagellés puis décapités au quatrième mille de la voie Appienne, vers l’an 229. L’officier chargé de leur exécution, Maxime, se convertit également. Valérien fut enseveli dans le cimetière de Prétextat. Le calendrier romain traditionnel le commémore le 14 avril avec les saints Tiburce et Maxime.',
+  '† v. 229'
+),
+(
+  'saint-anicetus',
+  'Saint Anicet',
+  'Pape de 155 à 166 environ, originaire de Syrie, qui accueillit saint Polycarpe à Rome et combattit les gnostiques. Il est vénéré comme martyr.',
+  'Saint Anicet fut évêque de Rome d’environ 155 à 166, succédant à saint Pie Ier. Selon le Liber Pontificalis, il était originaire d’Émèse, en Syrie, et gouverna l’Église sous les règnes des empereurs Antonin le Pieux et Marc Aurèle. Son pontificat est surtout connu pour la visite de saint Polycarpe de Smyrne, venu à Rome afin de discuter de la date de Pâques. Les deux hommes ne parvinrent pas à s’accorder sur la question quartodécimane, mais se séparèrent en paix, et Anicet autorisa Polycarpe à célébrer l’Eucharistie en sa présence. Il s’opposa également aux maîtres gnostiques Valentin et Marcion, actifs à Rome à cette époque, et aurait interdit aux membres du clergé de porter les cheveux longs. Bien qu’aucun récit de mort violente ne soit conservé, il est honoré comme martyr et fut enseveli au Vatican. Le calendrier romain traditionnel le commémore le 17 avril.',
+  '† v. 166'
+),
+(
+  'saint-cajus',
+  'Saint Caïus',
+  'Pape de 283 à 296, qui aurait été apparenté à Dioclétien et aurait protégé les chrétiens durant les années précédant la Grande Persécution.',
+  'Caïus (ou Gaius) fut évêque de Rome de 283 à 296, sous les règnes des empereurs Numérien et Dioclétien. Selon la tradition, il était originaire de Dalmatie et apparenté à l’empereur Dioclétien. Il aurait utilisé sa position pour protéger les chrétiens. On lui attribue la décision selon laquelle un homme devait recevoir les ordres mineurs avant de pouvoir devenir évêque. Il aurait également vécu caché dans les catacombes pendant huit ans. Il fut vénéré comme martyr, bien que son martyre ne soit pas historiquement certain. Le calendrier romain traditionnel le commémorait le 22 avril avec le pape saint Soter.',
+  '† 296'
+),
+(
+  'saint-soter',
+  'Saint Soter',
+  'Pape de 166 à 175 environ, connu pour sa générosité envers les Églises pauvres et les chrétiens condamnés aux travaux forcés dans les mines.',
+  'Soter fut évêque de Rome d’environ 166 à 175. Denys de Corinthe, dans une lettre conservée par Eusèbe de Césarée, loua sa fidélité à la coutume romaine consistant à envoyer une aide matérielle à toutes les Églises. Il souligna également l’accueil bienveillant et les consolations paternelles qu’il accordait aux chrétiens condamnés aux travaux forcés dans les mines. On lui attribue parfois l’établissement de la célébration annuelle de Pâques à Rome. Bien qu’il soit honoré comme martyr dans le calendrier traditionnel, les circonstances de sa mort ne sont pas connues avec certitude. Il était commémoré avec le pape Caïus le 22 avril.',
+  '† 175'
+),
+(
+  'saint-cletus',
+  'Saint Clet',
+  'Troisième évêque de Rome après saint Pierre, qui gouverna l’Église vers 76-88 et dont le nom figure dans le Canon romain.',
+  'Clet, également appelé Anaclet, fut le troisième évêque de Rome. Il succéda à Lin et gouverna l’Église de 76 à 88 environ apr. J.-C. La tradition lui attribue l’organisation du presbytérium romain, avec la division de la ville en vingt-cinq paroisses, ainsi que la construction d’un sanctuaire commémoratif au-dessus du tombeau de saint Pierre. Son nom figure dans le Canon romain de la messe, témoignant de la place importante qu’il occupait dans la mémoire liturgique romaine dès les premiers siècles. Le calendrier traditionnel le commémorait le 26 avril avec le pape saint Marcellin.',
+  '† v. 88'
+),
+(
+  'saint-marcellinus-pope',
+  'Saint Marcellin',
+  'Pape de 296 à 304, mort durant la Grande Persécution de Dioclétien et dont le nom figure dans le Canon romain.',
+  'Marcellin fut évêque de Rome de 296 à 304, période qui culmina avec la Grande Persécution de Dioclétien. Sa mémoire fut troublée par des accusations ultérieures, propagées par les donatistes, selon lesquelles il aurait livré des livres sacrés ou offert de l’encens aux idoles. La tradition catholique conteste ces accusations et l’honore comme un confesseur de la foi jusqu’à sa mort. Il fut enseveli dans la catacombe de Priscille, sur la voie Salaria. Son nom figure dans le Canon romain de la messe, et le calendrier romain traditionnel le commémorait le 26 avril avec le pape saint Clet.',
+  '† 304'
+),
+(
+  'saint-peter-of-verona',
+  'Saint Pierre de Vérone',
+  'Religieux dominicain, inquisiteur et martyr, assassiné par des tueurs cathares en 1252 et canonisé l’année suivante.',
+  'Pierre naquit vers 1205 à Vérone, de parents cathares, mais fut attiré dès son enfance par le christianisme orthodoxe. Il entra dans l’ordre dominicain et devint l’un de ses prédicateurs les plus remarquables, combattant l’hérésie cathare dans toute l’Italie du Nord. Sa prédication attirait des foules considérables et son propre témoignage, lui-même issu d’une famille hérétique avant d’avoir choisi l’orthodoxie, donnait une force particulière à ses paroles. En tant qu’inquisiteur, il poursuivit les chefs cathares avec une grande rigueur juridique, se faisant ainsi de puissants ennemis. Le 6 avril 1252, alors qu’il voyageait de Côme à Milan, il fut attaqué par des assassins à gages qui le frappèrent à la tête avec une hache. Alors qu’il agonisait, il traça avec son sang sur le sol le début du Credo. Il fut canonisé en 1253 par le pape Innocent IV, moins d’un an après sa mort, ce qui constitue l’une des canonisations les plus rapides de l’histoire.',
+  'v. 1205–1252'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- MAI
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-alexander-i',
+  'Saint Alexandre Ier',
+  'Pape de 105 à 115 environ, sixième successeur de saint Pierre, traditionnellement vénéré comme martyr avec les prêtres Éventius et Théodule.',
+  'Saint Alexandre Ier fut évêque de Rome au début du IIe siècle, traditionnellement situé entre 105 et 115 environ. Il succéda à saint Évariste sous le règne de l’empereur Trajan. La tradition lui attribue l’introduction de la commémoration de la Passion du Seigneur dans le Canon de la messe ainsi que la bénédiction de l’eau bénite mélangée à du sel, bien que ces affirmations soient incertaines. Selon ses Actes légendaires, il convertit le préfet Hermès et de nombreux Romains. Il fut emprisonné puis décapité sur la voie Nomentana avec les prêtres Éventius et Théodule, vers l’an 115. Un tombeau appartenant à un martyr nommé Alexandre fut effectivement découvert sur la voie Nomentana en 1855, bien que son identification avec le pape fasse débat. Le calendrier romain traditionnel le commémore le 3 mai avec les saints Éventius, Théodule et Juvénal, en la fête de l’Invention de la Sainte Croix.',
+  '† v. 115'
+),
+(
+  'saint-eventius',
+  'Saint Éventius',
+  'Prêtre romain martyrisé sur la voie Nomentana au début du IIe siècle, compagnon du pape saint Alexandre Ier et de saint Théodule.',
+  'Saint Éventius (Eventhius) était un prêtre de Rome au début du IIe siècle qui, selon les Actes du pape saint Alexandre Ier, fut emprisonné avec le pape et le prêtre Théodule pendant la persécution de Trajan. Décrit comme un homme âgé, baptisé dans sa jeunesse et prêtre depuis de nombreuses années, il encourageait ses compagnons à rester fermes dans la foi. Il fut brûlé puis finalement décapité avec Théodule au septième mille de la voie Nomentana, vers l’an 115. Les trois martyrs furent ensevelis à proximité les uns des autres, et leur fête commune est attestée dans les anciens sacramentaires romains. En 1855, l’archéologue de Rossi découvrit sur la voie Nomentana une petite basilique contenant les tombeaux d’Alexandre et d’Éventius. Le calendrier romain traditionnel le commémore le 3 mai avec les saints Alexandre, Théodule et Juvénal.',
+  '† v. 115'
+),
+(
+  'saint-juvenal-of-narni',
+  'Saint Juvénal de Narni',
+  'Premier évêque de Narni, en Ombrie, réputé pour ses miracles, mort en paix vers 376 et honoré comme confesseur de la foi.',
+  'Saint Juvénal fut le premier évêque de Narni, en Ombrie. Selon la tradition, il fut consacré par le pape saint Damase vers l’an 369. Il serait venu d’Orient, peut-être d’Afrique, et aurait exercé la médecine avant son ordination. Son épiscopat fut marqué par son zèle dans la prédication, la conversion de nombreux païens et plusieurs miracles. Parmi ceux-ci figure la délivrance de la ville face à une armée de Ligures et de Sarmates qui l’assiégeait. Il mourut en paix vers 376 et fut enseveli à l’extérieur des remparts de Narni, où une basilique fut construite au-dessus de son tombeau. Saint Grégoire le Grand mentionne un miracle survenu près de sa sépulture. Bien qu’il soit confesseur de la foi et non martyr, il est commémoré dans le calendrier romain traditionnel le 3 mai avec les martyrs Alexandre, Éventius et Théodule, car sa fête tombait le même jour dans les anciens livres liturgiques romains. Il ne doit pas être confondu avec saint Juvénal, évêque de Jérusalem au Ve siècle.',
+  '† v. 376'
+),
+(
+  'saint-theodulus',
+  'Saint Théodule',
+  'Prêtre romain martyrisé avec le pape saint Alexandre Ier et saint Éventius sur la voie Nomentana vers l’an 115.',
+  'Saint Théodule était un prêtre romain du début du IIe siècle qui, selon les Actes du pape saint Alexandre Ier, fut arrêté avec le pape et son confrère Éventius pendant la persécution de Trajan. Jetés en prison, les trois hommes s’encouragèrent mutuellement et convertirent leurs geôliers. Théodule fut soumis aux supplices du feu, puis décapité avec Éventius au septième mille de la voie Nomentana, vers l’an 115, tandis qu’Alexandre était transpercé. Leur culte commun à Rome est très ancien, puisqu’il est attesté dans les premiers sacramentaires et martyrologes. Leurs reliques reposeraient dans l’église Sainte-Sabine, sur l’Aventin. Le calendrier romain traditionnel le commémore le 3 mai avec les saints Alexandre, Éventius et Juvénal, en la fête de l’Invention de la Sainte Croix. Il ne doit pas être confondu avec d’autres martyrs portant le nom de Théodule, notamment le compagnon de saint Agathopode, honoré le 4 avril.',
+  '† v. 115'
+),
+(
+  'saint-antoninus-of-florence',
+  'Saint Antonin de Florence',
+  'Religieux dominicain et archevêque de Florence, célèbre théologien de l’économie et de la justice sociale, surnommé le père des pauvres.',
+  'Antonino Pierozzi naquit à Florence en 1389 et entra dans l’ordre dominicain à l’âge de seize ans. Il devint par la suite prieur de plusieurs couvents, notamment celui de San Marco, qu’il fit reconstruire sous la direction de Fra Angelico. Nommé archevêque de Florence en 1446, il administra son diocèse dans un esprit de pauvreté apostolique : il se déplaçait à dos de mulet plutôt qu’à cheval, distribuait ses revenus aux pauvres et refusait les cadeaux. Sa Somme de théologie morale fut l’ouvrage de théologie morale le plus complet de son époque. Elle contient des analyses remarquablement modernes de la justice économique, du juste salaire et de l’usure. Lorsque la peste et les tremblements de terre frappèrent Florence, il organisa personnellement les secours. Il fut canonisé par le pape Adrien VI en 1523. Son corps demeure incorrompu dans la basilique San Marco.',
+  '1389–1459'
+),
+(
+  'saint-epimachus',
+  'Saint Épimaque',
+  'Martyr d’Alexandrie, brûlé vif sous Dèce vers 250, dont les reliques furent transférées à Rome et déposées auprès de celles de saint Gordien.',
+  'Saint Épimaque était un chrétien d’Alexandrie, en Égypte, qui subit le martyre pendant la persécution de Dèce, vers l’an 250. Saint Denys d’Alexandrie, cité par Eusèbe de Césarée, rapporte qu’Épimaque et Alexandre, après une longue détention et de nombreux supplices au moyen de racloirs et de fouets, furent brûlés vifs avec de la chaux vive en raison de leur fidélité à la foi. Ses reliques furent ensuite transférées à Rome et déposées dans une crypte sur la voie Latine. En 362, le corps du martyr Gordien fut placé à ses côtés. Depuis lors, les deux saints sont honorés ensemble dans la liturgie romaine, et une église portant leurs noms fut édifiée au-dessus du cimetière. Leur fête commune figure dans les plus anciens sacramentaires romains. Le calendrier romain traditionnel le commémore le 10 mai avec saint Gordien. Il est distinct du saint Épimaque honoré avec saint Alexandre le 12 décembre dans le Martyrologe romain.',
+  '† v. 250'
+),
+(
+  'saint-gordianus',
+  'Saint Gordien',
+  'Juge romain converti au christianisme et décapité sous Julien l’Apostat en 362, enseveli sur la voie Latine auprès de saint Épimaque.',
+  'Saint Gordien (Gordianus) était, selon ses Actes, un magistrat romain sous l’empereur Julien l’Apostat, chargé de juger le prêtre chrétien Janvier. Touché par les paroles de ce prêtre, il se convertit et fut baptisé avec toute sa maisonnée. Lorsqu’il confessa publiquement sa foi, il fut flagellé puis décapité en l’an 362. Son corps, abandonné devant le temple de Minerve, fut recueilli par des chrétiens et enseveli dans une crypte sur la voie Latine, où reposait déjà le martyr Épimaque d’Alexandrie. C’est de cette association que vient leur culte commun dans la liturgie romaine. Leurs reliques furent ensuite transférées dans différentes églises de Rome et, en partie, à Kempten, en Allemagne. Le calendrier romain traditionnel le commémore le 10 mai avec saint Épimaque, en la fête de saint Antonin.',
+  '† 362'
+),
+(
+  'saint-domitilla',
+  'Sainte Domitille',
+  'Noble dame romaine issue de la famille impériale, exilée pour sa foi chrétienne sous Domitien et vénérée comme martyre.',
+  'Flavia Domitille était membre de la famille impériale des Flaviens, nièce de l’empereur Domitien et épouse du consul Flavius Clemens. Vers l’an 95, elle fut exilée sur l’île de Pandataria (ou Pontia), accusée d’« athéisme », terme couramment employé à l’époque pour désigner l’adhésion au christianisme. Selon la tradition, elle mourut plus tard en martyre. Le grand cimetière de la voie Ardéatine, à Rome, où furent ensevelis les saints Nérée et Achillée, se trouvait sur un terrain qui lui appartenait et porte son nom. Dans le calendrier romain traditionnel, elle est honorée le 12 mai avec Nérée, Achillée et Pancrace.',
+  'Ier siècle'
+),
+(
+  'saint-boniface-of-tarsus',
+  'Saint Boniface de Tarse',
+  'Intendant romain envoyé à Tarse pour recueillir des reliques de martyrs, qui se convertit lui-même au christianisme et y fut décapité vers 307.',
+  'Saint Boniface de Tarse était, selon ses Actes, l’intendant d’une riche Romaine nommée Aglaé, avec laquelle il vivait dans le péché. Poussée au repentir, Aglaé l’envoya en Orient afin d’en rapporter des reliques de martyrs. Boniface se rendit à Tarse, en Cilicie, où sévissait alors la persécution menée sous Dioclétien et Galère. Témoin des supplices infligés aux chrétiens, il proclama publiquement sa foi chrétienne. Il fut torturé avec de la poix bouillante puis décapité, vers l’an 307. Ses compagnons rapportèrent son corps à Rome, où Aglaé, qui avait elle-même fait pénitence, l’ensevelit sur l’Aventin. L’église des Saints-Boniface-et-Alexis se dresse aujourd’hui à cet emplacement. Le calendrier romain traditionnel le commémore le 14 mai. Il ne doit pas être confondu avec saint Boniface de Mayence, l’apôtre de l’Allemagne honoré le 5 juin, ni avec le pape saint Boniface Ier.',
+  '† v. 307'
+),
+(
+  'saint-ubald-of-gubbio',
+  'Saint Ubald de Gubbio',
+  'Évêque de Gubbio, célèbre pour sa douceur et ses guérisons miraculeuses, dont le corps demeure incorrompu dans la cathédrale.',
+  'Ubald Baldassini naquit vers 1084 à Gubbio, en Ombrie, et fut instruit par les chanoines de la cathédrale. Après une période consacrée à la réforme religieuse, il fut élu évêque de Gubbio en 1129, malgré ses réticences. Son épiscopat fut marqué par une douceur exceptionnelle : il refusa notamment de porter plainte contre un homme qui l’avait frappé au visage. Il se consacra sans relâche à son ministère pastoral. À deux reprises, il repoussa des envahisseurs menaçant sa ville en allant à leur rencontre pieds nus ; chaque fois, les assaillants se retirèrent. Il refusa également à deux reprises l’archevêché de Ravenne qui lui était proposé. Il mourut en 1160 et son corps, demeuré incorrompu, est toujours vénéré dans la cathédrale de Gubbio. Il fut canonisé par le pape Célestin III en 1192 et est le saint patron de Gubbio.',
+  '1084–1160'
+),
+(
+  'saint-venantius',
+  'Saint Venance',
+  'Jeune martyr de Camerino, en Italie, qui subit de nombreux supplices avant d’être décapité vers 250.',
+  'Venance était un jeune chrétien de Camerino, dans les Marches, au centre de l’Italie. Il fut arrêté pendant la persécution de Dèce, vers l’an 250. Ses Actes, bien qu’enrichis d’éléments hagiographiques légendaires, décrivent une succession de supplices de plus en plus terribles : le feu, les bêtes sauvages et la précipitation du haut d’une falaise. Il aurait survécu à toutes ces épreuves grâce à des interventions miraculeuses avant d’être finalement décapité. Le gouverneur lui-même se serait converti après avoir été témoin des miracles accompagnant son martyre. Le pape Clément X, qui avait une dévotion particulière pour ce martyr, étendit sa fête à l’ensemble de l’Église en 1672. Saint Venance est vénéré comme le saint patron de Camerino et de Fabriano.',
+  '† v. 250'
+),
+(
+  'saint-peter-celestine',
+  'Saint Pierre Célestin',
+  'Ermite, fondateur de la congrégation bénédictine des Célestins et pape entré dans l’histoire pour avoir librement renoncé à la papauté en 1294.',
+  'Pierre de Morrone naquit vers 1215 à Isernia, dans le royaume de Naples. Après avoir étudié la vie monastique bénédictine, il devint ermite sur le mont Morrone, où sa sainteté remarquable attira de nombreux disciples. Il fonda la congrégation des Célestins, une branche réformée de l’ordre bénédictin. En 1294, alors qu’il était âgé de près de quatre-vingts ans et après deux années de vacance du siège pontifical, il fut élu pape sous le nom de Célestin V. Son pontificat fut marqué par de grandes difficultés de gouvernement. Après seulement cinq mois, il renonça à sa charge, un acte que Dante plaça de manière controversée en Enfer comme « le grand refus », alors que l’Église y voit un geste d’humilité et de sagesse. Son successeur, Boniface VIII, le fit emprisonner afin d’éviter qu’il ne devienne un instrument politique entre les mains de ses adversaires. Il mourut en captivité en 1296 et fut canonisé en 1313.',
+  'v. 1215–1296'
+),
+(
+  'saint-pudentiana',
+  'Sainte Pudentienne',
+  'Vierge romaine du IIe siècle, fille du sénateur Pudens et sœur de sainte Praxède, qui consacra ses biens à l’Église et aux pauvres.',
+  'Sainte Pudentienne (Potentiana) était, selon la tradition, une vierge romaine du IIe siècle, fille du sénateur Pudens, qui aurait accueilli saint Pierre, et sœur de sainte Praxède. Après la mort de leur père, les deux sœurs, avec l’aide du pape saint Pie Ier et du prêtre Pastor, consacrèrent leur fortune au service des pauvres et des chrétiens persécutés. Elles ensevelissaient les corps des martyrs et transformèrent la maison familiale située sur le Vicus Patricius en un lieu de culte chrétien. Pudentienne serait morte à l’âge de seize ans et aurait été ensevelie auprès de son père dans la catacombe de Priscille. L’ancien titulus Pudentis, aujourd’hui devenu la basilique Sainte-Pudentienne sur le Viminal, perpétue sa mémoire et compte parmi les plus anciennes églises de Rome. Le calendrier romain traditionnel la commémore le 19 mai avec saint Pierre Célestin.',
+  'IIe siècle'
+),
+(
+  'saint-urban-i',
+  'Saint Urbain Ier',
+  'Pape de 222 à 230, qui gouverna l’Église pendant une période de paix sous Alexandre Sévère et fut vénéré comme martyr.',
+  'Saint Urbain Ier fut évêque de Rome de 222 jusqu’à sa mort en 230. Il succéda à saint Calixte Ier pendant le règne relativement paisible de l’empereur Alexandre Sévère. On sait peu de choses avec certitude sur son pontificat. Le Liber Pontificalis lui attribue l’ordination de nombreux membres du clergé ainsi que l’utilisation de vases d’argent pour la liturgie sacrée. Ses Actes légendaires, mêlés à ceux de sainte Cécile, le présentent comme le pape qui baptisa Valérien et Tiburce. Ils rapportent qu’il fut décapité pour sa foi, bien qu’aucune source contemporaine ne fasse état d’une mort violente. Il mourut le 23 mai 230 et fut enseveli dans la catacombe de saint Calixte, sur la voie Appienne, où son épitaphe a été identifiée. Le calendrier romain traditionnel le commémore le 25 mai avec saint Grégoire VII. Il ne doit pas être confondu avec les papes ultérieurs portant le nom d’Urbain, tels que le bienheureux Urbain II ou Urbain V.',
+  '† 230'
+),
+(
+  'saint-eleutherius',
+  'Saint Éleuthère',
+  'Pape de 175 à 189 environ, d’origine grecque, qui défendit la foi contre le montanisme et le gnosticisme et fut honoré comme martyr.',
+  'Saint Éleuthère fut évêque de Rome de 175 environ à 189. Il succéda à saint Sôter sous les règnes des empereurs Marc Aurèle et Commode. Originaire de Nicopolis, en Épire, il avait été diacre sous le pontificat du pape Anicet. Pendant son pontificat, l’Église dut faire face au mouvement montaniste. À ce sujet, saint Irénée lui transmit des lettres écrites par les martyrs de Lyon. Les sectes gnostiques continuaient également à exercer leur influence à Rome. Le Liber Pontificalis lui attribue un décret affirmant qu’aucun aliment créé par Dieu ne devait être rejeté par les chrétiens. Une légende plus tardive raconte qu’il aurait envoyé des missionnaires auprès d’un roi britannique nommé Lucius. Bien que son pontificat ait été relativement paisible et qu’aucune source contemporaine ne rapporte une mort violente, il est vénéré comme martyr. Il fut enseveli au Vatican, près de saint Pierre. Le calendrier romain traditionnel le commémore le 26 mai avec saint Philippe Néri.',
+  '† 189'
+),
+(
+  'saint-felix-i',
+  'Saint Félix Ier',
+  'Pape de 269 à 274, qui intervint dans l’affaire de Paul de Samosate et ordonna que la messe soit célébrée sur les tombeaux des martyrs.',
+  'Saint Félix Ier, d’origine romaine, fut évêque de Rome de janvier 269 jusqu’à sa mort, le 30 décembre 274. Il succéda à saint Denys. Son pontificat coïncida avec la condamnation de Paul de Samosate, évêque hérétique d’Antioche. L’empereur Aurélien renvoya le différend concernant les biens de l’Église d’Antioche aux évêques d’Italie et de Rome, de sorte que le jugement de Félix finit par prévaloir. Un fragment d’une lettre sur l’Incarnation qui lui est attribuée fut cité plus tard au concile d’Éphèse. Le Liber Pontificalis rapporte qu’il ordonna que les messes soient célébrées sur les tombeaux des martyrs, une coutume qui contribua à façonner la liturgie romaine. Bien qu’il ait longtemps été honoré comme martyr, sa mort semble avoir été naturelle. Il fut enseveli dans la catacombe de saint Calixte. Le calendrier romain traditionnel le commémore le 30 mai, pendant le temps de la Pentecôte ou avec sainte Jeanne d’Arc. Il est distinct de l’antipape Félix II.',
+  '† 274'
+),
+(
+  'saint-petronilla',
+  'Sainte Pétronille',
+  'Vierge romaine du Ier siècle, traditionnellement considérée comme une fille spirituelle de saint Pierre, ensevelie dans la catacombe de Domitille.',
+  'Sainte Pétronille était une vierge romaine du Ier siècle dont le tombeau, situé dans la catacombe de Domitille sur la voie Ardéatine, était vénéré dès les premiers temps du christianisme. Une fresque découverte sur place la désigne comme martyre. En raison de la ressemblance de son nom avec celui de Pierre, une tradition ancienne la considéra comme la fille de saint Pierre. Elle était plus probablement membre de la famille des Flaviens et fille spirituelle de l’Apôtre. Selon sa légende, elle refusa la demande en mariage d’un noble nommé Flaccus et mourut en paix après trois jours de prière et de jeûne. En 757, le pape Paul Ier fit transférer son corps dans une chapelle située près de la basilique Saint-Pierre. Cette chapelle devint celle des rois de France, et son autel dans l’actuelle basilique vaticane perpétue encore ce lien. Le calendrier romain traditionnel la commémore le 31 mai, en même temps que la fête de la Royauté de la Bienheureuse Vierge Marie.',
+  'Ier siècle'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+
+-- JUIN
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-francis-caracciolo',
+  'Saint François Caracciolo',
+  'Noble napolitain et cofondateur des Clercs réguliers mineurs, connu pour l’adoration perpétuelle et son austérité pénitentielle.',
+  'Ascanio Caracciolo naquit en 1563 à Villa Santa Maria, dans les Abruzzes, au sein d’une famille noble. Après avoir été atteint d’une grave maladie de peau dont il attribua la guérison à un miracle, il décida de se consacrer à Dieu et fut ordonné prêtre. À la suite d’une erreur dans la remise d’une lettre destinée à un autre Ascanio Caracciolo, il fut amené à cofonder avec Jean Augustin Adorno la congrégation des Clercs réguliers mineurs en 1588, approuvée par le pape Sixte V. Cette congrégation se distinguait notamment par un quatrième vœu : ne jamais accepter aucune dignité ecclésiastique. Elle introduisit également l’adoration perpétuelle du Saint-Sacrement, assurée jour et nuit à tour de rôle. François refusa à plusieurs reprises de devenir supérieur général de son ordre ainsi que toutes les nominations épiscopales. Il mourut en 1608 à Agnone. Il fut canonisé par le pape Pie VII en 1807.',
+  '1563–1608'
+),
+(
+  'saint-felician',
+  'Saint Félicien',
+  'Vieux martyr romain, frère de saint Prime, torturé et décapité avec lui à Nomentum sous Dioclétien vers 297.',
+  'Saint Félicien était un Romain de noble naissance qui, comme son frère Prime, se convertit au christianisme à un âge avancé. Il consacra les dernières années de sa vie aux œuvres de miséricorde, rendant visite aux chrétiens emprisonnés pendant les persécutions. Selon la tradition, il avait environ quatre-vingts ans lorsque, sous Dioclétien et Maximien, les deux frères furent arrêtés et conduits devant le préfet Promotus à Nomentum. Félicien fut cloué par les mains et les pieds à un poteau et laissé trois jours sans nourriture. Il refusa néanmoins de sacrifier aux dieux. Son frère fut ensuite torturé sous ses yeux, puis tous deux furent décapités vers l’an 297. Ils furent ensevelis sur la voie Nomentana. En 648, le pape Théodore Ier fit transférer leurs reliques dans l’église Saint-Étienne du mont Cælius, à Rome. Le calendrier romain traditionnel le commémore le 9 juin avec saint Prime. Il ne doit pas être confondu avec saint Félicien, évêque de Foligno, honoré le 24 janvier.',
+  '† v. 297'
+),
+(
+  'saint-primus',
+  'Saint Prime',
+  'Noble Romain martyrisé avec son frère Félicien à Nomentum sous Dioclétien vers 297, après avoir consacré leur vie au service des chrétiens.',
+  'Saint Prime était un patricien romain qui, avec son frère Félicien, embrassa le christianisme à un âge avancé, après de nombreuses années consacrées à la charité envers les pauvres et les persécutés. Dénoncés sous les empereurs Dioclétien et Maximien, les deux frères âgés furent emprisonnés, séparés et soumis à la torture afin de faire croire à chacun que l’autre avait renié sa foi. Restés fermes dans leurs convictions, ils furent décapités à Nomentum, à environ quatorze milles de Rome, vers l’an 297, puis ensevelis sur la voie Nomentana. En 648, le pape Théodore Ier fit transférer leurs corps dans l’église Saint-Étienne du mont Cælius. Il s’agissait du premier transfert à Rome de reliques de martyrs provenant d’un lieu situé à l’extérieur des remparts. Leur chapelle fut ornée d’une mosaïque qui existe encore aujourd’hui. Le calendrier romain traditionnel le commémore le 9 juin avec saint Félicien.',
+  '† v. 297'
+),
+(
+  'saint-basilides-of-rome',
+  'Saint Basilide de Rome',
+  'Soldat romain martyr du début du IVe siècle, honoré avec Cyrinus, Nabor et Nazaire sur la voie Aurélienne.',
+  'Saint Basilide était un soldat romain qui, selon les Actes repris dans la liturgie romaine, subit le martyre avec ses compagnons Cyrinus, Nabor et Nazaire pendant la persécution de Dioclétien et Maximien, vers l’an 304. Ils auraient été emprisonnés, flagellés puis finalement décapités après avoir confessé leur foi devant le préfet Aurélius. Leurs corps furent ensevelis sur la voie Aurélienne. Historiquement, seul Basilide est attesté avec certitude dans les anciens martyrologes romains, qui situent son tombeau au douzième mille de la voie Aurélienne et fixent sa commémoration au 12 juin. Les noms des trois autres martyrs lui furent associés dans les livres liturgiques romains à la suite d’une confusion avec des martyrs honorés ailleurs. Une basilique fut construite au-dessus de son tombeau et ses reliques furent ensuite transférées à l’intérieur de la ville. Le calendrier romain traditionnel le commémore le 12 juin avec les saints Cyrinus, Nabor et Nazaire, en la fête de saint Jean de San Facundo.',
+  '† v. 304'
+),
+(
+  'saint-cyrinus',
+  'Saint Cyrinus',
+  'Martyr honoré à Rome sur la voie Aurélienne avec les saints Basilide, Nabor et Nazaire, sous Dioclétien vers 304.',
+  'Saint Cyrinus (Quirinus) est l’un des quatre martyrs commémorés ensemble dans la liturgie romaine le 12 juin avec les saints Basilide, Nabor et Nazaire. Selon les Actes repris dans les livres liturgiques romains, il était un soldat qui, avec ses compagnons, refusa de sacrifier aux dieux pendant la persécution de Dioclétien et Maximien. Il fut emprisonné, torturé puis décapité sur la voie Aurélienne, vers l’an 304. Les historiens estiment que son nom fut associé à cette fête romaine à la suite d’une confusion avec saint Quirinus, évêque de Siscia en Pannonie, dont les reliques étaient vénérées à Rome dans la catacombe de saint Sébastien et dont la fête tombait le 4 juin. Quelle que soit son origine, son culte à Rome est ancien et solidement établi. Le calendrier romain traditionnel le commémore le 12 juin avec les saints Basilide, Nabor et Nazaire, en la fête de saint Jean de San Facundo.',
+  '† v. 304'
+),
+(
+  'saint-nabor-of-rome',
+  'Saint Nabor de Rome',
+  'Martyr honoré à Rome le 12 juin avec les saints Basilide, Cyrinus et Nazaire, à distinguer du saint Nabor vénéré à Milan.',
+  'Saint Nabor est commémoré dans la liturgie romaine le 12 juin comme l’un des quatre martyrs Basilide, Cyrinus, Nabor et Nazaire, qui auraient subi le martyre sur la voie Aurélienne sous Dioclétien et Maximien, vers l’an 304. Les Actes le décrivent comme un soldat qui, avec ses compagnons, refusa de sacrifier aux idoles devant le préfet Aurélius, endura la flagellation et l’emprisonnement, puis fut décapité. Les historiens considèrent généralement que son nom fut associé à celui du véritable martyr romain Basilide à la suite d’une confusion avec saint Nabor de Milan, soldat martyrisé à Lodi avec saint Félix. Ses reliques furent vénérées par saint Ambroise et sa fête est célébrée le 12 juillet. Dans les livres liturgiques romains, les quatre martyrs sont toutefois célébrés ensemble depuis le VIIe siècle. Le calendrier romain traditionnel le commémore le 12 juin avec les saints Basilide, Cyrinus et Nazaire, en la fête de saint Jean de San Facundo.',
+  '† v. 304'
+),
+(
+  'saint-nazarius-of-rome',
+  'Saint Nazaire de Rome',
+  'Martyr honoré à Rome le 12 juin avec les saints Basilide, Cyrinus et Nabor, à distinguer de saint Nazaire de Milan, compagnon de saint Celse.',
+  'Saint Nazaire est commémoré dans la liturgie romaine le 12 juin comme l’un des quatre martyrs Basilide, Cyrinus, Nabor et Nazaire. Selon leurs Actes, ils étaient des soldats mis à mort sur la voie Aurélienne pendant la persécution de Dioclétien et Maximien, vers l’an 304, après avoir refusé de sacrifier aux dieux et enduré l’emprisonnement et la flagellation. Les recherches historiques modernes estiment que le nom de Nazaire, comme ceux de Cyrinus et de Nabor, fut associé au martyr romain Basilide à la suite d’une confusion avec des saints honorés ailleurs. Dans ce cas, il s’agirait de saint Nazaire de Milan, dont le corps fut découvert par saint Ambroise en 395 et qui est célébré le 28 juillet avec saint Celse. Les quatre martyrs sont néanmoins vénérés ensemble à Rome depuis au moins le VIIe siècle. Le calendrier romain traditionnel le commémore le 12 juin avec les saints Basilide, Cyrinus et Nabor, en la fête de saint Jean de San Facundo.',
+  '† v. 304'
+),
+(
+  'saint-crescentia',
+  'Sainte Crescentienne',
+  'Nourrice du jeune saint Guy, qu’elle éleva dans la foi chrétienne et avec lequel elle fut martyrisée ainsi que son époux Modeste vers 303.',
+  'Sainte Crescentienne était, selon la légende de saint Guy, la nourrice du jeune saint sicilien et l’épouse de son précepteur Modeste. Avec son mari, elle éleva secrètement Guy dans la foi chrétienne. Lorsque le père païen du garçon tenta de le faire renier sa foi, elle s’enfuit avec eux par la mer vers la Lucanie, dans le sud de l’Italie. Là, puis à Rome, les trois furent arrêtés pendant la persécution de Dioclétien. Ayant refusé de sacrifier aux dieux, ils subirent divers supplices avant d’être mis à mort vers l’an 303. Selon la tradition, une matrone nommée Florentia ensevelit leurs corps en Lucanie. Le culte de saint Guy est très ancien, et les noms de Modeste et de Crescentienne lui furent associés dans les livres liturgiques romains à partir du VIIe siècle. Le calendrier romain traditionnel la commémore le 15 juin avec les saints Guy et Modeste. Elle ne doit pas être confondue avec sainte Crescentia Höss, franciscaine du XVIIIe siècle originaire de Kaufbeuren.',
+  '† v. 303'
+),
+(
+  'saint-modestus',
+  'Saint Modeste',
+  'Précepteur du jeune saint Guy, qui s’enfuit avec lui en Lucanie et partagea son martyre sous Dioclétien vers 303.',
+  'Saint Modeste était, selon la légende de saint Guy, le précepteur du jeune saint sicilien et l’époux de sa nourrice Crescentienne. Ayant élevé le garçon dans la foi chrétienne contre la volonté de son père païen, Modeste s’enfuit avec Guy et Crescentienne vers la Lucanie, dans le sud de l’Italie, lorsque le père chercha à contraindre son fils à renier sa foi. Là, puis à Rome, les trois furent arrêtés pendant la persécution de Dioclétien. Refusant de sacrifier aux dieux, ils subirent différents supplices, notamment celui du chaudron de poix bouillante et celui des lions, avant de mourir vers l’an 303. Leurs corps auraient été ensevelis en Lucanie par une matrone nommée Florentia. Les noms de Modeste et de Crescentienne apparaissent associés à celui de Guy dans les livres liturgiques romains à partir du VIIe siècle. Le calendrier romain traditionnel le commémore le 15 juin avec les saints Guy et Crescentienne. Il est distinct de saint Modeste, évêque de Trèves, honoré le 24 février.',
+  '† v. 303'
+),
+(
+  'saint-vitus',
+  'Saint Guy',
+  'Jeune martyr de Sicile et de Lucanie sous Dioclétien vers 303, compté parmi les quatorze saints auxiliaires et invoqué contre l’épilepsie et les troubles nerveux.',
+  'Saint Guy (Vitus) était, selon sa légende, un jeune garçon de Sicile, fils d’un sénateur païen, qui fut élevé secrètement dans la foi chrétienne par sa nourrice Crescentienne et son époux Modeste, son précepteur. Lorsque son père tenta de lui faire renier sa foi, tous trois s’enfuirent par la mer vers la Lucanie, dans le sud de l’Italie. Conduit à Rome, Guy aurait délivré le fils de Dioclétien d’un esprit mauvais. Cependant, parce qu’il refusait de sacrifier aux dieux, il fut torturé avec ses compagnons et mourut vers l’an 303, à l’âge d’environ douze ans. Son culte se répandit très tôt en Sicile et en Lucanie, puis dans toute l’Europe. Ses reliques furent transférées à Saint-Denis, puis à Corvey, en Saxe. Il devint le saint patron de la Bohême. Compté parmi les quatorze saints auxiliaires, il est invoqué contre l’épilepsie, la chorée (appelée danse de saint Guy) et les morsures d’animaux. Le calendrier romain traditionnel le commémore le 15 juin avec les saints Modeste et Crescentienne.',
+  '† v. 303'
+),
+(
+  'saint-gregory-barbarigo',
+  'Saint Grégoire Barbarigo',
+  'Évêque de Padoue et cardinal, défenseur de la réforme et de l’éducation, qui œuvra pour l’unité de l’Église et entretint des relations avec les grands penseurs de son époque.',
+  'Grégoire Barbarigo naquit à Venise en 1625 dans une famille noble. Après des études de droit, il fut attiré par la vie religieuse sous l’influence de Fabio Chigi, futur pape Alexandre VII, lors du congrès de Münster. Ordonné prêtre, il devint évêque de Bergame en 1657, puis de Padoue en 1664, où il exerça son ministère jusqu’à sa mort en 1697. Son épiscopat fut un modèle de réforme selon les principes du concile de Trente. Il fonda un séminaire doté d’une remarquable imprimerie qui produisait des ouvrages en langues orientales afin de favoriser le dialogue avec les chrétiens d’Orient. Il développa également la bibliothèque diocésaine et entretint des relations chaleureuses avec les penseurs de son époque. Il était profondément attaché à la réunification des chrétiens orientaux séparés avec Rome. Le pape Jean XXIII le canonisa en 1960.',
+  '1625–1697'
+),
+(
+  'saint-marcellian',
+  'Saint Marcellien',
+  'Diacre romain et frère jumeau de saint Marc, martyrisé avec lui en 286 après avoir été fortifié dans la foi par saint Sébastien.',
+  'Saint Marcellien (Marcellianus) était le frère jumeau de saint Marc. Tous deux étaient des diacres romains de noble naissance, arrêtés pendant la persécution de Dioclétien. Selon les Actes de saint Sébastien, après leur condamnation, ils obtinrent un délai de trente jours durant lequel leurs parents païens, leurs épouses et leurs enfants les supplièrent en pleurant de sacrifier aux dieux pour sauver leur vie. Alors qu’ils commençaient à hésiter, saint Sébastien, qui était alors officier de la garde impériale, les exhorta à rester fermes dans leur foi. Ses paroles convertirent toute la maisonnée, y compris le préfet Chromace. Les deux frères furent ensuite cloués par les pieds à un poteau et, après avoir passé un jour et une nuit à louer Dieu, furent transpercés par des lances en l’an 286. Ils furent ensevelis dans la catacombe de Balbine, sur la voie Ardéatine, et leurs reliques furent ensuite déposées dans l’église des Saints-Côme-et-Damien. Le calendrier romain traditionnel le commémore le 18 juin avec saint Marc, en la fête de saint Éphrem.',
+  '† 286'
+),
+(
+  'saint-mark-of-rome',
+  'Saint Marc de Rome',
+  'Diacre romain martyrisé en 286 avec son frère jumeau Marcellien sous Dioclétien, enseveli sur la voie Ardéatine.',
+  'Saint Marc (Marcus) était un Romain issu d’une famille noble qui, avec son frère jumeau Marcellien, fut ordonné diacre et arrêté pour sa foi pendant la persécution de Dioclétien. Selon les Actes de saint Sébastien, les deux frères furent condamnés à mort et bénéficièrent d’un délai de trente jours. Pendant ce temps, leurs parents païens, Tranquillinus et Martia, ainsi que leurs épouses et leurs enfants, les supplièrent de renoncer au Christ. Saint Sébastien les fortifia cependant dans leur foi et convertit toute leur famille. Conduits devant le juge Fabien, ils furent attachés à un poteau, les pieds cloués. Ils passèrent un jour et une nuit à chanter des psaumes avant d’être finalement transpercés par des lances, en l’an 286. Ils furent ensevelis dans la catacombe de Balbine, sur la voie Ardéatine, où leur tombeau, orné par le pape Damase, fut redécouvert en 1902. Le calendrier romain traditionnel le commémore le 18 juin avec saint Marcellien, en la fête de saint Éphrem. Il ne doit pas être confondu avec saint Marc l’Évangéliste ni avec le pape saint Marc.',
+  '† 286'
+),
+(
+  'saint-gervase',
+  'Saint Gervais',
+  'Martyr de Milan, frère de saint Protais, dont les reliques furent découvertes par saint Ambroise en 386 ; il est le saint patron de la ville avec son frère.',
+  'Saint Gervais (Gervasius) était un martyr de Milan dont le corps, avec celui de son frère Protais, fut découvert par saint Ambroise en juin 386 dans le cimetière situé près de la basilique des Saints-Nabor-et-Félix. Ambroise lui-même rapporte cette découverte dans une lettre adressée à sa sœur Marcelline. Cette découverte, accompagnée de guérisons et attestée par saint Augustin, alors présent à Milan, fut suivie du transfert solennel des reliques dans la nouvelle basilique, aujourd’hui appelée Sant’Ambrogio. Saint Ambroise fut ensuite enseveli auprès des deux martyrs. On ne connaît avec certitude ni la date ni les circonstances de leur martyre. Une légende plus tardive en fait les fils jumeaux des martyrs Vital et Valérie et raconte que Gervais fut flagellé à mort avec des fouets garnis de plomb sous Néron ou, plus probablement, au IIe siècle. Les deux frères devinrent les saints patrons de Milan et leur culte se répandit rapidement en Occident. Le calendrier romain traditionnel le commémore le 19 juin avec saint Protais, en la fête de sainte Julienne Falconieri.',
+  'IIe siècle'
+),
+(
+  'saint-juliana-falconieri',
+  'Sainte Julienne Falconieri',
+  'Noble florentine fondatrice des religieuses servites, appelées Mantellate, qui reçut miraculeusement l’Eucharistie sur son lit de mort.',
+  'Julienne Falconieri naquit à Florence vers 1270 dans la puissante famille des Falconieri. Son oncle Alexis était l’un des sept saints fondateurs de l’ordre des Servites. Refusant le mariage, elle reçut l’habit des Servites des mains de saint Philippe Benizi et fonda la congrégation des Mantellate, destinée aux femmes consacrées à Dieu. Elle servit les malades, réconforta les mourants et dirigea sa communauté avec sagesse. Sur son lit de mort, trop malade pour avaler l’Eucharistie, elle demanda que l’hostie consacrée soit déposée sur sa poitrine. Selon la tradition servite, l’hostie disparut alors miraculeusement dans son corps et l’image du Christ crucifié devint visible sur sa peau. Elle mourut en 1341. Le pape Clément XII la canonisa en 1737.',
+  'v. 1270–1341'
+),
+(
+  'saint-protase',
+  'Saint Protais',
+  'Martyr de Milan, frère de saint Gervais, dont les reliques furent découvertes par saint Ambroise en 386 et déposées dans sa basilique.',
+  'Saint Protais (Protasius) était un martyr de Milan honoré avec son frère Gervais. Leurs corps furent découverts par saint Ambroise en juin 386, alors qu’il préparait la consécration de sa nouvelle basilique. Il décrit cet événement ainsi que les miracles qui l’accompagnèrent dans une lettre adressée à sa sœur Marcelline. Saint Augustin, qui se trouvait alors à Milan, en témoigne également. Les reliques furent déposées sous l’autel de la basilique, aujourd’hui appelée Sant’Ambrogio. Saint Ambroise fut lui-même enseveli plus tard entre les deux martyrs, et les trois corps reposent encore aujourd’hui en ce lieu. Les circonstances de leur martyre ne sont pas historiquement connues. Une légende plus tardive les présente comme les fils jumeaux des saints Vital et Valérie de Ravenne et raconte que Protais fut décapité après avoir refusé de sacrifier aux dieux, probablement au IIe siècle. Leurs noms furent intégrés au Canon romain de la messe et de nombreuses églises leur furent dédiées en Occident. Le calendrier romain traditionnel le commémore le 19 juin avec saint Gervais, en la fête de sainte Julienne Falconieri.',
+  'IIe siècle'
+),
+(
+  'saint-silverius',
+  'Saint Silvère',
+  'Pape de 536 à 537, déposé et exilé par les Byzantins pour avoir refusé de rétablir le patriarche monophysite Anthime, mort en martyr sur l’île de Palmaria.',
+  'Saint Silvère, fils du pape saint Hormisdas, fut élu évêque de Rome en juin 536 sous la pression du roi ostrogoth Théodat. Lorsque le général byzantin Bélisaire occupa Rome, l’impératrice Théodora chercha à obtenir du pape qu’il rétablisse Anthime, le patriarche monophysite déposé de Constantinople. Silvère refusa fermement. Accusé à tort d’entretenir une correspondance traîtresse avec les Goths, il fut déposé en mars 537, dépouillé de ses fonctions et réduit à la condition de moine. Il fut ensuite exilé à Patara, en Lycie, tandis que le diacre Vigile était installé à sa place. L’empereur Justinien ordonna une enquête et son retour à Rome, mais Silvère fut livré aux mains de Vigile et enfermé sur l’île de Palmaria, au large des côtes du Latium. Il y mourut de faim et des mauvais traitements, probablement le 2 décembre 537. Vénéré comme martyr, il fut enseveli sur l’île. Le calendrier romain traditionnel le commémore le 20 juin.',
+  '† 537'
+),
+(
+  'saint-william-of-vercelli',
+  'Saint Guillaume de Verceil',
+  'Ermite italien qui fonda le monastère de Montevergine dans les Apennins, devenu un important sanctuaire marial toujours actif aujourd’hui.',
+  'Guillaume naquit en 1085 à Verceil, dans le Piémont. Jeune homme, il entreprit un pèlerinage à Compostelle. Inspiré par ses voyages et par l’exemple des ermites, il se retira sur le mont Partenio, en Campanie, où il mena une vie de pénitence particulièrement austère. Sa sainteté attira de nombreux disciples et, vers 1119, il fonda le monastère de Montevergine, aujourd’hui devenu un important lieu de pèlerinage marial. Il fonda ensuite la congrégation des Guillelmites, une branche de l’ordre bénédictin consacrée à la vie érémitique. Il fut un proche ami et conseiller du roi Roger II de Sicile. Il fonda par la suite d’autres ermitages dans les Pouilles et en Basilicate. Il mourut au monastère de Guglieto en 1142.',
+  '1085–1142'
+),
+(
+  'saint-john-martyr-of-rome',
+  'Saint Jean',
+  'Officier romain martyrisé dans sa propre demeure sur le mont Cælius en 362 sous Julien l’Apostat, avec son compagnon Paul.',
+  'Jean était un officier romain, ancien soldat de la maison de Constantin selon la tradition, qui s’était distingué au combat. Sous l’empereur Julien l’Apostat, lui et son compagnon Paul se virent proposer des postes dans l’armée du général Térentianus. Ils refusèrent cependant de servir un commandant païen et proclamèrent leur foi chrétienne. Ils furent exécutés secrètement dans leur maison située sur le mont Cælius. Leurs corps furent ensevelis dans le jardin afin d’éviter qu’un culte public de martyrs ne se développe autour de leur tombe. Le sénateur Pammachius fit ensuite construire une basilique au-dessus de leur demeure. Elle existe toujours aujourd’hui sous le nom de basilique des Saints-Jean-et-Paul, à Rome. L’ancienne maison située sous l’édifice a été confirmée par les découvertes archéologiques.',
+  '† 362'
+),
+(
+  'saint-john-of-sahagun',
+  'Saint Jean de Sahagún',
+  'Religieux augustin de Salamanque, surnommé le « pacificateur de Castille », célèbre pour sa prédication et la réconciliation de familles nobles rivales.',
+  'Jean de Sahagún naquit en 1430 à Sahagún, dans le royaume de León. Après avoir été formé auprès des bénédictins et ordonné prêtre séculier, il occupa plusieurs bénéfices ecclésiastiques. Une crise de conscience le conduisit à y renoncer et à entrer finalement dans l’ordre des Augustins à Salamanque en 1463. Sa prédication dans cette ville universitaire devint célèbre dans toute la Castille. Il dénonçait ouvertement les vices de la société, condamnant avec vigueur les jeux d’argent, le blasphème et l’oppression des pauvres par les riches. Son accomplissement le plus célèbre fut la réconciliation des grandes familles nobles de Salamanque, dont les querelles dévastaient la ville. Selon la tradition, il marcha seul entre les factions armées et parvint à les convaincre de faire la paix. Il mourut le 11 juin 1479, peut-être empoisonné par une femme dont il avait dénoncé la relation adultère. Il fut canonisé par le pape Alexandre VIII en 1690.',
+  '1430–1479'
+),
+(
+  'saint-paul-martyr-of-rome',
+  'Saint Paul',
+  'Officier romain martyrisé dans sa propre demeure sur le mont Cælius en 362 sous Julien l’Apostat, avec son compagnon Jean.',
+  'Paul était un officier romain et le compagnon de saint Jean. Tous deux auraient été d’anciens soldats de la maison de Constantin. Lorsque l’empereur Julien l’Apostat chercha à les enrôler au service du général Térentianus, ils refusèrent de servir sous les ordres d’un commandant païen et proclamèrent ouvertement leur foi chrétienne. Afin d’éviter la formation de martyrs connus du public, ils furent exécutés secrètement dans leur propre maison sur le mont Cælius, puis ensevelis dans le jardin. Leur culte se répandit néanmoins rapidement. La basilique des Saints-Jean-et-Paul, construite au-dessus de leur demeure par le sénateur Pammachius, demeure l’une des grandes églises titulaires de Rome. Leurs noms sont récités dans le Canon romain de la messe.',
+  '† 362'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- JUILLET
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-martinian',
+  'Saint Martinien',
+  'Martyr romain vénéré avec saint Processus comme gardien des saints Pierre et Paul, converti par eux et décapité sur la Via Aurelia.',
+  'Saint Martinien est un martyr romain du Ier siècle, toujours mentionné avec saint Processus. Selon la tradition, ils étaient les gardiens des saints Pierre et Paul dans la prison Mamertine. Convertis et baptisés par les apôtres, ils furent ensuite torturés et décapités sous Néron sur la Via Aurelia. Bien que les détails de leurs actes soient légendaires, l’ancienneté de leur vénération est incontestable : leur tombeau, situé dans le cimetière de Damase sur la Via Aurelia, était honoré dès les premiers siècles. Leurs reliques furent transférées au IXe siècle dans la basilique Saint-Pierre du Vatican par le pape Pascal Ier, où elles reposent encore. Le calendrier romain traditionnel célèbre les saints Processus et Martinien le 2 juillet. Il ne faut pas le confondre avec saint Martinien, ermite de Césarée.',
+  '† Ier siècle'
+),
+(
+  'saint-processus',
+  'Saint Processus',
+  'Martyr romain considéré comme le geôlier des saints Pierre et Paul dans la prison Mamertine, converti et baptisé par eux.',
+  'Saint Processus est vénéré comme un martyr romain du Ier siècle, aux côtés de saint Martinien. Selon leur légende, les deux hommes étaient des soldats chargés de garder les saints Pierre et Paul dans la prison Mamertine. Convertis par la prédication des apôtres, ils furent baptisés avec de l’eau que Pierre aurait fait jaillir miraculeusement du rocher, puis furent eux-mêmes flagellés et décapités sur la Via Aurelia. Leur culte est certainement ancien : une basilique fut construite au-dessus de leur tombeau dans le cimetière de Damase sur la Via Aurelia, saint Grégoire le Grand y prêcha, et leurs reliques furent ensuite transférées dans la basilique Saint-Pierre, où elles reposent sous l’autel du transept sud. Le calendrier romain traditionnel célèbre les saints Processus et Martinien le 2 juillet, en même temps que la fête de la Visitation.',
+  '† Ier siècle'
+),
+(
+  'seven-holy-brothers-martyrs',
+  'Les Sept Saints Frères',
+  'Sept fils de sainte Félicité, martyrisés à Rome vers 150, chacun à un jour différent et selon un supplice particulier.',
+  'Les Sept Saints Frères — Janvier, Félix, Philippe, Sylvain, Alexandre, Vital et Martial — sont vénérés comme les fils de la matrone romaine Félicité, elle-même martyrisée après avoir assisté à l’exécution de ses fils. Leurs Actes les présentent comme de jeunes hommes de noble allure qui refusèrent d’offrir des sacrifices aux dieux romains et furent condamnés séparément, chacun mourant d’une manière différente : certains furent décapités, l’un flagellé et un autre brûlé. Les historiens se sont demandé s’ils étaient réellement les fils biologiques de sainte Félicité de Rome ou si cette tradition avait réuni plusieurs martyrs distincts en une même famille pour les besoins de la liturgie. Malgré ces incertitudes historiques, leur vénération remonte à l’Antiquité et leur fête fut inscrite au calendrier romain.',
+  '† vers 150'
+),
+(
+  'saint-pius-i',
+  'Saint Pie Ier',
+  'Pape de 140 à 155 environ, frère d’Hermas, qui combattit les gnostiques et Marcion et est vénéré comme martyr.',
+  'Saint Pie Ier fut évêque de Rome d’environ 140 à 155, sous le règne de l’empereur Antonin le Pieux. Selon le Fragment de Muratori, il était le frère d’Hermas, auteur de l’ancien ouvrage chrétien intitulé Le Pasteur, et serait peut-être lui-même né à Aquilée. Son pontificat fut marqué par la lutte contre les maîtres gnostiques, notamment Valentin et Cerdon, actifs à Rome, ainsi que par la condamnation de Marcion, dont il refusa la doctrine rejetant l’Ancien Testament. Une tradition plus tardive lui attribue des dispositions concernant la date de Pâques et l’accueil des convertis. Bien que les premières sources ne rapportent aucune mort violente, il est honoré comme martyr dans la liturgie romaine. Le calendrier romain traditionnel célèbre sa fête le 11 juillet. Il ne faut pas le confondre avec les papes ultérieurs portant le nom de Pie, de Pie II à Pie XII.',
+  '† vers 155'
+),
+(
+  'saint-felix-of-milan',
+  'Saint Félix de Milan',
+  'Soldat martyrisé avec saint Nabor près de Milan vers 303, dont le tombeau fut honoré par saint Ambroise.',
+  'Saint Félix était un soldat, probablement originaire de Maurétanie, qui subit le martyre avec saint Nabor à Lodi, près de Milan, vers 303, sous les empereurs Dioclétien et Maximien. Leurs corps furent transportés à Milan par une chrétienne pieuse et ensevelis à l’extérieur de la porte de Verceil, où ils furent vénérés dès le IVe siècle. Saint Ambroise leur portait une grande vénération et fit construire une basilique au-dessus de leur tombeau, qui fut plus tard connue sous le nom d’église Saint-François-le-Grand. C’est près de leur sépulture qu’il découvrit les reliques des saints Gervais et Protais en 386. Leurs corps furent transférés à Cologne par Rainald de Dassel en 1164. Le calendrier romain traditionnel célèbre les saints Nabor et Félix le 12 juillet. Il ne faut pas le confondre avec les nombreux autres martyrs nommés Félix, notamment saint Félix de Rome, commémoré le 30 août.',
+  '† vers 303'
+),
+(
+  'saint-john-gualbert',
+  'Saint Jean Gualbert',
+  'Noble florentin qui pardonna au meurtrier de son frère un Vendredi saint, devint moine et fonda les bénédictins de Vallombreuse.',
+  'Jean Gualbert naquit vers 995 à Florence, au sein de la noble famille des Visdomini. Cherchant à venger le meurtre de son frère, il poursuivit le coupable et le retrouva dans un passage étroit, un Vendredi saint. L’homme se jeta à genoux, les bras en croix, et implora sa grâce au nom du Christ. Ému, Jean lui pardonna. Entré ensuite dans l’église Saint-Miniato al Monte, il s’agenouilla devant le crucifix qui, selon la tradition, inclina la tête en signe d’approbation. Renonçant au monde, il rejoignit un monastère bénédictin puis, insatisfait du relâchement de la discipline, fonda vers 1039 le monastère de Vallombreuse, dans les Apennins au-dessus de Florence. Il y établit une stricte réforme bénédictine et introduisit des frères convers chargés des affaires matérielles, afin que les moines puissent se consacrer entièrement à la prière. Il fut canonisé par Célestin III en 1193.',
+  'vers 995–1073'
+),
+(
+  'saint-nabor-of-milan',
+  'Saint Nabor de Milan',
+  'Soldat d’origine maurétanienne martyrisé à Lodi vers 303 et enseveli à Milan, où son tombeau fut vénéré par saint Ambroise.',
+  'Saint Nabor était un soldat originaire d’Afrique du Nord, servant dans l’armée de Maximien, qui fut martyrisé avec son compagnon saint Félix à Lodi, près de Milan, vers 303, pendant la persécution de Dioclétien. Leurs corps furent transportés à Milan et ensevelis à l’extérieur des remparts, où leur tombeau devint l’un des lieux de vénération les plus importants de la ville. Saint Ambroise, qui les décrivit comme des « semences étrangères » ayant porté du fruit à Milan, fit construire une basilique en leur honneur et découvrit à proximité les corps des saints Gervais et Protais. Leurs reliques furent transférées à Cologne au XIIe siècle. Le calendrier romain traditionnel célèbre les saints Nabor et Félix le 12 juillet, en même temps que saint Jean Gualbert. Il ne faut pas le confondre avec saint Nabor de Rome, martyr commémoré le 12 juin avec les saints Basilide, Cyrin et Nazaire.',
+  '† vers 303'
+),
+(
+  'saint-alexius',
+  'Saint Alexis',
+  'Le « homme de Dieu » de Rome qui, selon la légende, abandonna richesse et mariage pour vivre incognito comme mendiant sous l’escalier de la maison paternelle.',
+  'Saint Alexis, appelé « homme de Dieu », est honoré comme confesseur du Ve siècle. Selon sa légende, née à Édesse en Syrie avant de se répandre à Rome, il était le fils d’un riche sénateur romain et s’enfuit le soir de ses noces pour vivre comme mendiant en Orient. Après de nombreuses années, il revint à Rome sans être reconnu et obtint un abri sous un escalier de la maison de son père, où il supporta pendant dix-sept ans les humiliations des serviteurs. Ce n’est qu’après sa mort, qui aurait eu lieu vers 417 sous le pontificat du pape Innocent Ier, qu’un document révéla son identité. Son culte se développa particulièrement à Rome, dans l’église des saints Boniface et Alexis, sur l’Aventin. Le calendrier romain traditionnel célèbre sa fête le 17 juillet.',
+  '† vers 417'
+),
+(
+  'saint-symphorosa',
+  'Sainte Symphorose',
+  'Veuve de Tivoli martyrisée avec ses sept fils vers 138 sous l’empereur Hadrien, noyée dans le fleuve Anio.',
+  'Sainte Symphorose était une veuve chrétienne de Tivoli, près de Rome, martyrisée avec ses sept fils vers 138, sous le règne de l’empereur Hadrien. Selon ses Actes, d’une ancienneté considérable, elle était la veuve du tribun Gétulius, lui-même martyr. Alors qu’Hadrien inaugurait sa nouvelle villa à Tivoli, les prêtres païens déclarèrent que les dieux exigeaient son sacrifice. Elle refusa de brûler de l’encens, fut battue et suspendue par les cheveux, puis finalement noyée dans l’Anio avec une pierre attachée au cou. Le lendemain, ses fils Crescens, Julien, Némésius, Primitivus, Justin, Stactée et Eugène furent chacun mis à mort selon un supplice différent. Leurs restes furent ensevelis au neuvième mille de la Via Tiburtina. Le calendrier romain traditionnel célèbre sainte Symphorose et ses sept fils le 18 juillet, en même temps que saint Camille de Lellis.',
+  '† vers 138'
+),
+(
+  'saint-margaret-of-antioch',
+  'Sainte Marguerite d’Antioche',
+  'Vierge et martyre d’Antioche de Pisidie, appelée Marina en Orient, mise à mort vers 304 et célèbre pour avoir vaincu un dragon selon la légende.',
+  'Sainte Marguerite d’Antioche, connue dans l’Église d’Orient sous le nom de sainte Marina, était une vierge martyrisée à Antioche de Pisidie vers 304, pendant la persécution de Dioclétien. Selon sa légende, elle était la fille d’un prêtre païen et fut élevée dans la foi chrétienne par sa nourrice. Elle repoussa les avances du préfet Olybrius, qui la fit torturer puis décapiter. L’épisode le plus célèbre de son histoire raconte qu’elle fut avalée par un dragon et en ressortit indemne lorsque la croix qu’elle portait le fit éclater. Pour cette raison, elle était invoquée par les femmes en couches et comptait parmi les quatorze saints auxiliaires. Son culte se répandit largement en Occident après les croisades. Le calendrier romain traditionnel célèbre sa fête le 20 juillet, en même temps que saint Jérôme Émilien. Elle ne doit pas être confondue avec sainte Marguerite d’Écosse ni avec sainte Marguerite de Cortone.',
+  '† vers 304'
+),
+(
+  'saint-praxedes',
+  'Sainte Praxède',
+  'Vierge romaine du IIe siècle, honorée avec sa sœur Pudentienne pour sa charité envers les chrétiens persécutés.',
+  'Sainte Praxède était une vierge romaine du IIe siècle, traditionnellement présentée comme la fille du sénateur Pudens et la sœur de sainte Pudentienne. Selon sa légende, elle consacra sa personne et sa fortune au service des chrétiens persécutés de Rome, les accueillant dans sa maison, prenant soin de ceux qui étaient emprisonnés et recueillant avec une éponge le sang des martyrs, avant de mourir en paix sous le règne de Marc Aurèle ou d’Antonin le Pieux. L’antique église titulaire Sainte-Praxède, située sur l’Esquilin, reconstruite par le pape Pascal Ier au IXe siècle et célèbre pour ses mosaïques, porte son nom. Elle fut ensevelie dans le cimetière de Priscille, auprès de sa sœur. Le calendrier romain traditionnel célèbre sa fête le 21 juillet, en même temps que saint Laurent de Brindes.',
+  '† IIe siècle'
+),
+(
+  'saint-liborius',
+  'Saint Liboire',
+  'Évêque du Mans au IVe siècle, ami de saint Martin de Tours, dont les reliques conservées à Paderborn firent le patron de la Westphalie.',
+  'Saint Liboire fut évêque du Mans, en Gaule, au IVe siècle et le quatrième titulaire de ce siège. Selon la tradition, il gouverna son diocèse pendant près de cinquante ans, jusqu’à sa mort vers 397. Il était un ami de saint Martin de Tours, qui aurait assisté ses derniers instants. Il travailla à répandre la foi chrétienne dans les campagnes de son diocèse, ordonna de nombreux prêtres et fit construire des églises. En 836, ses reliques furent transférées du Mans à Paderborn, en Saxe, à la demande de l’évêque Badurad. Ce transfert établit un lien d’amitié entre les deux Églises qui perdure encore aujourd’hui. Il devint le patron de Paderborn et de la Westphalie et est invoqué contre les calculs biliaires. Le calendrier romain traditionnel célèbre sa fête le 23 juillet, en même temps que saint Apollinaire.',
+  '† vers 397'
+),
+(
+  'saint-christina',
+  'Sainte Christine',
+  'Vierge et martyre de Bolsène, en Toscane, qui aurait été mise à mort vers 300 après avoir enduré de nombreux supplices pour sa foi.',
+  'Sainte Christine de Bolsène était une vierge qui subit le martyre à Bolsène, sur les rives du lac du même nom en Toscane, vers 300, probablement pendant la persécution de Dioclétien. Son culte est ancien et bien attesté : une catacombe portant son nom existe à Bolsène et son tombeau y était vénéré dès le IVe siècle. Sa légende, qui fut ensuite confondue avec celle d’une Christine de Tyr, raconte qu’elle était la fille d’un magistrat païen et qu’elle brisa les idoles d’or de son père pour en distribuer les morceaux aux pauvres. Elle aurait survécu après avoir été jetée dans le lac avec une meule attachée au cou, avant d’être finalement tuée par des flèches. Le calendrier romain traditionnel célèbre sa fête le 24 juillet, veille de la saint Jacques. Elle ne doit pas être confondue avec les autres saintes nommées Christine, notamment Christine l’Admirable.',
+  '† vers 300'
+),
+(
+  'saint-christopher',
+  'Saint Christophe',
+  'Martyr de Lycie, en Asie Mineure, mis à mort vers 251 sous Dèce, célèbre comme le géant qui porta l’Enfant Jésus à travers un fleuve.',
+  'Saint Christophe fut un martyr qui souffrit en Lycie, en Asie Mineure, vers 251, pendant la persécution de Dèce. Son culte est ancien et largement répandu : une église lui était déjà dédiée en Bithynie en 452 et son nom figure dans le Martyrologe de saint Jérôme. Sa légende populaire, développée au Moyen Âge, raconte qu’un géant nommé Réprouvé cherchait à servir le plus puissant des maîtres. Sur les conseils d’un ermite, il se mit à transporter les voyageurs de l’autre côté d’un fleuve. Une nuit, il porta un enfant dont le poids augmentait sans cesse et qui se révéla être le Christ, portant le poids du monde. C’est de cet épisode que vient son nom de Christophe, signifiant « porte-Christ ». Il était invoqué contre la mort subite et est le patron des voyageurs. Le calendrier romain traditionnel célèbre sa fête le 25 juillet, en même temps que saint Jacques le Majeur.',
+  '† vers 251'
+),
+(
+  'saint-pantaleon',
+  'Saint Pantaléon',
+  'Médecin de Nicomédie martyrisé vers 305 sous Dioclétien, compté parmi les quatorze saints auxiliaires et patron des médecins.',
+  'Saint Pantaléon (ou Pantéléimon) était un médecin de Nicomédie, en Bithynie, martyrisé vers 305 pendant la persécution de Dioclétien. Selon ses Actes, il était le fils d’un père païen et d’une mère chrétienne. Il étudia la médecine et devint médecin de l’empereur Galère, avant de retrouver la foi grâce au prêtre Hermolaüs. Il soignait gratuitement les pauvres et fut dénoncé par des confrères jaloux. Après avoir résisté à plusieurs tentatives d’exécution, il fut finalement décapité. Son culte se répandit rapidement en Orient comme en Occident, où il est compté parmi les quatorze saints auxiliaires et honoré comme patron des médecins. Sa relique de sang conservée à Ravello est célèbre pour se liquéfier le jour de sa fête. Le calendrier romain traditionnel célèbre sa fête le 27 juillet.',
+  '† vers 305'
+),
+(
+  'saint-celsus',
+  'Saint Celse',
+  'Jeune compagnon de saint Nazaire, baptisé par lui et martyrisé avec lui à Milan sous Néron.',
+  'Celse était un jeune garçon originaire de Gaule que, selon la tradition, saint Nazaire baptisa et prit comme compagnon lors de ses voyages missionnaires à travers la Gaule et le nord de l’Italie. Tous deux furent arrêtés à Milan et exécutés sous Néron, vers l’an 68. Leurs reliques furent découvertes par saint Ambroise en 395 et déposées dans la basilique des Apôtres à Milan, aujourd’hui connue sous le nom de San Nazaro Maggiore. Celse est depuis lors honoré avec Nazaire. Dans le calendrier romain traditionnel, tous deux étaient commémorés le 28 juillet avec les papes Victor Ier et Innocent Ier.',
+  'vers le Ier siècle'
+),
+(
+  'saint-innocent-i',
+  'Saint Innocent Ier',
+  'Pape de 401 à 417 qui guida l’Église pendant le sac de Rome, défendit la primauté romaine et condamna le pélagianisme.',
+  'Saint Innocent Ier fut évêque de Rome de décembre 401 jusqu’à sa mort, le 12 mars 417. Son pontificat coïncida avec le sac de Rome par Alaric en 410, alors qu’il se trouvait à Ravenne pour tenter de négocier la paix. Défenseur énergique de l’autorité du siège de Rome, il intervint dans les affaires des Églises de Gaule, d’Espagne, d’Afrique et d’Orient. Il soutint saint Jean Chrysostome contre ses adversaires et confirma en 417 la condamnation de Pélage et de Célestius prononcée par les conciles africains, suscitant la célèbre remarque de saint Augustin selon laquelle la question était réglée. Ses lettres constituent une source importante pour l’histoire du droit canonique ancien. Il mourut comme confesseur et fut enseveli sur la Via Portuensis. Le calendrier romain traditionnel célèbre sa fête le 28 juillet, avec les saints Nazaire, Celse et Victor Ier.',
+  '†417'
+),
+(
+  'saint-nazarius',
+  'Saint Nazaire',
+  'Missionnaire romain martyrisé à Milan sous Néron, dont les reliques furent découvertes par saint Ambroise en 395.',
+  'Nazaire était un chrétien romain de l’époque apostolique, fils d’un père païen et d’une mère chrétienne. Il entreprit des voyages missionnaires à travers la Gaule et le nord de l’Italie avant d’être arrêté et exécuté à Milan sous Néron, vers l’an 68, avec son jeune compagnon Celse. Son culte était en grande partie tombé dans l’oubli jusqu’à ce que saint Ambroise, guidé par un songe, découvre ses reliques près de Milan en 395. Il aurait trouvé le sang encore liquide et la tête intacte, ce qu’il interpréta comme un miracle. Ambroise déposa les reliques dans la basilique des Apôtres, aujourd’hui San Nazaro Maggiore, à Milan. Sa lettre relatant cette découverte constitue l’un des premiers témoignages écrits d’une translation de reliques.',
+  'vers le Ier siècle'
+),
+(
+  'saint-victor-i',
+  'Saint Victor Ier',
+  'Pape de 189 à 199 environ, premier évêque de Rome de langue latine, qui défendit la célébration de Pâques le dimanche et est honoré comme martyr.',
+  'Saint Victor Ier, originaire de l’Afrique romaine, fut évêque de Rome d’environ 189 jusqu’à sa mort vers 199, sous les règnes de Commode et de Septime Sévère. Il fut le premier pape à écrire en latin et le premier dont on sache qu’il intervint fermement auprès des Églises d’Asie Mineure au sujet de la date de Pâques, insistant pour que cette fête soit célébrée un dimanche. Sa position fut toutefois modérée à la demande de saint Irénée. Il excommunia également Théodote le Corroyeur, qui niait la divinité du Christ. Bien que les circonstances de sa mort ne soient pas connues, la tradition romaine le vénère comme martyr. Le calendrier romain traditionnel célèbre sa fête le 28 juillet, avec les saints Nazaire et Celse ainsi que saint Innocent Ier. Il ne faut pas le confondre avec les papes ultérieurs Victor II et Victor III.',
+  '† vers 199'
+),
+(
+  'saint-beatrix',
+  'Sainte Béatrice',
+  'Martyre romaine qui ensevelit ses frères Simplice et Faustin avant d’être elle-même étranglée pour sa foi vers 303.',
+  'Sainte Béatrice (Viatrix) était une martyre romaine du début du IVe siècle, sœur des saints Simplice et Faustin. Après la décapitation de ses frères, dont les corps furent jetés dans le Tibre vers 303, sous Dioclétien, elle récupéra leurs dépouilles et les ensevelit dans le cimetière de Generosa, sur la Via Portuensis. Elle vécut ensuite quelques mois dans la maison d’une matrone chrétienne nommée Lucine, se consacrant à la prière. Un voisin nommé Lucrèce, qui convoitait ses biens, la dénonça comme chrétienne. Elle fut étranglée dans sa prison pendant la nuit, puis ensevelie par Lucine auprès de ses frères. Son nom, sous sa forme ancienne Viatrix, figure dans le Martyrologe de saint Jérôme. Le calendrier romain traditionnel célèbre les saints Félix, Simplice, Faustin et Béatrice le 29 juillet, avec sainte Marthe. Elle ne doit pas être confondue avec la bienheureuse Béatrice d’Este ni avec les autres saintes portant ce nom.',
+  '† vers 303'
+),
+(
+  'saint-faustinus-of-rome',
+  'Saint Faustin de Rome',
+  'Martyr romain décapité avec son frère Simplice vers 303 sous Dioclétien et enseveli par leur sœur Béatrice.',
+  'Saint Faustin était un martyr romain qui mourut pour la foi avec son frère saint Simplice vers 303, sous l’empereur Dioclétien. Selon leurs Actes, après avoir refusé de sacrifier aux dieux, les deux frères furent cruellement torturés, décapités et jetés dans le Tibre. Leur sœur sainte Béatrice récupéra leurs corps et les ensevelit dans le cimetière de Generosa, sur la Via Portuensis, à environ six milles de Rome. Leur culte est attesté par le Martyrologe de saint Jérôme et par la basilique construite au-dessus de leur tombeau au IVe siècle. Des fouilles archéologiques ont mis au jour une fresque représentant les trois martyrs avec le Christ. Le calendrier romain traditionnel célèbre les saints Félix, Simplice, Faustin et Béatrice le 29 juillet. Il ne faut pas le confondre avec saint Faustin de Brescia, martyrisé avec saint Jovite et commémoré le 15 février.',
+  '† vers 303'
+),
+(
+  'saint-felix-ii-pope',
+  'Saint Félix II',
+  'Évêque de Rome du IVe siècle installé pendant l’exil de Libère, mort en 365 et longtemps vénéré comme pape et martyr.',
+  'Saint Félix II était un archidiacre romain consacré évêque de Rome en 355, lorsque le pape Libère fut exilé par l’empereur arien Constance II pour avoir refusé de condamner saint Athanase. Au retour de Libère en 358, le peuple chassa Félix de la ville et celui-ci se retira dans son domaine près de Porto, où il mourut le 22 novembre 365. Bien qu’il soit aujourd’hui considéré comme un antipape, une confusion ultérieure l’identifia à un martyr romain nommé Félix. Il fut ainsi honoré pendant des siècles comme un pape légitime et un martyr, son nom étant inscrit dans le Martyrologe romain et dans les anciennes listes pontificales. En raison de cette identification, le calendrier romain traditionnel le commémore le 29 juillet dans la fête des « saints Félix, Simplice, Faustin et Béatrice, martyrs », avec sainte Marthe. Il ne faut pas le confondre avec le pape saint Félix Ier, commémoré le 30 mai.',
+  '†365'
+),
+(
+  'saint-simplicius-of-rome',
+  'Saint Simplice de Rome',
+  'Martyr romain mis à mort avec son frère Faustin vers 303 sous Dioclétien et enseveli sur la Via Portuensis.',
+  'Saint Simplice était un martyr romain qui, avec son frère saint Faustin, subit la mort pour la foi vers 303, pendant la persécution de Dioclétien. Selon leurs Actes, les deux frères furent torturés et décapités, puis leurs corps jetés dans le Tibre. Ils furent retrouvés et ensevelis par leur sœur sainte Béatrice dans le cimetière de Generosa, sur la Via Portuensis, où une petite basilique fut ensuite construite au-dessus de leur tombeau et décorée par le pape Damase. Leurs noms figurent dans le Martyrologe de saint Jérôme et leurs reliques furent transférées au IXe siècle par le pape Léon IV dans l’église Sainte-Marie-Majeure. Le calendrier romain traditionnel célèbre les saints Félix, Simplice, Faustin et Béatrice le 29 juillet, avec sainte Marthe. Il ne faut pas le confondre avec le pape saint Simplice, commémoré le 10 mars.',
+  '† vers 303'
+),
+(
+  'saint-abdon',
+  'Saint Abdon',
+  'Noble perse qui, avec son compagnon Sennen, fut conduit à Rome et martyrisé pour sa foi vers 250 sous Dèce.',
+  'Saint Abdon était un chrétien perse de noble condition qui subit le martyre à Rome vers 250, pendant la persécution de Dèce, avec son compagnon saint Sennen. Selon leurs Actes, les deux hommes avaient été amenés à Rome comme prisonniers après avoir professé ouvertement leur foi au Christ et enseveli les corps de martyrs dans leur patrie. Lorsqu’ils refusèrent de sacrifier aux dieux, ils furent livrés aux bêtes sauvages dans l’amphithéâtre, puis finalement tués par l’épée. Leurs corps furent ensevelis dans le cimetière de Pontien, sur la Via Portuensis, où une fresque du IVe siècle les représente en costume perse. Leur culte est attesté dans la Depositio Martyrum de 354. Le calendrier romain traditionnel célèbre ensemble les saints Abdon et Sennen le 30 juillet.',
+  '† vers 250'
+),
+(
+  'saint-sennen',
+  'Saint Sennen',
+  'Chrétien perse martyrisé à Rome avec son compagnon Abdon vers 250, pendant la persécution de Dèce.',
+  'Saint Sennen était un chrétien perse qui fut mis à mort pour sa foi à Rome vers 250, sous l’empereur Dèce, avec son compagnon saint Abdon. Les deux hommes sont toujours mentionnés ensemble dans les anciennes sources romaines, notamment dans la Depositio Martyrum de 354 et le Martyrologe de saint Jérôme. Leurs Actes, tardifs et largement légendaires dans leurs détails, les présentent comme des hommes de noble condition amenés captifs à Rome. Ils refusèrent d’offrir des sacrifices, furent exposés à des ours et à des lions dans l’arène sans subir de blessures, puis furent finalement tués par des gladiateurs. Ils furent ensevelis dans le cimetière de Pontien, sur la Via Portuensis, où leur tombeau était vénéré et orné d’une fresque. Le calendrier romain traditionnel célèbre les saints Abdon et Sennen le 30 juillet.',
+  '† vers 250'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- AOÛT
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-stephen-i',
+  'Saint Étienne Ier',
+  'Pape de 254 à 257, qui défendit la validité du baptême conféré par les hérétiques contre saint Cyprien et mourut martyr.',
+  'Saint Étienne Ier fut évêque de Rome de mai 254 jusqu’à sa mort, le 2 août 257. Son bref pontificat est principalement connu pour la controverse concernant le rebaptême des hérétiques : contre saint Cyprien de Carthage et les évêques d’Afrique et d’Asie Mineure, qui considéraient comme invalide le baptême conféré hors de l’Église, Étienne maintint la tradition romaine selon laquelle un baptême correctement administré ne devait pas être renouvelé. Il invoquait l’autorité de Pierre en affirmant : « Que rien ne soit innové en dehors de ce qui a été transmis ». Sa position fut finalement confirmée par l’Église universelle. Il intervint également dans les affaires d’évêques ayant failli en Gaule et en Espagne. Il mourut au début de la persécution de Valérien. Selon la tradition, il fut décapité alors qu’il était assis sur son siège dans les catacombes et fut enseveli au cimetière de Callixte. Le calendrier romain traditionnel le commémore le 2 août, avec saint Alphonse de Liguori.',
+  '†257'
+),
+(
+  'saint-donatus-of-arezzo',
+  'Saint Donat d’Arezzo',
+  'Évêque d’Arezzo en Toscane, martyrisé sous Julien l’Apostat en 362 et célèbre pour le miracle du calice brisé.',
+  'Saint Donat fut le deuxième évêque d’Arezzo, en Toscane, et est honoré comme martyr, mort le 7 août 362, sous le règne de Julien l’Apostat. Selon sa légende, il aurait été élevé à Rome avec le futur empereur, puis se serait réfugié à Arezzo après le martyre de sa famille. Il fut ordonné par l’évêque Satyrus, auquel il succéda. Saint Grégoire le Grand rapporte le miracle qui le rend célèbre : lorsque des païens brisèrent un calice de verre pendant la messe, Donat le reconstitua intact par sa prière, entraînant de nombreuses conversions. Il fut décapité sur ordre du préfet Quadratianus. Ses reliques reposent dans la cathédrale d’Arezzo, dont il est le saint patron. Le calendrier romain traditionnel le commémore le 7 août, avec saint Gaétan. Il ne doit pas être confondu avec saint Donat de Fiesole ni avec les autres évêques portant le même nom.',
+  '†362'
+),
+(
+  'saint-cyriacus',
+  'Saint Cyriaque',
+  'Diacre romain qui assista les chrétiens condamnés aux travaux forcés et fut martyrisé avec Largus et Smaragde vers 303.',
+  'Saint Cyriaque était un diacre romain qui souffrit le martyre vers 303, pendant la persécution de Dioclétien, avec les saints Largus, Smaragde et une vingtaine de compagnons. Ses actes légendaires racontent qu’il assista les chrétiens condamnés aux travaux forcés pour la construction des thermes de Dioclétien, qu’il délivra de son démon la fille de l’empereur, Artémia, et qu’il se rendit en Perse pour guérir la fille du roi Sapor. À son retour, il fut torturé et décapité sous Maximien. Son tombeau, situé sur la Via Ostiensis, au septième mille, était vénéré depuis les premiers siècles. Ses reliques furent ensuite transférées dans l’église qui portait son nom aux thermes de Dioclétien, puis à Santa Maria in Via Lata. Il compte parmi les quatorze saints auxiliaires. Le calendrier romain traditionnel commémore les saints Cyriaque, Largus et Smaragde le 8 août.',
+  '†c. 303'
+),
+(
+  'saint-largus',
+  'Saint Largus',
+  'Martyr romain mis à mort avec le diacre Cyriaque et Smaragde vers 303, sous Dioclétien, et enseveli sur la Via Ostiensis.',
+  'Saint Largus était un chrétien romain qui souffrit le martyre avec le diacre saint Cyriaque et saint Smaragde vers 303, pendant les persécutions de Dioclétien et de Maximien. Les actes de saint Cyriaque, tardifs et légendaires dans leurs détails, présentent Largus comme un compagnon du diacre dans son œuvre charitable auprès des chrétiens condamnés aux travaux forcés aux thermes de Dioclétien. Ils racontent qu’il fut arrêté avec lui, torturé et décapité. Son existence historique est néanmoins attestée par le Martyrologe hiéronymien et par l’ancien culte rendu à leur tombeau sur la Via Ostiensis, où le pape Honorius Ier fit construire une basilique au VIIe siècle. Leurs reliques furent ensuite transférées à l’intérieur de la ville. Le calendrier romain traditionnel commémore les saints Cyriaque, Largus et Smaragde le 8 août, pendant l’octave de saint Laurent.',
+  '†c. 303'
+),
+(
+  'saint-smaragdus',
+  'Saint Smaragde',
+  'Martyr romain mort avec le diacre Cyriaque et Largus vers 303 et enseveli avec eux sur la Via Ostiensis.',
+  'Saint Smaragde fut un martyr romain qui mourut pour la foi avec les saints Cyriaque et Largus vers 303, sous les empereurs Dioclétien et Maximien. Les trois saints sont mentionnés ensemble dans le Martyrologe hiéronymien et dans les anciens sacramentaires romains, ce qui témoigne de l’ancienneté de leur culte, même si les récits détaillant leur vie furent composés bien plus tard. Selon ces récits, Smaragde partagea les travaux de Cyriaque auprès des chrétiens condamnés à travailler à la construction des thermes de Dioclétien. Il fut emprisonné avec Cyriaque et Largus, puis décapité avec eux sur la Via Salaria. Leurs corps furent ensuite transportés sur la Via Ostiensis et ensevelis au septième mille. Leurs reliques furent ultérieurement transférées à Rome. Le calendrier romain traditionnel commémore les saints Cyriaque, Largus et Smaragde le 8 août.',
+  '†c. 303'
+),
+(
+  'saint-romanus-of-rome',
+  'Saint Romain de Rome',
+  'Soldat romain converti par l’exemple de saint Laurent, baptisé par lui en prison et décapité la veille de son martyre, en 258.',
+  'Saint Romain était un soldat romain qui, selon les actes de saint Laurent, fut tellement touché par la constance du diacre face aux tortures qu’il demanda à recevoir le baptême de ses mains dans la prison. Après avoir publiquement professé sa foi chrétienne, il fut flagellé et décapité le 9 août 258, la veille du martyre de Laurent, pendant la persécution de Valérien. Il fut enseveli sur la Via Tiburtina, dans le cimetière de Cyriaque, non loin du tombeau de saint Laurent. Son nom figure dans le Martyrologe hiéronymien. Ses reliques furent ensuite transférées à Lucques. Le calendrier romain traditionnel le commémore le 9 août, veille de la fête de saint Laurent, avec saint Jean-Marie Vianney. Il doit être distingué de saint Romain d’Antioche, martyr, et de saint Romain, abbé de Condat.',
+  '†258'
+),
+(
+  'saint-susanna',
+  'Sainte Suzanne',
+  'Vierge et martyre romaine de noble famille, décapitée vers 295 pour avoir refusé d’épouser un parent de l’empereur Dioclétien.',
+  'Sainte Suzanne était une vierge romaine qui souffrit le martyre vers 295, sous le règne de Dioclétien. Ses actes légendaires la présentent comme la fille du prêtre Gabinius et la nièce du pape saint Caïus. Ayant consacré sa virginité à Dieu, elle refusa d’épouser Maximien, un parent de l’empereur, et fut décapitée dans la maison de son père. Bien que ces détails soient historiquement douteux, son culte à Rome est très ancien et est lié à l’église titulaire de Santa Susanna, sur le Quirinal, connue au Ve siècle sous le nom de « titulus Gaii », qui se dresse sur l’emplacement traditionnel de sa demeure. Le calendrier romain traditionnel commémore les saints Tiburce et Suzanne le 11 août, pendant l’octave de saint Laurent. Elle ne doit pas être confondue avec Suzanne de l’Ancien Testament ni avec les autres martyres portant ce nom.',
+  '†c. 295'
+),
+(
+  'saint-tiburtius-of-rome-august',
+  'Saint Tiburce de Rome',
+  'Sous-diacre romain martyrisé vers 286 sous Dioclétien, enseveli sur la Via Labicana et commémoré avec sainte Suzanne.',
+  'Saint Tiburce était un martyr romain de la fin du IIIe siècle, traditionnellement présenté comme un sous-diacre et le fils du préfet Chromatius, converti par saint Sébastien. Selon les actes de saint Sébastien, il fut trahi par un faux chrétien, contraint de marcher sur des charbons ardents, puis finalement décapité sur la Via Labicana vers 286, à l’endroit appelé « ad duas lauros » (entre les deux lauriers). Son tombeau est mentionné dans la Depositio Martyrum de 354 et dans les anciens itinéraires des pèlerins. Le pape Damase composa une inscription en son honneur. Le calendrier romain traditionnel commémore les saints Tiburce et Suzanne ensemble le 11 août, bien qu’ils n’aient eu aucun lien de leur vivant. Il est distinct de saint Tiburce, beau-frère de sainte Cécile, commémoré avec les saints Valérien et Maxime le 14 avril.',
+  '†c. 286'
+),
+(
+  'saint-cassian-of-imola',
+  'Saint Cassien d’Imola',
+  'Maître d’école chrétien d’Imola livré à ses propres élèves, qui le tuèrent à coups de stylets de fer vers 363.',
+  'Saint Cassien était un maître d’école d’Imola (Forum Cornelii), en Émilie, qui fut martyrisé pour sa foi, probablement sous le règne de Julien l’Apostat, vers 363, bien que certains situent sa mort sous Dioclétien. Le poète Prudence, qui visita son tombeau à Imola vers l’an 400, raconte que Cassien, ayant refusé de sacrifier aux dieux, fut condamné à être livré à ses propres élèves. Ceux-ci le poignardèrent à mort avec les stylets de fer dont ils se servaient pour écrire sur des tablettes de cire. Son culte se répandit dans toute l’Italie du Nord et au-delà. Il est le saint patron d’Imola et est invoqué par les enseignants et les sténographes. Le calendrier romain traditionnel commémore les saints Hippolyte et Cassien le 13 août. Il doit être distingué de saint Jean Cassien, auteur monastique, et de saint Cassien de Tanger.',
+  '†c. 363'
+),
+(
+  'saint-eusebius-of-rome',
+  'Saint Eusèbe de Rome',
+  'Prêtre romain et confesseur du IVe siècle, fondateur de l’église titulaire de l’Esquilin qui porte son nom.',
+  'Saint Eusèbe était un prêtre romain du IVe siècle, honoré comme confesseur. Il donna son nom à l’ancienne église titulaire de Sant’Eusebio, sur l’Esquilin, mentionnée lors du synode romain de 474 et construite sur l’emplacement de sa maison. Selon une légende tardive, il aurait défendu la foi de Nicée sous l’empereur arien Constance II et aurait été confiné dans sa demeure sur ordre de l’empereur, où il serait mort après sept mois d’emprisonnement. Ce récit est historiquement peu fiable et la date de sa mort demeure inconnue. Son nom figure dans le Martyrologe hiéronymien et il fut enseveli au cimetière de Callixte, sur la Via Appia. Le calendrier romain traditionnel le commémore le 14 août, veille de l’Assomption. Il est distinct de saint Eusèbe de Verceil, évêque commémoré le 16 décembre, et du pape saint Eusèbe.',
+  '†4e s.'
+),
+(
+  'saint-agapitus-of-praeneste',
+  'Saint Agapit de Préneste',
+  'Jeune homme de quinze ans martyrisé à Palestrina, près de Rome, vers 274 sous l’empereur Aurélien.',
+  'Saint Agapit était un jeune homme d’environ quinze ans qui souffrit le martyre à Préneste, l’actuelle Palestrina, à une trentaine de kilomètres à l’est de Rome, vers 274, sous le règne de l’empereur Aurélien. Ses actes tardifs racontent qu’il fut flagellé, emprisonné sans nourriture et livré aux bêtes féroces, qui l’épargnèrent, avant d’être finalement décapité. Quelle que soit la valeur de ces détails, son culte est incontestablement ancien : son nom figure dans le Martyrologe hiéronymien, une basilique fut construite sur son tombeau à Palestrina au IVe siècle et le pape Félix III fonda une église en son honneur à Rome. Il est le saint patron de Palestrina. Le calendrier romain traditionnel le commémore le 18 août, pendant l’octave de l’Assomption. Il est distinct du pape saint Agapit Ier et de saint Agapit le diacre, compagnon de saint Sixte II.',
+  '†c. 274'
+),
+(
+  'saint-timothy-of-rome',
+  'Saint Timothée de Rome',
+  'Chrétien originaire d’Antioche, martyrisé à Rome vers 311 sous Maxence et enseveli près de saint Paul sur la Via Ostiensis.',
+  'Saint Timothée était un chrétien venu d’Antioche à Rome, où il prêcha la foi pendant plus d’un an avant d’être martyrisé vers 311, sous le règne de Maxence. Selon ses actes, il fut arrêté par le préfet Tarquinius, flagellé, torturé à la chaux vive, puis finalement décapité. Son corps fut enseveli par une matrone nommée Théona dans son jardin, sur la Via Ostiensis, près du tombeau de saint Paul. Son culte à cet endroit est attesté par le Martyrologe hiéronymien et par les anciens itinéraires des pèlerins. Ses reliques furent ensuite transférées dans la basilique Saint-Paul-hors-les-Murs. Le calendrier romain traditionnel commémore les saints Timothée, Hippolyte et Symphorien le 22 août, avec la fête du Cœur immaculé de Marie. Il est distinct de saint Timothée, disciple de saint Paul et évêque d’Éphèse, dont la fête est célébrée le 24 janvier.',
+  '†c. 311'
+),
+(
+  'saint-philip-benizi',
+  'Saint Philippe Benizi',
+  'Médecin florentin et supérieur général des Servites, célèbre pour son humilité et son rôle de pacificateur, qui s’enfuit pour éviter d’être élu pape.',
+  'Philippe Benizi naquit à Florence en 1233 dans une famille noble. Il étudia la médecine et la philosophie à Paris et à Padoue, mais, à la suite d’une expérience mystique, entra dans l’ordre des Servites comme frère convers en 1254. Ses qualités exceptionnelles lui permirent de progresser rapidement : il fut ordonné prêtre, devint prieur de plusieurs maisons, puis fut élu supérieur général des Servites en 1267. Il dirigea l’ordre pendant dix-sept ans avec sagesse et énergie. Lors du conclave de 1268, son nom fut sérieusement proposé pour le pontificat. Il s’enfuit alors dans une grotte du mont Senario afin d’échapper à cette élection. Il œuvra pour la paix entre les guelfes et les gibelins et contribua à répandre l’ordre des Servites en Toscane et en Allemagne. Il mourut en 1285 à Todi.',
+  '1233–1285'
+),
+(
+  'saint-zephyrinus',
+  'Saint Zéphyrin',
+  'Pape de 199 à 217 qui combattit les hérésies adoptioniste et modaliste et fut honoré comme martyr.',
+  'Saint Zéphyrin fut évêque de Rome de 199 jusqu’à sa mort en 217. Il succéda à saint Victor Ier sous le règne de Septime Sévère et pendant les persécutions qui suivirent. Son long pontificat fut marqué par plusieurs controverses doctrinales : il condamna l’adoptionisme de Théodote, qui niait la divinité du Christ, et dut également faire face au modalisme de Sabellius et de Noët, qui niait la distinction des personnes dans la Trinité. Le prêtre érudit Hippolyte, qui souhaitait une réaction plus vigoureuse, le critiqua en le présentant comme simple et peu instruit. Zéphyrin demeura néanmoins ferme dans la foi apostolique. Il confia l’administration du cimetière de la Via Appia à son diacre Callixte, qui lui succéda. Bien qu’il ne soit pas mort de manière violente, il est vénéré comme martyr en raison de ses souffrances. Le calendrier romain traditionnel le commémore le 26 août.',
+  '†217'
+),
+(
+  'saint-hermes',
+  'Saint Hermès',
+  'Martyr romain du IIe siècle dont le tombeau, situé sur la Via Salaria, était l’un des lieux de pèlerinage les plus fréquentés de la Rome chrétienne primitive.',
+  'Saint Hermès était un martyr romain du début du IIe siècle qui, selon la tradition, souffrit vers 120 sous l’empereur Hadrien. Ses actes tardifs le présentent comme un préfet de Rome converti par le pape saint Alexandre Ier et décapité avec lui, mais ces détails relèvent de la légende. Son culte historique est cependant particulièrement bien attesté à Rome : son nom figure dans la Depositio Martyrum de 354 et dans le Martyrologe hiéronymien. Son tombeau, situé dans le cimetière de Basilla sur la Via Salaria Vetera, fut agrandi en basilique par le pape Pélage II et restauré par Hadrien Ier. Les itinéraires des pèlerins le décrivent avec vénération. En 851, ses reliques furent transportées à Renaix, en Flandre, d’où son culte se répandit dans le nord de l’Europe. Le calendrier romain traditionnel le commémore le 28 août, avec saint Augustin.',
+  '†c. 120'
+),
+(
+  'saint-sabina',
+  'Sainte Sabine',
+  'Veuve romaine de noble naissance, martyrisée vers 126 sous Hadrien, dont la basilique sur l’Aventin est l’une des plus belles de Rome.',
+  'Sainte Sabine était une martyre romaine qui, selon ses actes, était une riche veuve de noble naissance convertie par son esclave Sérapie, une chrétienne originaire d’Antioche. Après le martyre de Sérapie, Sabine recueillit ses restes, puis fut elle-même dénoncée comme chrétienne et décapitée vers 126, sous l’empereur Hadrien. Sa légende est historiquement incertaine et elle fut peut-être à l’origine la fondatrice plutôt que la sainte titulaire de l’église qui porte son nom. La basilique Sainte-Sabine, sur l’Aventin, fut construite par le prêtre Pierre d’Illyrie sous le pontificat de Célestin Ier, vers 425. Elle est l’une des basiliques paléochrétiennes les mieux conservées de Rome et constitue l’église de station du mercredi des Cendres. Le calendrier romain traditionnel la commémore le 29 août, avec la décollation de saint Jean-Baptiste.',
+  '†c. 126'
+),
+(
+  'saint-adauctus',
+  'Saint Adauctus',
+  'Chrétien inconnu qui proclama sa foi alors que le prêtre Félix était conduit au supplice vers 303 et fut décapité avec lui.',
+  'Saint Adauctus était un martyr romain qui mourut vers 303, pendant la persécution de Dioclétien, avec le prêtre saint Félix. Selon leurs actes, alors que Félix était conduit à son exécution sur la Via Ostiensis, un chrétien inconnu dans la foule déclara publiquement qu’il professait lui aussi le Christ. Il fut immédiatement arrêté et décapité avec le prêtre. Comme son véritable nom ne fut jamais connu, les chrétiens l’appelèrent Adauctus, ce qui signifie « celui qui s’est ajouté ». Les deux martyrs furent ensevelis dans le cimetière de Commodilla, où le pape Damase fit placer une inscription en vers sur leur tombe. Une basilique ornée de fresques fut ensuite construite à cet endroit. Leurs reliques furent transférées dans la ville au IXe siècle. Le calendrier romain traditionnel commémore les saints Félix et Adauctus le 30 août.',
+  '†c. 303'
+),
+(
+  'saint-felix-of-rome-august',
+  'Saint Félix de Rome',
+  'Prêtre romain martyrisé vers 303 sous Dioclétien sur la Via Ostiensis, avec l’inconnu qui se joignit à lui, saint Adauctus.',
+  'Saint Félix était un prêtre romain qui souffrit le martyre vers 303, pendant les persécutions de Dioclétien et de Maximien. Selon ses actes, après avoir été torturé, il fut conduit sur la Via Ostiensis pour être décapité. Un inconnu présent dans la foule déclara alors qu’il était lui aussi chrétien et fut exécuté avec lui. Comme son nom était inconnu, il fut appelé Adauctus, « celui qui s’est ajouté ». Les deux martyrs furent ensevelis dans le cimetière de Commodilla, sur la Via Ostiensis, où le pape Damase orna leur tombe d’une inscription et où une fresque représentant les martyrs est encore conservée dans une basilique souterraine. Leur culte est attesté par le Martyrologe hiéronymien et les anciens sacramentaires. Le calendrier romain traditionnel commémore les saints Félix et Adauctus le 30 août, avec sainte Rose de Lima. Il est distinct des nombreux autres martyrs romains portant le nom de Félix.',
+  '†c. 303'
+),
+(
+  'saint-raymond-nonnatus',
+  'Saint Raymond Nonnat',
+  'Cardinal mercédaire qui s’offrit en otage pour racheter des esclaves chrétiens en Afrique du Nord et eut les lèvres cadenassées pour avoir prêché.',
+  'Raymond naquit à Portell, en Catalogne, vers 1204. Son surnom Nonnat, signifiant « non né », vient de la tradition selon laquelle il aurait été extrait par césarienne après la mort de sa mère en couches. Il entra dans l’ordre de Notre-Dame-de-la-Merci, fondé par saint Pierre Nolasque pour le rachat des captifs, et se rendit lui-même en Afrique du Nord pour participer à ces missions. Selon la tradition, lorsque l’argent destiné aux rançons vint à manquer, il s’offrit comme otage et resta captif en Algérie. Les autorités musulmanes, irritées par le succès de ses conversions au christianisme, lui firent cadenasser les lèvres afin de l’empêcher de prêcher. Il fut finalement racheté et retourna en Espagne, où Grégoire IX le nomma cardinal. Il mourut en 1240 près de Barcelone. Il est invoqué comme saint patron des sages-femmes, des femmes enceintes et des personnes injustement accusées.',
+  'c. 1204–1240'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- SEPTEMBRE
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-lawrence-justinian',
+  'Saint Laurent Justinien',
+  'Premier patriarche de Venise et modèle de sainteté épiscopale, il gouverna son diocèse avec austérité tout en prenant soin des pauvres avec une grande tendresse.',
+  'Laurent Justinien naquit à Venise en 1381 dans une famille patricienne. À l’âge de dix-neuf ans, il entra chez les chanoines réguliers de San Giorgio in Alga, une congrégation austère. Malgré son goût pour la vie cachée, il fut nommé évêque de Castello (Venise) en 1433 et devint le premier patriarche de Venise en 1451. Son gouvernement fut marqué par l’alliance d’une autorité ferme et d’une pauvreté personnelle extrême : il distribuait ses revenus aux pauvres, dormait sur un matelas de paille, jeûnait rigoureusement et composa des œuvres mystiques d’une grande profondeur, notamment Le Lignum Vitae. Il refusa le cardinalat que lui proposait Eugène IV. Il mourut en 1455 et fut canonisé par Alexandre VIII en 1690.',
+  '1381–1455'
+),
+(
+  'saint-hadrian',
+  'Saint Adrien',
+  'Officier de Nicomédie qui, frappé par le courage des chrétiens emprisonnés, embrassa la foi et fut martyrisé vers 306.',
+  'Saint Adrien de Nicomédie était un officier de la cour impériale qui souffrit le martyre vers l’an 306, pendant la persécution de Galère Maximien. Selon ses actes, alors qu’il présidait au procès d’un groupe de chrétiens, il fut tellement frappé par leur constance qu’il déclara partager leur foi. Il fut emprisonné et encouragé par sa jeune épouse Nathalie. Ses membres furent brisés sur une enclume avant qu’il ne soit décapité. Nathalie emporta l’une de ses mains à Byzance, où ses reliques furent ensuite vénérées, et son corps fut plus tard transféré à Rome. L’église Sant’Adriano al Foro, établie par le pape Honorius Ier dans l’ancienne curie du Sénat, lui fut dédiée. La messe stationnale de sa fête y était célébrée. Il est le patron des soldats. Le calendrier romain traditionnel le commémore le 8 septembre, fête de la Nativité de la Vierge Marie.',
+  '†v. 306'
+),
+(
+  'saint-gorgonius',
+  'Saint Gorgon',
+  'Martyr de la persécution de Dioclétien, vénéré à Rome dans le cimetière « entre les deux lauriers », sur la voie Labicane.',
+  'Saint Gorgon est un martyr de la persécution de Dioclétien, mort vers l’an 304. Son culte à Rome, attesté par la Depositio Martyrum de 354 et le Martyrologe de saint Jérôme, était centré sur son tombeau dans le cimetière ad duas lauros, sur la voie Labicane, que le pape Damase honora d’une inscription. Il a traditionnellement été identifié au Gorgon mentionné par Eusèbe, officier de la maison impériale à Nicomédie, mis à mort avec Dorothée et Pierre en 303 au début de la persécution, dont le corps aurait ensuite été apporté à Rome. Certains chercheurs estiment toutefois que le martyr romain était une personne distincte. Ses reliques furent transférées à Gorze, en Lorraine, au VIIIe siècle. Le calendrier romain traditionnel le commémore le 9 septembre, dans l’octave de la Nativité de la Vierge Marie.',
+  '†v. 304'
+),
+(
+  'saint-nicholas-of-tolentino',
+  'Saint Nicolas de Tolentino',
+  'Religieux augustinien de Tolentino, célèbre thaumaturge et intercesseur pour les âmes du purgatoire, dont les bras saignèrent miraculeusement.',
+  'Nicolas naquit vers 1245 à Sant’Angelo in Pontano, dans les Marches italiennes. Ses parents l’obtinrent par la prière au sanctuaire de saint Nicolas de Bari, d’où son prénom. Il entra dans l’ordre des Augustins et fut envoyé au couvent de Tolentino, où il passa le reste de sa vie. Son ministère auprès des pauvres, des malades et des pécheurs le rendit célèbre dans toute l’Italie centrale. Il était particulièrement connu pour son intercession en faveur des âmes du purgatoire et pour ses messes nocturnes de réparation. Après sa mort en 1305, ses bras conservés auraient saigné à plusieurs reprises, notamment avant de grandes catastrophes. Eugène IV le canonisa en 1446.',
+  'v. 1245–1305'
+),
+(
+  'saint-hyacinth-martyr',
+  'Saint Hyacinthe',
+  'Martyr romain décapité avec son frère Protus vers 257, dont les restes calcinés furent retrouvés intacts dans leur tombeau en 1845.',
+  'Saint Hyacinthe était un martyr romain du IIIe siècle qui mourut avec son frère saint Protus vers l’an 257, pendant la persécution de Valérien. Leur légende les associe à sainte Eugénie et les présente comme ses serviteurs et compagnons chrétiens, décapités pour leur foi. Leur culte historique est solidement attesté par la Depositio Martyrum de 354, par l’épitaphe du pape Damase et par les itinéraires des pèlerins. Le 21 mars 1845, le tombeau d’Hyacinthe fut découvert encore scellé dans le cimetière de Basilla, sur la voie Salaria. Il contenait ses ossements calcinés enveloppés dans une étoffe précieuse, ainsi qu’une inscription funéraire. Il s’agit de l’un des rares cas de tombeau d’un martyr romain retrouvé intact. Le calendrier romain traditionnel commémore les saints Protus et Hyacinthe le 11 septembre. Il ne doit pas être confondu avec saint Hyacinthe de Cracovie, dominicain, fêté le 17 août.',
+  '†v. 257'
+),
+(
+  'saint-protus',
+  'Saint Protus',
+  'Martyr romain mis à mort avec son frère Hyacinthe vers 257 et enseveli dans le cimetière de Basilla, sur la voie Salaria.',
+  'Saint Protus était un martyr romain qui souffrit avec son frère saint Hyacinthe vers l’an 257, probablement pendant la persécution de Valérien. Leurs actes, de caractère légendaire, les décrivent comme les serviteurs de la jeune chrétienne Eugénie et comme des eunuques décapités pour avoir refusé de sacrifier aux idoles. Ce qui est certain, c’est que leur tombeau dans le cimetière de Basilla, sur l’ancienne voie Salaria, fut vénéré dès une époque ancienne, que le pape Damase composa une épitaphe en leur honneur et que leurs noms figurent dans la Depositio Martyrum de 354. En 1845, l’archéologue Giuseppe Marchi découvrit le tombeau intact d’Hyacinthe, dont l’inscription mentionnait l’inhumation des deux frères. Leurs reliques reposent aujourd’hui dans l’église San Giovanni dei Fiorentini. Le calendrier romain traditionnel commémore les saints Protus et Hyacinthe le 11 septembre.',
+  '†v. 257'
+),
+(
+  'saint-nicomedes',
+  'Saint Nicomède',
+  'Prêtre romain martyr du Ier siècle, battu à mort pour avoir enseveli un chrétien et enterré sur la voie Nomentane.',
+  'Saint Nicomède était un prêtre romain vénéré comme martyr des temps apostoliques, au Ier siècle. Sa légende, qui le relie aux actes des saints Nérée et Achillée, raconte qu’il donna une sépulture au corps de la martyre Félicule. Lorsqu’on lui ordonna de sacrifier aux dieux, il répondit qu’il n’offrait de sacrifice qu’au Dieu tout-puissant qui règne dans les cieux. Il fut alors battu à mort avec des fouets garnis de plomb et son corps fut jeté dans le Tibre. Son disciple Juste le récupéra et l’ensevelit sur la voie Nomentane. Son tombeau, situé près de la Porta Pia, était signalé par une petite catacombe et une basilique mentionnée dans les anciens itinéraires des pèlerins. Son nom figure dans le Martyrologe de saint Jérôme. Une église titulaire de Rome portait également son nom. Le calendrier romain traditionnel le commémore le 15 septembre, avec la fête des Sept Douleurs de la Bienheureuse Vierge Marie.',
+  '†Ier siècle'
+),
+(
+  'saint-euphemia',
+  'Sainte Euphémie',
+  'Vierge martyre de Chalcédoine, mise à mort vers 303, dont la basilique accueillit le quatrième concile œcuménique en 451.',
+  'Sainte Euphémie était une vierge de Chalcédoine, en Bithynie, qui souffrit le martyre vers l’an 303, au début de la persécution de Dioclétien, traditionnellement le 16 septembre. Ses actes racontent qu’elle fut condamnée par le proconsul Priscus pour avoir refusé de participer à une fête en l’honneur d’Arès. Après avoir enduré divers supplices, elle fut finalement tuée par un ours dans l’arène. Son culte est parmi les plus anciens et les plus répandus de la chrétienté : saint Astérios d’Amasée décrivit vers l’an 400 des peintures représentant sa passion. En 451, le concile de Chalcédoine, qui définit les deux natures du Christ, se réunit dans la grande basilique construite au-dessus de son tombeau. Elle devint ainsi une protectrice de la foi orthodoxe. Ses reliques se trouvent aujourd’hui dans l’église patriarcale de Constantinople. Le calendrier romain traditionnel commémore les saintes Euphémie et Lucie ainsi que saint Géminien le 16 septembre, avec les saints Corneille et Cyprien.',
+  '†v. 303'
+),
+(
+  'saint-geminianus',
+  'Saint Géminien',
+  'Martyr commémoré avec Euphémie et Lucie le 16 septembre, qui aurait été converti lors du procès de Lucie et décapité avec elle.',
+  'Saint Géminien est un martyr honoré dans la liturgie romaine le 16 septembre, avec les saintes Euphémie et Lucie. Selon le récit du Martyrologe romain, il était un Romain converti à la foi par l’exemple de Lucie, une veuve âgée, lors de son procès pendant la persécution de Dioclétien, vers l’an 303. Après avoir été baptisé, il fut torturé puis décapité avec elle. Les détails de cette légende ont peu de valeur historique, et l’association de ces deux martyrs avec sainte Euphémie de Chalcédoine est probablement due uniquement à la coïncidence de leurs jours de fête. Son nom figure néanmoins dans les anciens sacramentaires romains et son culte à Rome est attesté depuis une époque ancienne. Le calendrier romain traditionnel commémore les saintes Euphémie et Lucie ainsi que saint Géminien le 16 septembre, avec les saints Corneille et Cyprien. Il ne doit pas être confondu avec saint Géminien, évêque de Modène, fêté le 31 janvier.',
+  '†v. 303'
+),
+(
+  'saint-lucy-of-chalcedon',
+  'Sainte Lucie de Chalcédoine',
+  'Martyre commémorée avec Euphémie et Géminien le 16 septembre, qui aurait souffert à Rome sous Dioclétien.',
+  'Sainte Lucie est une martyre commémorée dans la liturgie romaine le 16 septembre, avec les saints Euphémie et Géminien, auxquels elle est associée depuis le haut Moyen Âge. Selon la légende conservée dans le Martyrologe romain, elle était une veuve romaine âgée, arrêtée pendant la persécution de Dioclétien vers l’an 303. Lors de son procès, elle convertit Géminien, qui était présent, et tous deux furent décapités après avoir enduré de nombreux supplices. Les preuves historiques concernant cette sainte sont limitées. Certains chercheurs pensent qu’elle et Géminien étaient à l’origine des martyrs d’un autre lieu, dont la fête tombait le même jour que celle d’Euphémie, à laquelle ils furent ensuite associés. Le calendrier romain traditionnel commémore les saintes Euphémie et Lucie ainsi que saint Géminien le 16 septembre. Elle doit être distinguée de sainte Lucie de Syracuse, vierge et martyre, dont la fête est célébrée le 13 décembre.',
+  '†v. 303'
+),
+(
+  'saint-joseph-of-cupertino',
+  'Saint Joseph de Cupertino',
+  'Religieux franciscain célèbre pour ses lévitations mystiques pendant la prière, patron des aviateurs, des pilotes et des étudiants en période d’examens.',
+  'Joseph Desa naquit en 1603 à Cupertino, dans les Pouilles, dans une remise située derrière la maison familiale, après que son père eut été emprisonné pour dettes. Enfant lent et maladroit, il fut refusé par les franciscains conventuels et les capucins avant d’être finalement accepté comme garçon d’écurie. Sa piété extraordinaire le conduisit à l’ordination sacerdotale en 1628. Il devint bientôt célèbre dans toute l’Italie pour ses lévitations miraculeuses pendant la messe et la prière. Plus de soixante-dix épisodes auraient été observés par des témoins, parmi lesquels le pape Urbain VIII, l’ambassadeur d’Espagne et Johann Friedrich de Brunswick. Régulièrement examiné par l’Inquisition, dont il fut toujours disculpé, il fut transféré d’un couvent à l’autre afin de limiter les rassemblements provoqués par sa renommée. Il mourut à Osimo en 1663 et fut canonisé par Clément XIII en 1767. Il est le patron des pilotes et des étudiants.',
+  '1603–1663'
+),
+(
+  'saint-eustace',
+  'Saint Eustache',
+  'Général romain autrefois nommé Placide, converti après une vision d’un cerf portant la croix et martyrisé avec son épouse et ses fils vers 118.',
+  'Selon sa légende largement répandue, saint Eustache était un général romain nommé Placide sous l’empereur Trajan. Il se convertit après avoir vu, au cours d’une chasse, un cerf portant une croix lumineuse entre ses bois et entendu la voix du Christ. Baptisé avec son épouse Théopista et ses fils Agapet et Théopiste, il subit la perte de sa fortune et la séparation de sa famille. Rappelé pour diriger l’armée, il remporta une victoire mais refusa ensuite de sacrifier aux dieux. L’empereur Hadrien le condamna alors, avec toute sa famille, à être brûlé dans un taureau de bronze, vers l’an 118. Son culte à Rome est attesté depuis le VIIIe siècle dans l’église Sant’Eustachio, près du Panthéon. Il compte parmi les Quatorze Saints Auxiliaires et est invoqué par les chasseurs. Le calendrier romain traditionnel commémore saint Eustache et ses compagnons le 20 septembre.',
+  '†v. 118'
+),
+(
+  'saint-maurice',
+  'Saint Maurice',
+  'Chef de la légion thébaine, martyrisé avec ses soldats à Agaune, dans les Alpes, vers 287 pour avoir refusé de persécuter les chrétiens.',
+  'Saint Maurice était le commandant de la légion thébaine, une unité de soldats chrétiens recrutés en Haute-Égypte. Il fut martyrisé avec ses hommes à Agaune, aujourd’hui Saint-Maurice, dans le Valais, vers l’an 287, sous l’empereur Maximien. Selon le récit écrit par saint Eucher de Lyon au Ve siècle, la légion refusa de participer à la persécution des chrétiens locaux et de sacrifier aux dieux. Après avoir été décimée à deux reprises, elle fut massacrée jusqu’au dernier homme. Maurice et ses officiers Exupère et Candide encouragèrent leurs compagnons à préférer la mort à l’apostasie. L’évêque Théodore d’Octodure fit construire une église sur leurs restes vers 380. L’abbaye de Saint-Maurice d’Agaune, fondée en 515, perpétue depuis leur mémoire. Il est le patron des soldats et du Saint-Empire romain germanique. Le calendrier romain traditionnel commémore saint Maurice et ses compagnons le 22 septembre, avec saint Thomas de Villeneuve.',
+  '†v. 287'
+),
+(
+  'saint-thomas-of-villanova',
+  'Saint Thomas de Villeneuve',
+  'Religieux augustinien et archevêque de Valence, surnommé le « Père des pauvres » pour avoir consacré tous ses revenus aux nécessiteux.',
+  'Thomas de Villeneuve naquit en 1486 à Fuenllana, en Castille, et grandit à Villanueva de los Infantes. Il étudia à Alcalá et entra dans l’ordre des Augustins en 1516. Après avoir enseigné la philosophie et la théologie et exercé la fonction de provincial, il fut nommé archevêque de Valence en 1544 par Charles Quint, nomination qu’il n’accepta que par obéissance. Ses onze années d’épiscopat furent marquées par une charité généreuse et organisée : il distribuait ses revenus aux mendiants, aux enfants abandonnés, aux malades et au rachat des captifs réduits en esclavage en Afrique du Nord. Il reçut ainsi le surnom de « Père des pauvres ». Ses sermons étaient remarquables par leur profondeur biblique et leur ferveur apostolique. Il mourut en 1555, après avoir distribué jusqu’à son propre lit. Alexandre VII le canonisa en 1658.',
+  '1486–1555'
+),
+(
+  'saint-linus',
+  'Saint Lin',
+  'Deuxième pape et évêque de Rome, successeur immédiat de saint Pierre, vénéré comme martyr.',
+  'Lin est mentionné dans la deuxième lettre de saint Paul à Timothée parmi ceux qui se trouvaient à Rome avec l’apôtre. Irénée de Lyon l’identifie comme le premier successeur de Pierre et de Paul à la tête de l’Église de Rome. Il gouverna l’Église romaine approximativement de 67 à 76 après J.-C., durant l’une des périodes les plus dangereuses des persécutions impériales. La tradition affirme qu’il fut martyrisé. Son nom figure dans le Canon romain de la messe aux côtés de ceux de Clet et de Clément, ce qui témoigne de l’ancienneté de sa vénération. Ses origines demeurent incertaines : selon une tradition, il serait originaire de Toscane et fils d’un homme nommé Herculanus. Ses reliques auraient été conservées près du tombeau de saint Pierre, sur la colline du Vatican.',
+  '†v. 76'
+),
+(
+  'saint-thecla',
+  'Sainte Thècle',
+  'Vierge d’Iconium convertie par la prédication de saint Paul, vénérée depuis l’Antiquité comme la première femme martyre.',
+  'Sainte Thècle d’Iconium est vénérée comme vierge et protomartyre parmi les femmes, disciple de saint Paul au Ier siècle. Son histoire est racontée dans les Actes apocryphes de Paul et de Thècle, rédigés au IIe siècle. Convertie après avoir entendu l’apôtre prêcher à Iconium, elle rompit ses fiançailles et fut condamnée au bûcher, puis livrée aux bêtes à Antioche. Elle fut miraculeusement préservée à chaque occasion. Elle est ainsi appelée martyre en raison des souffrances qu’elle endura, bien qu’elle ne soit pas morte de mort violente. Selon la tradition, elle vécut ensuite en solitaire à Séleucie d’Isaurie, où elle mourut. Son sanctuaire devint l’un des grands centres de pèlerinage de l’Orient. Les Pères de l’Église, notamment les saints Ambroise, Jérôme et Jean Chrysostome, la louèrent grandement. Elle est également mentionnée dans les prières pour les agonisants. Le calendrier romain traditionnel la commémore le 23 septembre, avec le pape saint Lin.',
+  '†Ier siècle'
+),
+(
+  'saint-cyprian-of-antioch',
+  'Saint Cyprien d’Antioche',
+  'Magicien d’Antioche converti par la constance de la vierge Justine, devenu évêque et martyrisé avec elle vers 304.',
+  'Saint Cyprien d’Antioche est honoré comme martyr, mort vers l’an 304 pendant la persécution de Dioclétien. Selon sa légende, déjà connue de saint Grégoire de Nazianze et de l’impératrice Eudocie, il était un célèbre magicien engagé par un jeune païen pour obtenir l’amour de la vierge chrétienne Justine. Lorsque tous ses sortilèges furent réduits à néant par le signe de la croix, il brûla ses livres de magie, reçut le baptême et devint par la suite évêque. Arrêtés ensemble avec Justine, ils furent torturés puis conduits à Nicomédie, où ils furent décapités. Leurs corps furent ensuite apportés à Rome par des marins chrétiens. Le calendrier romain traditionnel commémore les saints Cyprien et Justine le 26 septembre. Il faut soigneusement le distinguer de saint Cyprien, évêque de Carthage, dont la fête est célébrée avec celle de saint Corneille le 16 septembre.',
+  '†v. 304'
+),
+(
+  'saint-justina-of-antioch',
+  'Sainte Justine d’Antioche',
+  'Vierge d’Antioche qui résista aux sortilèges du magicien Cyprien, le convertit au Christ et fut martyrisée avec lui vers 304.',
+  'Sainte Justine était une vierge d’Antioche qui souffrit le martyre vers l’an 304, sous l’empereur Dioclétien, avec saint Cyprien. Selon sa légende, elle était la fille d’un prêtre païen et fut convertie avec ses parents par la prédication d’un diacre nommé Praylius. Elle consacra ensuite sa virginité à Dieu. Un prétendant nommé Aglaïdas engagea le magicien Cyprien pour vaincre sa résistance, mais elle repoussa toutes les attaques de la sorcellerie par la prière et le signe de la croix. Cyprien renonça alors à ses pratiques magiques et devint chrétien. Dénoncés pendant la persécution, tous deux furent torturés à Damas puis décapités à Nicomédie. Leurs reliques furent vénérées à Rome dans le baptistère du Latran. Le calendrier romain traditionnel commémore les saints Cyprien et Justine le 26 septembre. Elle est distincte de sainte Justine de Padoue, vierge martyre, fêtée le 7 octobre.',
+  '†v. 304'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- OCTOBRE
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-placidus',
+  'Saint Placide',
+  'Jeune disciple de saint Benoît, sauvé de la noyade par saint Maur, vénéré comme martyr avec ses compagnons au VIe siècle.',
+  'Saint Placide était le fils du patricien romain Tertullus, qui le confia dès son enfance à saint Benoît, à Subiaco. Saint Grégoire le Grand raconte dans ses Dialogues comment le jeune moine, alors qu’il puisait de l’eau, tomba dans le lac et fut sauvé par saint Maur qui, sur l’ordre de Benoît, courut sur la surface de l’eau pour le tirer de là. Selon une tradition plus tardive, Placide fut envoyé pour fonder un monastère à Messine, en Sicile, où il fut mis à mort avec ses frères Eutyche et Victorin, sa sœur Flavie et une trentaine de compagnons par des pirates, vers l’an 541. Les historiens modernes considèrent le récit de ce martyre comme légendaire, mais la liturgie romaine honore Placide et ses compagnons comme martyrs. Leur fête est célébrée le 5 octobre dans le calendrier romain traditionnel.',
+  '† v. 541'
+),
+(
+  'saint-apuleius',
+  'Saint Apulée',
+  'Martyr honoré à Rome le 7 octobre avec saint Marcellus, présenté par la légende comme un converti de saint Pierre.',
+  'Saint Apulée est un martyr commémoré à Rome avec saint Marcellus le 7 octobre. Son nom figure dans les plus anciens livres liturgiques romains ainsi que dans le Martyrologe de saint Jérôme, ce qui témoigne de l’ancienneté de son culte, mais aucun récit authentique de sa vie ou de son martyre ne nous est parvenu. Les Actes légendaires des saints Nérée et Achillée en font, avec Marcellus, un ancien disciple de Simon le Magicien, converti au christianisme par l’apôtre Pierre et ayant ensuite donné sa vie pour le Christ. Leurs reliques étaient vénérées à Rome et, au Moyen Âge, on croyait qu’elles reposaient dans l’église Sainte-Marie-in-Via-Lata. Le calendrier romain traditionnel commémore les saints Marcellus et Apulée, martyrs, le 7 octobre, avec les saints Serge et Bacchus, dans le cadre de la fête du Très Saint Rosaire de la Bienheureuse Vierge Marie.',
+  'Martyr'
+),
+(
+  'saint-bacchus',
+  'Saint Bacchus',
+  'Officier romain et compagnon de saint Serge, flagellé à mort pour sa foi en Syrie vers 303.',
+  'Saint Bacchus était un soldat et officier romain, compagnon inséparable de saint Serge, avec lequel il servait sous l’empereur Maximien. Lorsque les deux hommes refusèrent d’entrer dans un temple de Jupiter et d’offrir un sacrifice, ils furent publiquement humiliés : on les promena dans la ville vêtus de vêtements féminins, avant de les envoyer devant Antiochus, gouverneur de l’Euphratésie en Syrie. Bacchus fut si violemment flagellé qu’il mourut sous les coups, à Barbalissos, sur l’Euphrate, vers l’an 303. Selon le récit de sa Passion, il apparut ensuite à Serge pour l’encourager à persévérer jusqu’à la mort. Le culte de Serge et Bacchus se répandit rapidement en Orient et en Occident, et l’empereur Justinien leur consacra une célèbre église à Constantinople. Le calendrier romain traditionnel les commémore le 7 octobre, avec les saints Marcellus et Apulée.',
+  '† v. 303'
+),
+(
+  'saint-marcellus-of-rome-october',
+  'Saint Marcellus',
+  'Martyr vénéré à Rome le 7 octobre avec saint Apulée et honoré depuis l’Antiquité dans la liturgie romaine.',
+  'Saint Marcellus est un martyr honoré à Rome avec saint Apulée le 7 octobre. Peu de renseignements fiables sur lui nous sont parvenus. Selon les Actes légendaires des saints Nérée et Achillée, Marcellus et Apulée étaient des disciples de Simon le Magicien, convertis par la prédication de saint Pierre, puis martyrisés pour leur foi ; leurs corps auraient été ensevelis près de Rome. Leurs noms figurent dans les anciens sacramentaires et martyrologes romains, ce qui montre que leur culte à Rome est très ancien, même si les détails de leur vie ne sont pas historiquement établis. Le calendrier romain traditionnel commémore les saints Marcellus et Apulée, martyrs, le 7 octobre, avec les saints Serge et Bacchus et la fête du Très Saint Rosaire. Ce Marcellus ne doit pas être confondu avec le pape saint Marcellin Ier, commémoré le 16 janvier, ni avec saint Marcellus le centurion.',
+  'Martyr'
+),
+(
+  'saint-mark-pope',
+  'Saint Marc',
+  'Pape pendant quelques mois en 336, fondateur de deux basiliques romaines et défenseur des droits de l’évêque d’Ostie dans l’élection pontificale.',
+  'Saint Marc fut évêque de Rome du 18 janvier au 7 octobre 336, succédant à saint Sylvestre Ier. Né à Rome, il avait probablement servi pendant de nombreuses années parmi le clergé romain sous le pontificat de Sylvestre et pourrait être le Marc mentionné dans une lettre de Constantin. Durant son bref pontificat, on lui attribue la fondation de deux églises : une basilique sur la voie Ardéatine, où il fut enseveli dans le cimetière de Balbina, et une église titulaire dans la ville qui porte encore son nom, San Marco, près du Capitole. On lui attribue également l’octroi du pallium à l’évêque d’Ostie ainsi que le privilège de consacrer les nouveaux papes élus. Il mourut paisiblement et est vénéré comme confesseur. Le calendrier romain traditionnel le commémore le 7 octobre. Il ne doit pas être confondu avec saint Marc l’Évangéliste, dont la fête est célébrée le 25 avril.',
+  '†336'
+),
+(
+  'saint-sergius',
+  'Saint Serge',
+  'Haut officier de l’armée romaine qui confessa le Christ devant l’empereur avec son ami Bacchus et fut décapité à Resafa, en Syrie, vers 303.',
+  'Saint Serge était un officier de l’armée romaine qui aurait occupé une fonction prestigieuse à la cour de l’empereur Maximien, aux côtés de son ami proche saint Bacchus. Lorsqu’ils refusèrent de participer aux sacrifices en l’honneur de Jupiter, leur foi chrétienne fut découverte ; ils furent dépouillés de leurs insignes militaires, vêtus de vêtements féminins et promenés dans les rues en signe de dérision. Ils furent ensuite envoyés devant Antiochus, gouverneur de la province d’Euphratésie, qui les fit cruellement torturer. Après la mort de Bacchus sous les coups de fouet, Serge fut contraint de marcher avec des chaussures garnies de clous, puis finalement décapité à Resafa, vers l’an 303. Resafa, rebaptisée plus tard Sergiopolis, devint l’un des plus grands centres de pèlerinage du christianisme oriental. Le calendrier romain traditionnel commémore les saints Serge, Bacchus, Marcellus et Apulée le 7 octobre.',
+  '† v. 303'
+),
+(
+  'saint-edward-the-confessor',
+  'Saint Édouard le Confesseur',
+  'Dernier roi anglo-saxon d’Angleterre avant la Conquête normande, vénéré pour sa piété, sa justice et la fondation de l’abbaye de Westminster.',
+  'Édouard naquit vers 1003, fils du roi Ethelred le Malavisé. Après plusieurs décennies d’exil en Normandie, il fut rappelé sur le trône d’Angleterre en 1042. Son règne fut marqué par sa piété, son soutien à la réforme de l’Église et sa réputation de thaumaturge et de guérisseur. Il fit reconstruire l’abbaye de Westminster, consacrée peu avant sa mort, en janvier 1066. Bien que sans enfant — la tradition affirme que lui et son épouse Édith vécurent dans la chasteté — il laissa derrière lui un royaume uni. Il mourut le 5 janvier 1066 et fut canonisé par Alexandre III en 1161. Sa dépouille fut transférée dans un sanctuaire de l’abbaye de Westminster en 1163 par Thomas Becket, où elle repose encore aujourd’hui.',
+  '1003–1066'
+),
+(
+  'saint-hilarion',
+  'Saint Hilarion',
+  'Père du monachisme palestinien et disciple de saint Antoine le Grand, qui introduisit la vie érémitique d’Égypte en Terre sainte.',
+  'Hilarion naquit vers 291 près de Gaza, dans une famille païenne. Envoyé à Alexandrie pour y recevoir une éducation, il y découvrit le christianisme et se convertit. Ayant entendu parler de saint Antoine le Grand en Égypte, il lui rendit visite, puis retourna en Palestine pour mener une vie d’ermite dans le désert près de Gaza. Sa sainteté attira de nombreux disciples et il devint le fondateur du monachisme palestinien. Sa renommée se répandit dans tout l’Orient, et saint Jérôme écrivit sa biographie, le présentant comme l’égal d’Antoine. Dérangé par les pèlerins et l’attention qu’il suscitait, il changea plusieurs fois de lieu de retraite, notamment en Égypte, en Dalmatie et à Chypre, toujours à la recherche de la solitude. Il mourut à Chypre vers 371. Sa vie est principalement connue grâce à la Vie d’Hilarion de saint Jérôme.',
+  'v. 291–371'
+),
+(
+  'saint-ursula',
+  'Sainte Ursule',
+  'Vierge martyre de Cologne, présentée par la légende comme une princesse britannique massacrée avec ses compagnes par les Huns vers 383.',
+  'Sainte Ursule est vénérée comme vierge martyre à Cologne, où une inscription des IVe ou Ve siècles mentionne la reconstruction d’une église en l’honneur de saintes vierges martyrisées en ce lieu. La légende, qui prit une ampleur considérable au Moyen Âge, fait d’Ursule la fille d’un roi chrétien de Bretagne qui, pour retarder un mariage qu’elle ne souhaitait pas, entreprit un pèlerinage à Rome avec une grande troupe de jeunes filles, traditionnellement au nombre de onze mille. Sur le chemin du retour, en descendant le Rhin, elles auraient été massacrées par les Huns à Cologne, Ursule elle-même étant tuée d’une flèche, vers l’an 383. La dévotion à sainte Ursule se répandit largement et, en 1535, sainte Angèle Mérici plaça son nouvel institut religieux, les Ursulines, sous son patronage. Le calendrier romain traditionnel commémore sainte Ursule et ses compagnes, vierges et martyres, le 21 octobre, avec saint Hilarion.',
+  '† v. 383'
+),
+(
+  'saint-chrysanthus',
+  'Saint Chrysanthe',
+  'Martyr romain d’origine alexandrine qui convertit son épouse Daria et fut enseveli vivant avec elle sur la voie Salaria vers 283.',
+  'Saint Chrysanthe était, selon ses Actes, le fils d’un noble Égyptien nommé Polémius, qui s’installa à Rome sous l’empereur Numérien. Après avoir lu les Évangiles, il fut instruit et baptisé par un prêtre nommé Carpophore. Pour le détourner du christianisme, son père organisa son mariage avec Daria, une prêtresse païenne de Minerve réputée pour son savoir ; au lieu de cela, Chrysanthe convertit son épouse et les deux décidèrent de vivre dans la continence et de se consacrer à la conversion d’autres personnes au Christ. Dénoncés au tribun Claude, qui se convertit lui-même avec toute sa maison, ils furent finalement condamnés et ensevelis vivants dans une sablière sur la voie Salaria, vers l’an 283. Leur tombe devint un sanctuaire vénéré, visité notamment par saint Grégoire de Tours. Le calendrier romain traditionnel commémore les saints Chrysanthe et Daria, martyrs, le 25 octobre.',
+  '† v. 283'
+),
+(
+  'saint-daria',
+  'Sainte Daria',
+  'Prêtresse païenne de Rome convertie par son époux Chrysanthe, ensevelie vivante avec lui comme martyre vers 283.',
+  'Sainte Daria était une jeune Romaine qui aurait été prêtresse de Minerve. Elle fut donnée en mariage à Chrysanthe dans l’espoir de le ramener au paganisme. Au contraire, il la convertit à la foi chrétienne et le couple vécut dans la chasteté, se consacrant à la prière et à l’instruction d’autrui. L’apostolat de Daria auprès des femmes de Rome attira l’attention des autorités. Selon ses Actes, elle fut enfermée dans un lieu de prostitution, où elle fut protégée par un lion échappé de l’amphithéâtre. Après d’autres supplices, elle et Chrysanthe furent condamnés à être ensevelis vivants dans une sablière sur la voie Salaria, vers l’an 283. Leurs reliques furent ensuite transférées et sont vénérées en plusieurs endroits, notamment à Reggio d’Émilie. Le calendrier romain traditionnel commémore les saints Chrysanthe et Daria, martyrs, le 25 octobre.',
+  '† v. 283'
+),
+(
+  'saint-evaristus',
+  'Saint Évariste',
+  'Cinquième successeur de saint Pierre, évêque de Rome de 97 à 107 environ, vénéré comme martyr.',
+  'Saint Évariste fut le cinquième évêque de Rome, succédant à saint Clément Ier et gouvernant l’Église pendant environ huit ans, de 97 à 107 environ, sous les règnes de l’empereur Trajan. Selon le Liber Pontificalis, il était Grec et fils d’un Juif originaire de Bethléem. La même source lui attribue la division de Rome en paroisses ou églises titulaires confiées à des prêtres, ainsi que la nomination de sept diacres pour assister l’évêque, bien que ces indications reflètent probablement une organisation plus tardive. Rien de certain n’est connu sur les circonstances de sa mort, mais la tradition romaine le vénère comme martyr et affirme qu’il fut enseveli près de saint Pierre, sur la colline du Vatican. Le calendrier romain traditionnel le commémore le 26 octobre. Il ne doit pas être confondu avec d’autres évêques anciens portant le même nom.',
+  '† v. 107'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- NOVEMBRE
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-felicity-of-rome',
+  'Sainte Félicité de Rome',
+  'Veuve romaine et martyre, mère des Sept Saints Frères, mise à mort après avoir assisté à l’exécution de ses fils.',
+  'Félicité était une riche veuve romaine qui, selon les Actes de son martyre, se consacra à la prière et aux bonnes œuvres après la mort de son époux. Elle éleva ses sept fils dans la foi chrétienne. Dénoncée à l’empereur Antonin le Pieux par des prêtres païens, elle fut conduite devant le préfet Publius avec ses fils et les exhorta à demeurer fermes dans la foi plutôt qu’à sacrifier aux dieux. Elle assista à la mort de chacun d’eux : Janvier, Félix, Philippe, Sylvain, Alexandre, Vital et Martial. Quelques mois plus tard, vers 165, elle fut elle-même décapitée. Elle fut ensevelie dans le cimetière de Maximus, sur la Via Salaria. À distinguer de sainte Félicité de Carthage, compagne de sainte Perpétue, elle était commémorée dans le calendrier romain traditionnel le 23 novembre, tandis que ses fils étaient honorés le 10 juillet.',
+  '†v. 165'
+),
+(
+  'saint-agricola-of-bologna',
+  'Saint Agricola de Bologne',
+  'Noble chrétien de Bologne, crucifié vers 304 après le martyre de son esclave Vital, qu’il avait conduit à la foi.',
+  'Saint Agricola était un chrétien de noble naissance de Bologne qui, durant la persécution de Dioclétien, vers 304, fut arrêté avec son esclave Vital, qu’il avait instruit dans la foi chrétienne. Les persécuteurs firent d’abord mourir Vital dans d’atroces supplices, espérant que ce spectacle ébranlerait la résolution d’Agricola. Mais celui-ci demeura ferme dans la foi et fut mis à mort par crucifixion, son corps étant transpercé de nombreux clous. Les deux martyrs furent ensevelis ensemble dans le cimetière juif de Bologne. En 393, saint Ambroise, présent dans la ville pour la consécration d’un évêque, découvrit leurs restes et en transféra une partie à Florence, où il les déposa dans une église construite par la veuve Juliana. Il raconta leur histoire dans son ouvrage sur la virginité. Leur basilique de Bologne fait aujourd’hui partie du complexe de Santo Stefano. Le calendrier romain traditionnel commémore les saints Vital et Agricola le 4 novembre.',
+  '†v. 304'
+),
+(
+  'saint-vitalis-of-bologna',
+  'Saint Vital de Bologne',
+  'Esclave de saint Agricola et martyr de Bologne sous Dioclétien vers 304, dont les reliques furent découvertes par saint Ambroise.',
+  'Saint Vital de Bologne était un esclave au service d’Agricola, un chrétien de Bologne avec lequel il partagea la foi et la couronne du martyre durant la persécution de Dioclétien, vers 304. Vital fut martyrisé le premier, après avoir enduré de tels supplices que, selon les paroles de saint Ambroise, aucune partie de son corps ne demeurait sans blessure. Son maître Agricola fut ensuite crucifié. Leurs corps furent ensevelis dans le cimetière juif de la ville et découverts par saint Ambroise en 393, qui emporta une partie de leurs reliques à Florence avant de raconter leur martyre dans son traité sur la virginité. Saint Paulin de Nole obtint également une partie de leurs reliques. Le calendrier romain traditionnel commémore les saints Vital et Agricola le 4 novembre, avec saint Charles Borromée. Ce saint Vital doit être distingué de saint Vital de Ravenne, célébré le 28 avril.',
+  '†v. 304'
+),
+(
+  'saint-theodore-tiro',
+  'Saint Théodore Tiron',
+  'Jeune soldat de l’armée romaine qui incendia un temple de Cybèle et fut brûlé vif à Amasea, dans le Pont, vers 306.',
+  'Saint Théodore Tiron, dont le surnom signifie « la jeune recrue », était un jeune soldat récemment enrôlé dans la légion romaine stationnée à Amasea, dans le Pont. Lorsque les édits de Galère et de Maximin imposèrent aux soldats de sacrifier aux dieux, il confessa ouvertement sa foi chrétienne. Après avoir obtenu un délai pour réfléchir, il mit le feu au temple de Cybèle, la mère des dieux. Il fut alors torturé et, demeurant inébranlable, brûlé vif dans une fournaise vers 306. Son corps fut transporté à Euchaita, qui devint un important centre de pèlerinage, et saint Grégoire de Nysse prononça un panégyrique dans son sanctuaire. Son culte se répandit très tôt en Occident, où une église lui fut consacrée à Rome, au pied du Palatin. Le calendrier romain traditionnel le commémore le 9 novembre, avec la dédicace de l’Archibasilique du Très-Saint-Sauveur. Il doit être distingué de saint Théodore Stratilate, le général.',
+  '†v. 306'
+),
+(
+  'saint-nympha',
+  'Sainte Nymphe',
+  'Vierge et martyre de Palerme, en Sicile, honorée à Rome avec les saints Tryphon et Respice.',
+  'Sainte Nymphe est une vierge martyre vénérée à Palerme, en Sicile, dont elle est l’une des patronnes. Selon une tradition, elle aurait subi le martyre dans sa ville natale au IVe siècle, durant la persécution de Dioclétien. Une autre version raconte qu’elle aurait fui la Sicile lors des invasions gothiques et serait morte en Italie, près de Savone, au VIe siècle. Ses reliques furent transportées à Rome et, au Moyen Âge, déposées dans l’église du Saint-Esprit de Sassia avec celles des saints Tryphon et Respice. Les trois saints furent ainsi célébrés le même jour, bien que leurs vies n’aient aucun lien historique. Le calendrier romain traditionnel commémore les saints Tryphon, Respice et Nymphe le 10 novembre, au sein de la fête de saint André Avellin. À Palerme, sa fête est également célébrée localement avec celles des autres patronnes de la ville.',
+  'IVe siècle'
+),
+(
+  'saint-respicius',
+  'Saint Respice',
+  'Martyr honoré avec saint Tryphon, qui aurait été un tribun converti par la constance de Tryphon durant la persécution de Dèce, vers 250.',
+  'Saint Respice est un martyr honoré avec saint Tryphon. Selon une version tardive des Actes de Tryphon, il était un tribun romain présent lors du procès de Tryphon à Nicée. Ému par le courage du jeune martyr face aux tortures, il se déclara chrétien et fut exécuté avec lui vers 250, durant la persécution de Dèce. Son nom ne figure pas dans les plus anciens récits grecs de la vie de Tryphon, et les historiens estiment que leur association pourrait provenir de la vénération commune de leurs reliques. Au Moyen Âge, ses reliques, avec celles de Tryphon et de la vierge Nymphe, furent conservées à Rome dans l’église du Saint-Esprit de Sassia, contribuant à répandre leur culte commun en Occident. Le calendrier romain traditionnel commémore les saints Tryphon, Respice et Nymphe le 10 novembre, avec saint André Avellin.',
+  '†v. 250'
+),
+(
+  'saint-tryphon',
+  'Saint Tryphon',
+  'Jeune chrétien de Phrygie, gardien d’oies, martyrisé à Nicée durant la persécution de Dèce, vers 250.',
+  'Saint Tryphon était un jeune chrétien originaire du village de Campsada, près d’Apamée, en Phrygie. Selon la tradition, il gardait des oies et possédait depuis son enfance le don de guérir les malades et de chasser les démons. Durant la persécution de Dèce, il fut arrêté, conduit à Nicée, en Bithynie, et traduit devant le préfet Aquilin. Ayant refusé de sacrifier aux idoles, il fut torturé, traîné à travers la ville en plein hiver, puis condamné à être décapité. Il mourut vers 250 avant que le glaive ne puisse tomber. Son culte devint très populaire en Orient, où il est invoqué comme patron des jardiniers et protecteur contre les nuisibles. À Rome, ses reliques furent vénérées avec celles de Respice et de Nymphe dans l’église du Saint-Esprit de Sassia. Le calendrier romain traditionnel commémore les saints Tryphon, Respice et Nymphe le 10 novembre, avec saint André Avellin.',
+  '†v. 250'
+),
+(
+  'saint-mennas',
+  'Saint Menas',
+  'Soldat égyptien de l’armée romaine, décapité pour sa foi vers 309, dont le sanctuaire dans le désert libyen devint un grand centre de pèlerinage.',
+  'Saint Menas était un chrétien égyptien qui servait comme soldat dans l’armée romaine en Phrygie. Lorsque la persécution de Dioclétien éclata, il quitta l’armée et se retira dans le désert. À l’occasion de jeux publics organisés à Cotyaeum, il se présenta toutefois pour proclamer ouvertement sa foi. Il fut torturé puis décapité vers 309. Son corps fut ramené en Égypte et enseveli dans le désert de Maréotis, au sud-ouest d’Alexandrie. Une grande basilique et une cité, Abou Mena, se développèrent autour de son tombeau. Les pèlerins rapportaient de son sanctuaire de petites fioles d’argile contenant de l’huile ou de l’eau, retrouvées dans tout le bassin méditerranéen. Il est l’un des saints les plus populaires de l’Église copte. Le calendrier romain traditionnel le commémore le 11 novembre, avec saint Martin de Tours.',
+  '†v. 309'
+),
+(
+  'saint-didacus-of-alcala',
+  'Saint Didace d’Alcalá',
+  'Frère lai franciscain qui vécut auprès des humbles et des pauvres, célèbre pour ses guérisons miraculeuses et sa réputation de sainteté.',
+  'Didace d’Alcalá, dont Diego est le nom espagnol et Didacus la forme latine, naquit vers 1400 à San Nicolás del Puerto, en Andalousie. Il entra dans l’ordre franciscain comme frère lai, sans jamais rechercher l’ordination sacerdotale. Il exerça son apostolat missionnaire dans les îles Canaries, puis dans différents couvents d’Espagne. Sa vie fut marquée par une simplicité radicale, le travail manuel et la prière contemplative. Affecté au couvent d’Alcalá de Henares, il prit soin des malades avec une grande tendresse. Il y mourut le 12 novembre 1463. Son corps demeura incorrompu et, en 1562, le prince Don Carlos d’Espagne aurait été guéri d’une grave blessure à la tête après que le corps du saint eut été placé près de lui. Le pape Pie V le canonisa en 1588.',
+  'v. 1400–1463'
+),
+(
+  'saint-gregory-thaumaturgus',
+  'Saint Grégoire le Thaumaturge',
+  'Évêque de Néocésarée dans le Pont, disciple d’Origène, dont les nombreux miracles lui valurent le surnom de « Thaumaturge ».',
+  'Grégoire naquit vers 213 dans une famille païenne de la noblesse de Néocésarée, aujourd’hui Niksar, en Turquie. Il étudia auprès d’Origène à Césarée, où ce grand maître le conduisit à la conversion chrétienne. De retour dans le Pont, il accepta à contrecœur l’épiscopat et entreprit l’évangélisation de la région. Selon la tradition, il ne trouva que dix-sept chrétiens à Néocésarée à son arrivée et n’y laissa que dix-sept païens à sa mort. Les miracles qui lui sont attribués — déplacement d’une montagne, détournement d’un fleuve et guérison des malades — lui valurent son surnom de Thaumaturge, c’est-à-dire « faiseur de merveilles ». Il rédigea un célèbre symbole de foi, l’une des premières formulations personnelles de la doctrine trinitaire, et bénéficia d’une vision de la Vierge Marie et de saint Jean l’Évangéliste. Grégoire de Nysse écrivit sa biographie, le présentant comme le plus grand évêque d’Orient après l’époque apostolique.',
+  'v. 213–270'
+),
+(
+  'saint-felix-of-valois',
+  'Saint Félix de Valois',
+  'Ermite français et cofondateur, avec saint Jean de Matha, de l’Ordre de la Très Sainte Trinité pour le rachat des captifs.',
+  'Félix de Valois serait né vers 1127 et aurait appartenu, selon la tradition, à la famille royale de France. Il mena une vie d’ermite dans la forêt de Cerfroid, près de Meaux, où saint Jean de Matha le découvrit vers 1193. Ensemble, ils eurent une vision d’un cerf blanc portant une croix rouge et bleue, symbole trinitaire, qu’ils interprétèrent comme un signe du ciel les appelant à fonder un ordre consacré au rachat des chrétiens captifs des Maures. Se rendant à Rome, ils obtinrent en 1198 l’approbation du pape Innocent III pour l’Ordre de la Très Sainte Trinité. Félix contribua à établir la première maison trinitaire à Cerfroid et poursuivit une vie contemplative au sein de l’ordre. Il mourut vers 1212. Les Trinitaires le considèrent comme leur cofondateur avec saint Jean de Matha.',
+  'v. 1127–1212'
+),
+(
+  'saint-chrysogonus',
+  'Saint Chrysogone',
+  'Martyr romain décapité à Aquilée sous Dioclétien vers 304, dont le nom figure dans le Canon romain de la messe.',
+  'Saint Chrysogone était un chrétien romain qui, selon ses Actes légendaires, fut le maître et le guide spirituel de sainte Anastasie, à laquelle il adressa des lettres d’encouragement durant ses souffrances. Arrêté pendant la persécution de Dioclétien, il fut emprisonné à Rome, puis conduit à Aquilée, où il comparut devant l’empereur lui-même. Ayant refusé de sacrifier aux dieux, il fut décapité et son corps jeté à la mer. Le prêtre Zoïle le retrouva. Sa mort est située vers 304. Son culte est très ancien : une église titulaire lui est consacrée dans le Trastevere, San Crisogono, dont les origines remontent aux IVe ou Ve siècles. Son nom est inscrit dans le Canon romain de la messe parmi les martyrs invoqués après la consécration. Le calendrier romain traditionnel le commémore le 24 novembre, avec saint Jean de la Croix.',
+  '†v. 304'
+),
+(
+  'saint-peter-of-alexandria',
+  'Saint Pierre d’Alexandrie',
+  'Évêque d’Alexandrie à partir de 300, adversaire d’Arius et auteur de canons pénitentiels, décapité en 311 lors de la persécution de Dioclétien.',
+  'Saint Pierre devint évêque d’Alexandrie en 300, succédant à Théonas, et gouverna l’Église d’Égypte pendant toute la grande persécution. Il fit preuve de modération envers les chrétiens qui avaient renié leur foi, en promulguant en 306 une série de canons pénitentiels qui furent ensuite reçus dans le droit de l’Église orientale. Il s’opposa également au rigorisme de Mélèce de Lycopolis, qu’il déposa. Il excommunia aussi Arius, alors diacre, ayant perçu les dangers de son enseignement. Après avoir gouverné son troupeau dans la clandestinité pendant les années les plus difficiles, il fut arrêté sur ordre de l’empereur Maximin Daïa et décapité en novembre 311, sans procès. En Orient, il est appelé « le sceau des martyrs », car il fut le dernier à mourir à Alexandrie durant cette persécution. Le calendrier romain traditionnel le commémore le 26 novembre, avec saint Sylvestre l’Abbé. Il doit être distingué de Pierre II, évêque d’Alexandrie à une époque ultérieure.',
+  '†311'
+),
+(
+  'saint-sylvester-gozzolini',
+  'Saint Sylvestre Guzzolini',
+  'Fondateur des bénédictins silvestrins, qui abandonna la vie canoniale pour se retirer dans la solitude du mont Fano après avoir médité devant un cadavre.',
+  'Sylvestre Guzzolini naquit en 1177 à Osimo, dans les Marches. Il étudia le droit canonique et la théologie à Bologne et à Padoue, puis devint chanoine de la cathédrale d’Osimo. Un sermon sur la corruption du clergé le troubla profondément ; la vue du cadavre en décomposition d’un évêque renforça son rejet des ambitions mondaines. Vers 1227, il se retira dans la solitude du mont Fano, près de Fabriano, où des disciples se rassemblèrent autour de lui. En 1231, il les organisa en une congrégation bénédictine soumise à une règle austère, qui prit le nom de congrégation silvestrine. Il la dirigea jusqu’à sa mort en 1267, à l’âge de quatre-vingt-dix ans. La congrégation qu’il fonda existe encore aujourd’hui et possède des monastères en Italie, en Inde, au Sri Lanka et ailleurs. Le pape Clément VIII le canonisa en 1598.',
+  'v. 1177–1267'
+),
+(
+  'saint-saturninus-of-toulouse',
+  'Saint Saturnin de Toulouse',
+  'Premier évêque et martyr de Toulouse, traîné à la mort par un taureau au IIIe siècle, l’un des premiers évangélisateurs de la Gaule.',
+  'Saturnin, appelé Sernin dans la langue locale, est vénéré comme le premier évêque de Toulouse et l’un des évangélisateurs de la Gaule romaine. Selon la tradition, il fut envoyé depuis Rome au IIIe siècle et fonda la communauté chrétienne de Toulouse. Il subit le martyre vers 257, sous le règne de Dèce ou de Valérien. Sa mort fut particulièrement tragique : il fut traîné dans les escaliers du Capitole de Toulouse par un taureau conduit pour un sacrifice, se fracturant le crâne et étant démembré. L’imposante basilique romane Saint-Sernin de Toulouse, l’une des principales églises de pèlerinage sur le chemin de Compostelle, fut construite au-dessus de son tombeau et porte son nom. Il est le saint patron de Toulouse.',
+  '†v. 257'
+),
+(
+  'saint-andrew-avellino',
+  'Saint André Avellin',
+  'Prêtre théatin de Naples, maître des novices et mystique, mort à l’autel alors qu’il célébrait la messe.',
+  'Lancelot Avellino naquit en 1521 à Castronuovo, en Basilicate. Il exerça le droit avant d’être ordonné prêtre. Après avoir manqué à une promesse par légèreté, il résolut de ne plus jamais prononcer de mensonge. Cette résolution le conduisit à entrer dans l’ordre des théatins à Naples en 1556, où il prit le nom d’André. Il devint un célèbre directeur spirituel et accompagna de nombreuses âmes, notamment saint Charles Borromée, qui le fit venir à Milan. De retour à Naples, il passa plusieurs décennies comme maître des novices et prédicateur, attirant de grandes foules. On lui attribuait le don de lire dans les consciences et celui de prophétie. Le 10 novembre 1608, alors qu’il commençait la messe, il fut frappé d’une attaque et mourut devant l’autel, une mort qu’il avait longtemps annoncée et désirée. Le pape Alexandre VIII le canonisa en 1712.',
+  '1521–1608'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+
+-- DÉCEMBRE
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'fr', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-giles-abbot',
+  'Saint Gilles',
+  'Ermite provençal du VIIe siècle, patron des pauvres, des infirmes et des exclus, dont le sanctuaire du sud de la France devint un important lieu de pèlerinage.',
+  'Gilles, appelé Aegidius en latin, était, selon la tradition, un Grec ou un Athénien de noble naissance qui vint en Gaule à la fin du VIIe siècle pour mener une vie d’ermite. Il s’établit dans une forêt près de l’embouchure du Rhône, où il vécut de nombreuses années dans la solitude, nourri, disait-on, par le lait d’une biche. La fuite de celle-ci devant des chasseurs conduisit un roi wisigoth jusqu’à l’ermite. Le respect que le souverain lui témoigna entraîna la fondation d’un monastère sur les lieux, dont Gilles devint l’abbé. Il mourut vers 710. Son tombeau, à Saint-Gilles-du-Gard en Languedoc, devint l’un des grands centres de pèlerinage de l’Europe médiévale, fréquenté par des milliers de pèlerins en route vers Compostelle. Il était particulièrement invoqué pour les pauvres, les infirmes, les lépreux et les nourrices. Il compte parmi les quatorze saints auxiliaires.',
+  'v. 640–710'
+),
+(
+  'saint-bibiana',
+  'Sainte Bibiane',
+  'Vierge et martyre romaine du IVe siècle, attachée à une colonne et battue à mort, patronne des personnes épileptiques et souffrant de maux de tête.',
+  'Bibiane, également appelée Viviane, était une jeune chrétienne romaine qui subit le martyre, selon la tradition, vers 363, durant la persécution de Julien l’Apostat. Ses Actes racontent la destruction de sa famille : son père Flavien, ancien préfet, fut marqué au fer rouge et abandonné à la mort ; sa mère Dafrose fut décapitée ; Bibiane et sa sœur Démétria furent privées de ressources afin de les contraindre à renier leur foi par la misère. Démétria mourut de saisissement aux pieds du juge. Bibiane fut attachée à une colonne et battue avec des fouets garnis de plomb jusqu’à ce que mort s’ensuive. Le pape Simplice fit construire une basilique sur son lieu de sépulture, sur la colline de l’Esquilin. Le pape Urbain VIII la restaura en 1625 et commanda à Bernin la célèbre statue de la sainte qui s’y trouve encore. Elle est invoquée contre les maux de tête et l’épilepsie.',
+  '†v. 363'
+),
+(
+  'saint-sabbas',
+  'Saint Sabas',
+  'Moine cappadocien, fondateur de la Grande Laure près de Jérusalem et organisateur du monachisme palestinien, mort en 532 à l’âge de quatre-vingt-treize ans.',
+  'Saint Sabas, surnommé le Sanctifié, naquit en 439 à Mutalasca, en Cappadoce. Il entra au monastère dès son enfance, se rendit en Palestine à l’âge de dix-huit ans et vécut sous la direction de saint Euthyme, avant de devenir ermite dans la vallée du Cédron. Les disciples qui se rassemblèrent autour de lui formèrent la Grande Laure, fondée en 483 et connue plus tard sous le nom de Mar Saba, qui est encore habitée aujourd’hui. En 492, le patriarche de Jérusalem le nomma archimandrite de tous les ermites de Palestine. Sabas fonda plusieurs autres monastères, défendit le concile de Chalcédoine contre les monophysites et se rendit à deux reprises à Constantinople pour plaider auprès des empereurs en faveur de l’Église de Palestine. Il mourut le 5 décembre 532. La règle monastique, ou Typikon, associée à sa laure, contribua à façonner la liturgie de l’Église byzantine. Le calendrier romain traditionnel le commémore comme abbé le 5 décembre. Il doit être distingué de saint Sabas le Goth, martyr.',
+  '439–532'
+),
+(
+  'saint-melchiades',
+  'Saint Miltiade',
+  'Pape d’origine africaine de 311 à 314, témoin de la paix de l’Église sous Constantin et président du premier synode romain contre les donatistes.',
+  'Saint Miltiade, également appelé Melchiade, était originaire d’Afrique et devint évêque de Rome le 2 juillet 311, après une vacance du siège consécutive à la mort d’Eusèbe. Son pontificat coïncida avec la fin des persécutions : l’édit de tolérance de Galère fut suivi de la victoire de Constantin au pont Milvius en 312 et de la restitution des biens confisqués à l’Église. Constantin lui donna le palais du Latran. En octobre 313, Miltiade y présida un synode d’évêques qui condamna Donat et reconnut Cécilien comme évêque légitime de Carthage, inaugurant ainsi la longue controverse donatiste. Il mourut le 10 janvier 314 et fut enseveli dans le cimetière de Callixte. Bien qu’il soit mort en paix, la liturgie romaine lui attribua longtemps le titre de martyr en raison des souffrances endurées pendant les persécutions. Le calendrier romain traditionnel le commémore le 10 décembre. Saint Augustin le loua comme un véritable fils de la paix.',
+  '†314'
+),
+(
+  'saint-anastasia',
+  'Sainte Anastasie',
+  'Matrone romaine martyrisée à Sirmium sous Dioclétien, commémorée à la deuxième messe de Noël et nommée dans le Canon romain.',
+  'Anastasie était, selon la tradition, une noble Romaine mariée à un païen, qui consacra sa vie à secourir les chrétiens emprisonnés durant la persécution de Dioclétien. Arrêtée en raison de sa foi, elle fut conduite à Sirmium, en Pannonie, où elle fut brûlée vive vers 304. Ses reliques furent ensuite transportées à Constantinople et son culte se répandit largement en Orient et à Rome, où l’église titulaire de Sant’Anastasia, au pied du mont Palatin, porte son nom. Comme la cour byzantine célébrait sa fête le 25 décembre, le pape qui se rendait dans son église pour la messe de l’aurore le jour de Noël lui accorda une commémoration particulière. Celle-ci demeure dans la deuxième messe de Noël. Elle est également nommée dans le Nobis quoque peccatoribus du Canon romain. Veuve plutôt que vierge, elle est honorée simplement comme martyre.',
+  '†v. 304'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
 
 COMMIT;
