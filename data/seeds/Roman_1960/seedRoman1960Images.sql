@@ -35,7 +35,7 @@ INSERT INTO images (
 
 ('/images/saints/Roman1960/saint-hyginus.webp', 'Saint Hyginus', 'painting', 'Saint Hyginus Painting', NULL, NULL, NULL, NULL, NULL, 'Public Domain', NULL),
 
-('/images/saints/Roman1960/saint-felix-of-nola.webp', 'Saint Felix of Nola', 'painting', 'Saint Felix of Nola Painting', NULL, '15th Century', 15, NULL, NULL, 'Public Domain', NULL),
+('/images/saints/Roman1960/saint-felix-of-nola.webp', 'Saint Felix of Nola', 'painting', 'Saint Felix of Nola Painting', 'Camillo Bernardi', '1909', 20, 'Church of San Felice da Nola (Pressano)', NULL, 'Public Domain', NULL),
 
 ('/images/saints/Roman1960/saint-maurus-abbot.webp', 'Saint Maurus, Abbot', 'painting', 'Saint Maurus Painting', 'Valentin Lefebre', '1673', 17, 'Abbey of Santa Giustina', NULL, 'Public Domain', NULL),
 

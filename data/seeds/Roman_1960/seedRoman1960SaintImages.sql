@@ -257,7 +257,7 @@ JOIN (
 
 ('saint-donatus-of-arezzo', '/images/saints/Roman1960/saint-donatus-of-arezzo.webp', 1, TRUE, 'subject'),
 
-('saint-cyriacus-and-companions', '/images/saints/Roman1960/saints-cyriacus-and-companions.webp', 1, TRUE, 'subject'),
+('saint-cyriacus', '/images/saints/Roman1960/saints-cyriacus-and-companions.webp', 1, TRUE, 'subject'),
 
 ('saint-romanus-of-rome', '/images/saints/Roman1960/saint-romanus-of-rome.webp', 1, TRUE, 'subject'),
 
