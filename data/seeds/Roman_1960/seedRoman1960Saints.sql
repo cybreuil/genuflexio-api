@@ -703,6 +703,18 @@ INSERT INTO saints (
   2,
   NULL, NULL, NULL
 ),
+('saint-rufina', 'Saint Rufina',
+  NULL, NULL, NULL, TRUE,
+  257, NULL, NULL, TRUE,
+  3,
+  NULL, NULL, NULL
+),
+('saint-secunda', 'Saint Secunda',
+  NULL, NULL, NULL, TRUE,
+  257, NULL, NULL, TRUE,
+  3,
+  NULL, NULL, NULL
+),
 -- 07/11
 (
   'saint-pius-i', 'Saint Pius I',
@@ -910,7 +922,7 @@ INSERT INTO saints (
 ),
 -- 08/08
 (
-  'saint-cyriacus-and-companions', 'Saint Cyriacus',
+  'saint-cyriacus', 'Saint Cyriacus',
   NULL, NULL, NULL, TRUE,
   303, NULL, NULL, TRUE,
   4,

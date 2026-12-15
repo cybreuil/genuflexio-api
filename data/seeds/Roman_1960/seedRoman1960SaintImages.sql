@@ -202,6 +202,9 @@ JOIN (
 ('saint-felicity-of-rome', 'images/saints/seven-holy-brothers-martyrs.webp', 1, TRUE, 'subject'),
 ('saint-felicity-of-rome', 'images/saints/seven-holy-brothers-martyrs_2.webp', 2, FALSE, 'subject'),
 
+('saint-rufina', 'images/saints/saints-rufina-and-secunda.webp', 1, TRUE, 'subject'),
+('saint-secunda', 'images/saints/saints-rufina-and-secunda.webp', 1, TRUE, 'subject'),
+
 ('saint-pius-i', 'images/saints/saint-pius-i.webp', 1, TRUE, 'subject'),
 ('saint-pius-i', 'images/saints/saint-pius-i_2.webp', 2, FALSE, 'subject'),
 

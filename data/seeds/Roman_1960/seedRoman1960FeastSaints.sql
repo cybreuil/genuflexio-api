@@ -20,9 +20,13 @@ INSERT INTO feast_saints (feast_id, saint_id, role)
 SELECT f.id, s.id, x.role
 FROM (VALUES
 
+('saturday-of-the-virgin', 'saint-mary', 'primary'),
+('commemoration-of-the-seven-sorrows-of-the-blessed-virgin-mary', 'saint-mary', 'primary'),
+
 -- =======================================================
   -- JANUARY
   -- =======================================================
+
 
 -- Circumcision and Octave Day of the Nativity
   -- No individual saint association.
@@ -135,14 +139,12 @@ FROM (VALUES
   ('saint-apollonia', 'saint-apollonia', 'primary'),
 
 -- Saint Basil the Great
-  -- Missing: saint-basil-the-great.
-
+  ('saint-basil-the-great-bishop-confessor-and-doctor', 'saint-basil-the-great', 'primary'),
 -- Saint Bibiana
   ('saint-bibiana-virgin-and-martyr', 'saint-bibiana', 'primary'),
 
 -- Saint Boniface, Bishop and Martyr
-  -- Missing: saint-boniface-bishop (different from Boniface of Tarsus).
-
+	('saint-boniface-bishop-and-martyr', 'saint-boniface', 'primary'),
 -- Saint Boniface, Martyr (May)
   ('saint-boniface-martyr-may', 'saint-boniface-of-tarsus', 'primary'),
 
@@ -217,7 +219,7 @@ FROM (VALUES
   ('saint-gregory-barbarigo-bishop-and-confessor', 'saint-gregory-barbarigo', 'primary'),
 
 -- Saint Gregory Nazianzen
-  -- Missing: saint-gregory-nazianzen.
+  ('saint-gregory-nazianzen-bishop-confessor-and-doctor', 'saint-gregory-nazianzen', 'primary'),
 
 -- Saint Gregory Thaumaturgus
   ('saint-gregory-thaumaturgus-bishop', 'saint-gregory-thaumaturgus', 'primary'),
@@ -226,7 +228,7 @@ FROM (VALUES
   ('saint-hadrian', 'saint-hadrian', 'primary'),
 
 -- Saint Hermenegild
-  -- Missing: saint-hermenegild.
+  ('saint-hermenegild-martyr', 'saint-hermenegild', 'primary'),
 
 -- Saint Hermes
   ('saint-hermes', 'saint-hermes', 'primary'),
@@ -238,7 +240,7 @@ FROM (VALUES
   ('saint-hyginus', 'saint-hyginus', 'primary'),
 
 -- Saint Joachim
-  -- Missing: saint-joachim.
+  ('saint-joachim-father-of-the-blessed-virgin-mary', 'saint-joachim', 'primary'),
 
 -- Saint John Gualbert
   ('saint-john-gualbert-abbot', 'saint-john-gualbert', 'primary'),
@@ -301,7 +303,7 @@ FROM (VALUES
   ('saint-pantaleon', 'saint-pantaleon', 'primary'),
 
 -- Saint Paschal Baylon
-  -- Missing: saint-paschal-baylon.
+  ('saint-paschal-baylon-confessor', 'saint-paschal-baylon', 'primary'),
 
 -- Saint Paul the First Hermit
   ('saint-paul-the-first-hermit-confessor', 'saint-paul-the-first-hermit', 'primary'),
@@ -332,9 +334,9 @@ FROM (VALUES
   -- Missing: other companions.
 
 -- Saint Pontianus
-  -- Missing: saint-pontianus.
+  ('saint-pontianus', 'saint-pontian', 'primary'),
 
--- Saint Praxedes
+  -- Saint Praxedes
   ('saint-praxedes', 'saint-praxedes', 'primary'),
 
 -- Saint Prisca
@@ -390,8 +392,8 @@ FROM (VALUES
 
 -- Saints Cyriacus, Largus and Smaragdus
   ('saints-cyriacus-largus-and-smaragdus', 'saint-cyriacus', 'primary'),
-  ('saints-cyriacus-largus-and-smaragdus', 'saint-largus', 'primary'),
-  ('saints-cyriacus-largus-and-smaragdus', 'saint-smaragdus', 'primary'),
+  -- ('saints-cyriacus-largus-and-smaragdus', 'saint-largus', 'primary'),
+  -- ('saints-cyriacus-largus-and-smaragdus', 'saint-smaragdus', 'primary'),
 
 -- Saints Euphemia, Lucy and Geminianus
   ('saints-euphemia-lucy-and-geminianus-martyrs', 'saint-euphemia', 'primary'),
@@ -399,8 +401,8 @@ FROM (VALUES
   ('saints-euphemia-lucy-and-geminianus-martyrs', 'saint-geminianus', 'primary'),
 
 -- Saints Fabian and Sebastian
-  -- Missing: saint-fabian.
-  -- Missing: saint-sebastian.
+('saints-fabian-and-sebastian-martyrs', 'saint-fabian-pope', 'primary'),
+('saints-fabian-and-sebastian-martyrs', 'saint-sebastian', 'primary'),
 
 -- Saints Faustinus and Jovita
   ('saints-faustinus-and-jovita', 'saint-faustinus-of-brescia', 'primary'),
@@ -408,13 +410,15 @@ FROM (VALUES
 
 -- Saints Felix and Adauctus
   ('saints-felix-and-adauctus', 'saint-adauctus', 'primary'),
-  -- Missing: saint-felix (identity requires clarification).
+  ('saints-felix-and-adauctus', 'saint-felix-of-rome-august', 'primary'),
 
 -- Saints Felix, Simplicius, Faustinus and Beatrix
   ('saints-felix-simplicius-faustinus-and-beatrix', 'saint-simplicius-of-rome', 'primary'),
   ('saints-felix-simplicius-faustinus-and-beatrix', 'saint-faustinus-of-rome', 'primary'),
   ('saints-felix-simplicius-faustinus-and-beatrix', 'saint-beatrix', 'primary'),
-  -- Missing: corresponding Saint Felix.
+-- actaully, it is not saint felix ii but missal for centuries attributed felix here to saint felix-ii,
+-- so we will link to saint-felix-ii-pope instead of a new saint-felix
+  ('saints-felix-simplicius-faustinus-and-beatrix', 'saint-felix-ii-pope', 'primary'),
 
 -- Saints Gervase and Protase
   ('saints-gervase-and-protase', 'saint-gervase', 'primary'),
@@ -426,7 +430,7 @@ FROM (VALUES
 
 -- Saints Hippolytus and Cassian
   ('saints-hippolytus-and-cassian', 'saint-cassian-of-imola', 'primary'),
-  -- Missing: saint-hippolytus.
+  ('saints-hippolytus-and-cassian', 'saint-hippolytus-of-rome', 'primary'),
 
 -- Saints John and Paul
   ('saints-john-and-paul-martyrs', 'saint-john-martyr-of-rome', 'primary'),
@@ -463,7 +467,8 @@ FROM (VALUES
 -- Saints Nereus, Achilleus, Domitilla and Pancras
   ('saints-nereus-achilleus-domitilla-pancras-martyrs', 'saint-domitilla', 'primary'),
   ('saints-nereus-achilleus-domitilla-pancras-martyrs', 'saint-pancras', 'primary'),
-  -- Missing: saint-nereus and saint-achilleus.
+  ('saints-nereus-achilleus-domitilla-pancras-martyrs', 'saint-nereus', 'primary'),
+  ('saints-nereus-achilleus-domitilla-pancras-martyrs', 'saint-achilleus', 'primary'),
 
 -- Saints Primus and Felician
   ('saints-primus-and-felician', 'saint-primus', 'primary'),
@@ -509,7 +514,7 @@ FROM (VALUES
 
 -- Saints Vincent and Anastasius
   ('saints-vincent-and-anastasius-martyrs', 'saint-anastasius-of-persia', 'primary'),
-  -- Missing: saint-vincent.
+  ('saints-vincent-and-anastasius-martyrs', 'saint-vincent-of-saragossa', 'primary'),
 
 -- Saints Vitalis and Agricola
   ('saints-vitalis-and-agricola', 'saint-vitalis-of-bologna', 'primary'),
@@ -543,7 +548,7 @@ FROM (VALUES
   ('saint-timothy-bishop-and-martyr-1962', 'saint-timothy-of-rome', 'primary'),
 
 -- Saint Titus
-  -- Missing: saint-titus.
+  ('saint-titus-bishop-and-confessor', 'saint-titus-of-crete', 'primary'),
 
 -- Saint Ubald
   ('saint-ubald-bishop-and-confessor', 'saint-ubald-of-gubbio', 'primary'),
@@ -563,13 +568,13 @@ FROM (VALUES
 -- Saint Zephyrinus
   ('saint-zephyrinus', 'saint-zephyrinus', 'primary'),
 
--- Saturday of the Blessed Virgin Mary
-  -- Missing: saint-mary.
 
 -- Septuagesima Sunday
   -- Liturgical Sunday, no individual saint.
 
--- Seven Holy Brothers, Martyrs
+-- Seven Holy Brothers, Martyrs with Saints Rufina and Secunda
+  ('seven-holy-brothers-martyrs', 'saint-rufina', 'primary'),
+  ('seven-holy-brothers-martyrs', 'saint-secunda', 'primary'),
   ('seven-holy-brothers-martyrs', 'seven-holy-brothers-martyrs', 'primary'),
 
 -- Seventh Day within the Octave of Christmas
@@ -582,7 +587,7 @@ FROM (VALUES
   -- Liturgical day, no individual saint.
 
 -- Stigmata of Saint Francis
-  -- Missing: saint-francis-of-assisi.
+  ('stigmata-of-saint-francis', 'saint-francis-of-assisi', 'primary'),
 
 -- Forty Holy Martyrs of Sebaste
   -- Missing: individual martyrs.
@@ -603,19 +608,19 @@ FROM (VALUES
   -- Liturgical day, no individual saint.
 
 -- Vigil of Saint John the Baptist
-  -- Missing: saint-john-the-baptist.
+  ('vigil-of-saint-john-the-baptist', 'saint-john-the-baptist', 'primary'),
 
 -- Vigil of Saint Laurence
-  -- Missing: saint-laurence.
+  ('vigil-of-saint-laurence', 'saint-lawrence', 'primary'),
 
 -- Vigil of Saints Peter and Paul
-  -- Missing: saint-peter and saint-paul apostolic entities.
+('vigil-of-saints-peter-and-paul', 'saint-peter-apostle', 'primary'),
+('vigil-of-saints-peter-and-paul', 'saint-paul-apostle', 'primary'),
 
 -- Vigil of the Ascension
-  -- Liturgical day, no individual saint.
-
+('vigil-of-the-ascension', 'saint-mary', 'primary'),
 -- Vigil of the Assumption
-  -- Missing: saint-mary.
+('vigil-of-the-assumption', 'saint-mary', 'primary'),
 
 -- =======================================================
   -- ADDITIONAL INDIVIDUAL FEASTS

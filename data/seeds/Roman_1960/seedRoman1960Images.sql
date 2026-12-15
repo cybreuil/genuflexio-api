@@ -179,6 +179,8 @@ INSERT INTO images (
 ('images/saints/seven-holy-brothers-martyrs.webp', 'The Martyrdom of Saint Felicity and Her Seven Sons', 'painting', 'The Martyrdom of Saint Felicity and Her Seven Sons Painting', 'Francesco Coghetti', '1857', 19, 'Parish Church of Santi Sette Fratelli Martiri in Ranica', NULL, 'Public Domain', NULL),
 ('images/saints/seven-holy-brothers-martyrs_2.webp', 'Saint Felicitas and Her Seven Sons', 'illustration', 'Saint Felicity and Her Seven Sons Illustration', 'Hartmann Schedel', '1493', 15, 'Book: "Nuremberg Chronicle"', NULL, 'Public Domain', NULL),
 
+('images/saints/saints-rufina-and-secunda.webp', 'The Martyrdom of Saints Rufina and Secunda', 'painting', 'Saints Rufina and Secunda Painting', 'Giulio Cesare Procaccini, Il Morazzone and Il Cerano', '1620-1625', 17, 'Pinacoteca di Brera', NULL, 'Public Domain', NULL),
+
 ('images/saints/saint-pius-i.webp', 'Saint Pius I', 'illustration', 'Saint Pius I Illustration', 'Alexis-François Artaud de Montor', '1842', 19, 'Book : "The Lives and Times of the Popes"', NULL, 'Public Domain', NULL),
 ('images/saints/saint-pius-i_2.webp', 'Saint Pius I', 'mosaic', 'Saint Pius I Mosaic', NULL, '19th Century', 19, 'Papal Basilica of Saint Paul Outside the Walls', NULL, 'Public Domain', NULL),
 
