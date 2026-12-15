@@ -119,7 +119,7 @@ INSERT INTO images (
 
 ('images/saints/saint-antoninus-of-florence.webp', 'Saint Antoninus of Florence', 'painting', 'Saint Antoninus of Florence Painting', NULL, '17th Century', 17, NULL, NULL, 'Public Domain', NULL),
 
-('images/saints/saints-grodianus-and-epimachus.webp', 'Saints Grodianus and Epimachus', 'illustration', 'Saints Grodianus and Epimachus Illustration', 'Michael Wolgemut', '1493', 15, 'Book: "Nuremberg Chronicle"', NULL, 'Public Domain', NULL),
+('images/saints/saints-gordianus-and-epimachus.webp', 'Saints Grodianus and Epimachus', 'illustration', 'Saints Grodianus and Epimachus Illustration', 'Michael Wolgemut', '1493', 15, 'Book: "Nuremberg Chronicle"', NULL, 'Public Domain', NULL),
 
 ('images/saints/saint-domitilla.webp', 'Saint Domitilla', 'painting', 'Saint Domitilla Painting', NULL, '15th Century', 15, 'National Museum in Warsaw', NULL, 'Public Domain', NULL),
 
