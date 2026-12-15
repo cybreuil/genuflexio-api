@@ -4213,4 +4213,1341 @@ ON CONFLICT (saint_id, locale_code) DO UPDATE SET
   full_biography = EXCLUDED.full_biography,
   life_label = EXCLUDED.life_label;
 
-COMMIT;
+-- Latina Time
+-- IANUARIUS
+INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+FROM saints s
+JOIN (VALUES
+(
+  'saint-telesphorus',
+  'Sanctus Telesphorus',
+  'Pontifex Romanus et martyr Ecclesiae primitivae, successor Petri saeculi secundi, qui pro fide sua mortem obiit.',
+  'Telesphorus Graecus natione fuit atque Ecclesiam Romanam rexit ab anno circiter 125 usque ad annum 136. Secundum sanctum Irenaeum Lugdunensem, ipse solus inter pontifices saeculi secundi est cuius martyrium historice comprobatur. Pontificatus eius Ecclesiae incrementum inter persecutiones Romanas vidit. Ei tribuitur introductio hymni Gloria in excelsis Deo in Missam atque institutio ieiunii ante Pascha servandi. Sub imperatore Hadriano supplicio affectus est, fidem quam ipse regebat sanguine suo testificans.',
+  '† circa 136'
+),
+(
+  'saint-hyginus',
+  'Sanctus Hyginus',
+  'Pontifex Romanus antiquae Ecclesiae et martyr, qui Ecclesiam Romae rexit circa annos 136–142.',
+  'Hyginus philosophus Graecus fuit, qui nonus Episcopus Romanus factus est, sancto Telesphoro circa annum 136 succedens. Pontificatus eius cum prima ordinatione cleri Romani in diversos gradus atque institutione patrinorum et matrinarum in baptismo coniungitur. Difficultates quoque ob doctrinas magistrorum gnosticorum Romae docentium, inter quos Valentinus et Cerdo, sustinuit. Ex traditione martyr veneratur atque in Martyrologio Romano commemoratur, quamquam testimonia historica de eius martyrio minus certa sunt quam de martyrio praedecessoris eius.',
+  '† circa 142'
+),
+(
+  'saint-felix-of-nola',
+  'Sanctus Felix Nolanus',
+  'Presbyter Nolensis saeculi tertii, qui persecutionem Decianam propter fidem passus est atque circa annum 260 in pace mortuus est.',
+  'Sanctus Felix Nolanus presbyter fuit Nolae, prope Neapolim, saeculo tertio. Secundum narrationem a sancto Paulino Nolano servatam, persecutione Decii comprehensus et tormentis affectus est, sed mirabiliter evasit atque a persequentibus se occultavit donec persecutio finiretur. Humilitatis causa episcopatum Nolanum recusavit atque reliquam vitae suae partem in paupertate egit, circa annum 260 moriens. Quamvis violenta morte non obierit, traditio Romana eum martyrem appellat propter dolores quos pro fide pertulit. Sepulcrum eius Nolae celebris peregrinationis locus factum est. Festum eius die XIV Ianuarii in calendario Romano tradito celebratur, ut commemoratio sancti Felicis presbyteri et martyris, una cum sancto Hilario. Non confundendus est cum sancto Felice Nolano episcopo et martyre, qui die XV Novembris commemoratur.',
+  '† circa 260'
+),
+(
+  'saint-maurus-abbot',
+  'Sanctus Maurus',
+  'Abbas Benedictinus, primus discipulus sancti Benedicti, qui, ut traditur, super aquas ambulavit ut novitium submergendum servaret.',
+  'Maurus circa annum 512 natus est ex nobili familia Romana atque adhuc puer sancto Benedicto Subiaco commissus est. Discipulus dilectissimus sancti patriarchae factus est, qui eum circa annum 543 in Galliam misit ut regulam Benedictinam ibi institueret. Monasterium Glanfeuil, quod hodie Saint-Maur-sur-Loire appellatur, in Gallia fundavit atque Regulam sancti Benedicti per regionem propagavit. Celebris narratio in Dialogis sancti Gregorii Magni refert Maurum, iussu Benedicti, super lacum cucurrisse ut puerum Placidum submergendum eriperet. Hoc miraculum inscius peregit, totum illud magistri sui precibus tribuens. Eius opera ad christianizationem Galliae magnopere contulit. Congregatio Mauristarum Benedictinorum, saeculo decimo septimo condita, nomen eius in honorem accepit.',
+  '512–584'
+),
+(
+  'saint-paul-the-first-hermit',
+  'Sanctus Paulus Primus Eremita',
+  'Primus eremita christianus cuius nomen novimus, qui persecutione Deciana in desertum Aegypti confugit atque ibi solitariam vitam per paene centum annos egit.',
+  'Paulus circa annum 228 in regione Thebaidis Aegypti natus est. Persecutionem Romanam sub Decio fugiens, in desertum se recepit atque speluncam iuxta palmam et fontem invenit. Secundum sanctum Hieronymum, qui eius vitam scripsit, ibi per amplius nonaginta annos in oratione et ieiunio vixit, corvo mirabiliter sustentatus, qui ei cotidie dimidium panis afferebat. Sanctus Antonius Magnus, visione divinitus admonitus, eum iam extrema senectute quaesivit atque paene morientem invenit. Duo magni eremitae breviter convenerunt. Antonius Paulum sepelivit, eum pallio a sancto Athanasio dato involvens; duo leones, ut traditur, sepulcrum effoderunt. Paulus pater vitae eremiticae veneratur, primus qui desertum viam ad Deum sequendi elegit, antequam Antonius eam celebrem redderet.',
+  '228–341'
+),
+(
+  'saint-marcellus-i',
+  'Sanctus Marcellus Primus',
+  'Pontifex Romanus et martyr, qui Ecclesiam persecutione Diocletiani regens controversia de apostasia accusatus est.',
+  'Marcellus Primus Ecclesiae Romanae praefuit ab anno circiter 308 usque ad mortem, tempore gravissimarum persecutionum Romanarum sub Diocletiano. Ecclesia per multos annos pontifice caruerat, atque post electionem suam Marcellus ingens munus suscepit communitatem graviter vexatam ordinandi. A quibusdam, inter quos Donatistae schismatici, accusatus est quod libros sacros tradidisset aut idolis incensum obtulisset persecutionis tempore, quamquam testimonia historica de his accusationibus incerta sunt. Roma expulsus est atque paulo post mortuus, probabiliter propter labores et aerumnas quas pertulerat. Ecclesia eum tamquam martyrem et confessorem honorat. Festum eius commemorat passiones Ecclesiae Romanae sub finem aetatis persecutionum, ante tempora Constantini.',
+  'circa 256–308'
+),
+(
+  'saint-prisca',
+  'Sancta Prisca',
+  'Virgo et martyr Romae ab antiquis temporibus venerata, cuius festum inter antiquissima calendarii Romani numeratur.',
+  'Prisca inter antiquissimas martyres ab Ecclesia Romana veneratas numeratur. In monte Aventino Romae basilica eius nomine dedicata ex saltem saeculo quarto exstitit. Traditio eam puellam Romanam fuisse affirmat, quae fidem christianam confessa est atque, quoniam apostatare recusavit, martyrium passa est, fortasse sub Claudio imperatore vel alio posteriore principe. Quaedam piae traditiones eam cum Aquila et Priscilla Novi Testamenti coniungunt, quamquam historici has personas diversas esse censent. Quamvis multa eius vitae ex narrationibus legendariis proveniant, antiquitas cultus eius indubitata est. In ea fides antiquae communitatis christianae Romanae illustratur.',
+  'Saec. III'
+),
+(
+  'saint-abachum',
+  'Sanctus Abachum',
+  'Filius sanctorum Marii et Marthae, qui Romae circa annum 270 cum familia sua martyr occubuit, quod corpora martyrum christianorum sepeliebat.',
+  'Abachum frater Audifacis et filius Marii atque Marthae, nobilium Persarum, fuit. Familia circa annum 270 Romam venit devotionis causa ad apostolorum sepulcra atque operam suam Christianis incarceratis adiuvandis et corporibus eorum qui pro fide occisi erant sepeliendis impendit. Propter hoc opus comprehensus, Abachum tormentis affectus atque una cum fratre suo decollatus est. Die XIX Ianuarii una cum tota familia veneratur, tamquam testis fidei et martyrii familiaris.',
+  '† circa 270'
+),
+(
+  'saint-audifax',
+  'Sanctus Audifax',
+  'Filius sanctorum Marii et Marthae, qui Romae circa annum 270 cum familia sua martyr occubuit, quod corpora martyrum christianorum sepeliebat.',
+  'Audifax unus ex duobus filiis Marii et Marthae, nobilium Persarum, fuit. Circa annum 270 parentes suos et fratrem Abachum in peregrinatione Romana comitatus est. Ibi familia Christianis persecutionem patientibus opem ferre atque martyrum corpora sepelire operam dedit. Propter hanc caritatem comprehensus, Audifax tormenta passus est atque una cum fratre decollatus. Die XIX Ianuarii una cum familia sua in calendario Romano tradito honoratur.',
+  '† circa 270'
+),
+(
+  'saint-canute',
+  'Sanctus Canutus',
+  'Canutus IV, rex Daniae, Ecclesiae studiosissimus fautor, qui anno 1086 in ecclesia Odoniensi occisus est atque martyr veneratur.',
+  'Sanctus Canutus, sive Knud IV, circa annum 1042 natus est atque rex Daniae ab anno 1080 usque ad mortem fuit. Princeps pius et strenuus Ecclesiam in regno suo firmavit, ecclesias et monasteria dotavit, solutionem decimarum promovit atque pauperes et clerum contra nobilium iniurias defendere studuit. Haec consilia, una cum expeditione contra Angliam parata, rebellionem excitaverunt. Die X Iulii anni 1086 ante altare ecclesiae sancti Albani Odoniae occisus est, quo confugerat una cum fratre suo Benedicto et nonnullis sociis. Martyr habitus, a papa Paschali II anno 1101 canonizatus est atque patronus Daniae factus. In calendario Romano tradito die XIX Ianuarii commemoratur, una cum sanctis Mario, Martha, Audiface et Abacho. Distinguendus est a nepote suo sancto Canuto Lavardo, duce Slesvici.',
+  'circa 1042–1086'
+),
+(
+  'saint-marius',
+  'Sanctus Marius',
+  'Nobilis Persa, qui cum familia sua Romam peregrinationis causa venit atque martyr factus est quod corpora martyrum christianorum sepeliebat.',
+  'Marius nobilis Persa fuit, qui cum uxore sua Martha et duobus filiis Audiface et Abacho circa annum 270 Romam peregrinatus est, pietate erga apostolorum sepulcra et martyres illius aetatis ductus. Christianis ad metalla damnatis ministraverunt atque reliquias eorum qui supplicio affecti erant collegerunt. Propter hoc pium opus comprehensa, tota familia tormentis affecta atque supplicio necata est; Marius ipse vivus combustus est. Narratio eius, in actis quorum auctoritas historica incerta est servata, condicionem Christianorum Persarum qui martyres Romanos venerabantur illustrat. Die XIX Ianuarii una cum familia sua honoratur.',
+  '† circa 270'
+),
+(
+  'saint-martha-of-persia',
+  'Sancta Martha',
+  'Nobilis Persa, uxor sancti Marii, quae Romae cum marito et filiis suis martyrio affecta est quod Christianis persecutionem patientibus opem ferebat.',
+  'Martha uxor Marii, nobilis Persae, atque mater Audifacis et Abachi fuit. Circa annum 270 familia Romam peregrinationis causa ad apostolorum sepulcra venit atque Christianis in carcere detentis opem ferre et martyrum corpora sepelire se dedicavit. Propter hoc opus comprehensa, Martha tormentis affecta est atque, secundum Acta eius, submersa. Una cum marito et filiis veneratur tamquam membrum familiae quae fide et sacrificio coniuncta fuit. Ab sancta Martha Bethaniensi distinguenda est.',
+  '† circa 270'
+),
+(
+  'saint-anastasius-of-persia',
+  'Sanctus Anastasius Persa',
+  'Miles Persa, qui, visa Vera Cruce, ad Christianam fidem conversus est atque anno 628 a Persis martyrio affectus est.',
+  'Anastasius in Perside natus est atque in exercitu Chosrois II regis militavit, cuius copiae anno 614 Hierosolymam expugnaverunt et Veram Crucem abstulerunt. Narrationibus de virtute huius reliquiae vehementer commotus, Hierosolymam profectus est, baptismum christianum suscepit atque monachus factus est in monasterio sancti Anastasii prope urbem sito. In Persidem reversus ut Evangelium praedicaret, ab auctoritatibus Persicis captus est. Post menses tormentorum et carceris, cum fidem abnegare recusaret, strangulatus atque decollatus est die XXII Ianuarii anni 628. Caput eius Romam delatum est atque cultus eius celeriter per Orientem et Occidentem diffusus est. Inter primos martyres non Romanos numeratur qui in universa Ecclesia liturgice honorati sunt.',
+  '† 628'
+),
+(
+  'saint-emerentiana',
+  'Sancta Emerentiana',
+  'Virgo et martyr Romana, soror lactea sanctae Agnetis, quae circa annum 304 dum ad eius sepulcrum oraret lapidibus necata est.',
+  'Sancta Emerentiana virgo Romana saeculi quarti fuit atque soror lactea sanctae Agnetis, cum utraque eandem nutricem habuisset. Secundum traditionem, adhuc catechumena erat cum Agnes martyrium passa est. Paucis post diebus, dum ad sepulcrum Agnetis in Via Nomentana oraret et fleret, a paganis reperta est atque, postquam eorum crudelitatem audacter reprehendit, circa annum 304 lapidibus necata est. Ecclesia eam sanguine suo baptizatam habet. Prope Agnetem sepulta est atque reliquiae eius postea in basilicam Sanctae Agnetis extra Muros translatae sunt. Festum eius die XXIII Ianuarii in calendario Romano tradito celebratur, duobus diebus post festum sanctae Agnetis, una cum sancto Raimundo de Penyafort commemoratae.',
+  '† circa 304'
+),
+(
+  'saint-peter-nolasco',
+  'Sanctus Petrus Nolasco',
+  'Fundator Ordinis Beatae Mariae Virginis de Mercede, cuius sodales Christianos a Mauris captivos redimere operam dabant.',
+  'Petrus Nolasco circa annum 1189 natus est, probabiliter in regione Occitaniae in Gallia, quamquam traditio Catalana eum Barcinonensem fuisse affirmat. Ab ineunte aetate calamitatem Christianorum a principibus Muslimis in Hispania et Africa Septentrionali in servitutem abductorum miseratus est. Circa annum 1218, auxilio Iacobi I regis Aragoniae et sancti Raymundi de Penyafort, Ordinem Beatae Mariae Virginis de Mercede fundavit. Sodales eius quartum votum emittebant, quo se ipsos obsides offerre parati erant, si id necessarium esset ad captivorum libertatem obtinendam. Petrus ipse varias expeditiones redemptionis in Granatam et Africam Septentrionalem suscepit atque, ut traditur, centena captivorum liberavit. Anno 1256 mortuus est, institutum relinquens quod opus suum per saecula continuavit. Caritas eius erga homines in servitutem redactos praecipuum eius hereditatis testimonium manet.',
+  'circa 1189–1256'
+),
+(
+  'saint-martina',
+  'Sancta Martina',
+  'Virgo et martyr Romana, patrona Urbis Romae, ab antiquis temporibus apud Forum Romanum venerata.',
+  'Martina inter antiquissimas martyres Romae numeratur atque saltem inde a saeculo septimo in ecclesia ad radices Capitolii, prope Forum Romanum, venerata est. Secundum Acta eius, quorum auctoritas historica incerta est sed quae magnam vim spiritualem habent, Christiana nobilis Romana fuit, quae sacrificare idolis recusavit atque diuturna tormenta passa est antequam decollaretur. Papa Honorius I ecclesiam eius honori dicatam anno 625 aedificavit. Cultus eius novo impetu auctus est anno 1634, cum reliquiae eius inter opera aedificatoria repertae sunt. Urbanus VIII hymnos in eius honorem composuit atque festum sollemne instituit. Sancta Martina patrona Urbis Romae manet.',
+  'Saec. III'
+)
+) AS x(slug, name, short_description, full_biography, life_label)
+ON s.slug = x.slug
+ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  full_biography = EXCLUDED.full_biography,
+  life_label = EXCLUDED.life_label;
+  -- FEBRUARIUS
+  INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+  SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+  FROM saints s
+  JOIN (VALUES
+  (
+    'saint-andrew-corsini',
+    'Sanctus Andreas Corsini',
+    'Frater Carmelita et Episcopus Faesulanus, conversione sua insignis, qui ex iuventute dissoluta ad vitam eximiae sanctitatis pervenit.',
+    'Andreas Corsini Florentiae anno 1302 natus est ex nobili familia Corsinorum. Mater eius, antequam nasceretur, visionem habuit lupi in agnum mutati, cum ecclesiam Carmelitarum intravisset; quam visionem tamquam prophetiam vitae eius interpretata est. Post iuventutem dissolutam, Andreas dolore matris suae commotus, Ordinem Carmelitarum ingressus est atque postea Lutetiae Parisiorum et Avenione studuit. Presbyter ordinatus atque demum episcopus factus, Ecclesiam Faesulanam magna humilitate rexit et pauperibus sollicitudine consuluit, saepe nudis pedibus ambulans atque asperrimae paenitentiae opera exercens. A papa Urbano V legatus apostolicus Bononiam missus est, ut factiones inter se bellantes reconciliaret; quod precibus et patienti tractatione perfecit. Anno 1373 mortuus est atque ab Urbano VIII anno 1629 canonizatus.',
+    '1302–1373'
+  ),
+  (
+    'saint-dorothy',
+    'Sancta Dorothea',
+    'Virgo et martyr Caesareae Cappadociae, circa annum 311 occisa, cuius legenda narrat rosas et poma e paradiso missa.',
+    'Sancta Dorothea virgo Caesareae Cappadociae fuit, quae sub praeside Sapricio, persecutione Diocletiani, circa annum 311 martyrium passa est. Nomen eius in Martyrologio sancti Hieronymi commemoratur, atque legenda eius per totum medium aevum late divulgata est. Secundum hanc narrationem, cum ad supplicium duceretur, Theophilus causidicus eam irridens petivit ut sibi flores et fructus ex horto Sponsi caelestis mitteret. Post eius mortem puer quidam ei corbem rosis et pomis plenum attulit, media hieme; quo facto Theophilus conversus est atque ipse quoque martyr occubuit. Sancta Dorothea hortulanorum et florum venditorum patrona habetur. In calendario Romano tradito die VI Februarii commemoratur una cum sancto Tito. Ab aliis sanctis Dorotheis, qualis est sancta Dorothea Montaviensis, distinguenda est.',
+    '† circa 311'
+  ),
+  (
+    'saint-john-of-matha',
+    'Sanctus Ioannes de Matha',
+    'Theologus Gallus et cofundator Ordinis Sanctissimae Trinitatis, seu Trinitariorum, ad Christianos captivos redimendos instituti.',
+    'Ioannes de Matha anno 1154 Faucone, in Provincia, natus est. Vir doctrina praestans, Lutetiae Parisiorum theologiam studuit, ubi presbyter ordinatus est. Prima Missa celebrata, visionem Christi habuit, qui duos captivos, unum candidum et alterum Maurum, secum ducebat. Hanc visionem tamquam vocationem ad condendum ordinem religiosum, Christianorum servorum redemptioni dedicatum, intellexit. Una cum Felice Valois eremita, anno 1198 approbationem apostolicam ab Innocentio III obtinuit pro Ordine Sanctissimae Trinitatis. Trinitarii tertiam partem redituum suorum ad captivos e terris Muslimorum redimendos impendebant. Ioannes ipse expeditiones redemptionis in Mauritaniam et Tunisiam duxit atque, ut traditur, centena captivorum liberavit. Romae anno 1213 mortuus est. Ordo eius caritatis opera usque ad hunc diem continuat.',
+    '1154–1213'
+  ),
+  (
+    'saint-apollonia',
+    'Sancta Apollonia',
+    'Virgo provectae aetatis et diaconissa Alexandrina, cuius dentes ante mortem anno 249 evulsi sunt; contra dolorem dentium invocatur.',
+    'Sancta Apollonia virgo provectae aetatis fuit, quam diaconissam appellatam esse traditur. Alexandriae in Aegypto anno 249 martyrium passa est, populari seditione adversus Christianos exeunte imperio Philippi imperatoris. Martyrium eius a sancto Dionysio Alexandrino, qui eius aequalis fuit, in epistula ab Eusebio servata narratur. Turba eam comprehendit atque tam vehementer percussit ut omnes dentes eius excuterentur vel frangerentur. Minata est etiam eam vivam combusturam esse, nisi blasphemias proferret. Postquam paulisper moram petivit, sponte sua in flammas se praecipitavit; quod factum Patres Ecclesiae instinctu Spiritus Sancti effectum esse interpretantur. Propter tormenta eius contra dolorem dentium invocatur atque patrona dentistarum habetur. In calendario Romano tradito die IX Februarii commemoratur una cum sancto Cyrillo Alexandrino.',
+    '† 249'
+  ),
+  (
+    'saint-valentine',
+    'Sanctus Valentinus',
+    'Presbyter Romanus et martyr, cuius festum die XIV Februarii medio aevo cum amore et sponsalibus coniungi coepit.',
+    'Valentinus presbyter vel episcopus Romae fuit, qui circa annum 269 sub Claudio II imperatore martyrium passus est. De vita eius pauca historice certa cognoscuntur, et Martyrologium Romanum duos Valentinus commemorat: presbyterum Romanum et episcopum Interamnensem, qui fortasse una eademque persona fuerunt. Acta eius, quorum auctoritas historica incerta est, eum tamquam medicum et fidei christianae testem describunt, qui propter recusationem fidei abnegandae decollatus est. Consociatio festi eius cum amore romantico exeunte medio aevo orta esse videtur, praesertim ex scriptis Galfridi Chaucer, qui diem XIV Februarii cum tempore quo aves coeunt coniunxit. Quamvis origo huius traditionis incerta sit, Valentinus historicus martyr Ecclesiae Romanae manet, propter fidelitatem suam erga Christum honoratus.',
+    '† 269'
+  ),
+  (
+    'saint-faustinus-of-brescia',
+    'Sanctus Faustinus',
+    'Presbyter Brixiensis, qui una cum fratre suo Iovita sub Hadriano imperatore circa annum 121 martyrio affectus est, quod fidem christianam praedicabat.',
+    'Faustinus Christianus Brixiensis fuit, qui tempore Hadriani imperatoris in Italia septentrionali vivebat. Secundum Acta eius, quorum historicitas certa non est, presbyter erat atque una cum fratre suo Iovita diacono comprehensus est, quod Christianismum palam praedicabat et sacrificia diis paganorum offerre recusabat. Fratres multa tormenta mira constantia pertulerunt antequam circa annum 121 decollarentur. Antiqua basilica Brixiensis, una ex primis aedificiis christianis in Italia septentrionali, eis dedicata est. Faustinus una cum fratre suo praecipuus urbis patronus manet.',
+    '† circa 121'
+  ),
+  (
+    'saint-jovita',
+    'Sanctus Iovita',
+    'Diaconus Brixiensis, qui una cum fratre suo Faustino sub Hadriano imperatore circa annum 121 martyrio affectus est.',
+    'Iovita frater sancti Faustini fuit atque, secundum Acta eorum, diaconus Ecclesiae Brixiensis. Una cum fratre comprehensus est quod fidem christianam praedicabat et sacrificare diis paganorum recusabat. Variis tormentis subiectus, tandem circa annum 121, Hadriano imperante, decollatus est. Duo fratres una simul Brixiae inde a primis saeculis christianis venerantur atque die XV Februarii tamquam urbis compatroni honorantur.',
+    '† circa 121'
+  ),
+  (
+    'saint-simeon-of-jerusalem',
+    'Sanctus Simeon Hierosolymitanus',
+    'Secundus Episcopus Hierosolymitanus, Domini consanguineus, qui communitati Iudaeochristianae praefuit usque ad martyrium suum circa annum 107.',
+    'Simeon filius Cleophae fuit, qui in Evangeliis frater vel propinquus Ioseph appellatur; ita Simeon consanguineus Iesu erat. Iacobo Minori in episcopatu Hierosolymitano successit atque communitatem Iudaeochristianam per seditiones Iudaicas calamitosas et Hierosolymae excidium rexit. Secundum historici Hegesippi narrationem, quam Eusebius servavit, Simeon imperatori Traiano delatus est tamquam Davidis stirpe ortus et Christianus. Coram Attico praeside tormentis affectus atque circa annum 107 crucifixus est, aetate mirabili ultra centum viginti annos. Itaque unus ex ultimis testibus familiae terrestris Domini atque unus ex venerabilissimis Ecclesiae primitivae martyribus fuit.',
+    'circa 1–107'
+  ),
+  (
+    'saint-gabriel-of-our-lady-of-sorrows',
+    'Sanctus Gabriel a Virgine Perdolente',
+    'Iuvenis novitius Passionista, qui aetatis suae anno vicesimo quarto tuberculosis mortuus est, post brevem vitam religiosam intensa pietate et laetitia insignem.',
+    'Franciscus Possenti Assisii anno 1838 natus est, undecimus ex tredecim liberis praesidis pontificii. Post duas graves infirmitates vocationem ad vitam religiosam sensit atque anno 1856 Congregationem Passionistarum ingressus est, nomen Gabrielis a Virgine Perdolente accipiens. Novitiatum et institutionem religiosam egit in recessu spirituali Isola del Gran Sasso, in montibus Aprutinis, ubi laetitia, pietate, devotione erga Beatam Virginem Mariam atque accurata regulae observantia notus factus est. Quamvis numquam presbyter ordinatus sit neque operi apostolico destinatus, quinque anni vitae religiosae eius tanta sanctitate insigniti sunt ut memoria eius ab omnibus qui eum noverant carissime servaretur. Die XXVII Februarii anni 1862 tuberculosis mortuus est, aetatis suae anno vicesimo quarto. Pius X eum anno 1908 beatificavit, Benedictus XV autem anno 1920 canonizavit. Patronus iuventutis et alumnorum seminariorum habetur.',
+    '1838–1862'
+  )
+  ) AS x(slug, name, short_description, full_biography, life_label)
+  ON s.slug = x.slug
+  ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+    name = EXCLUDED.name,
+    short_description = EXCLUDED.short_description,
+    full_biography = EXCLUDED.full_biography,
+    life_label = EXCLUDED.life_label;
+
+    -- MARTIUS
+    INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+    SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+    FROM saints s
+    JOIN (VALUES
+    (
+      'saint-lucius-i',
+      'Sanctus Lucius Primus',
+      'Papa ab anno 253 usque ad annum 254, sub Gallo imperatore in exsilium missus, qui misericordem disciplinam erga lapsos servavit atque ut martyr honoratus est.',
+      'Sanctus Lucius Primus Episcopus Romanus fuit a mense Iunio anni 253 usque ad mortem suam die V Martii anni 254, sancto Cornelio succedens. Paulo post electionem suam a Gallo imperatore Roma expulsus est, sed Valeriano imperium adepto redire permissus est. De hoc reditu sanctus Cyprianus Carthaginiensis ei litteris gratulatus est. Sicut Cornelius, rigorismo Novatiani restitit atque docuit Christianos qui persecutione lapsi erant ad communionem ecclesiasticam, debita paenitentia peracta, admitti posse. Quamvis fontes antiqui mortem violentam eius non indicent, ut martyr veneratus est atque in crypta pontificum coemeterii sancti Callisti sepultus, ubi epitaphium eius inventum est. In calendario Romano tradito die IV Martii commemoratur una cum sancto Casimiro. Non confundendus est cum Lucio II vel Lucio III, pontificibus saeculi duodecimi.',
+      '† 254'
+    )
+    ) AS x(slug, name, short_description, full_biography, life_label)
+    ON s.slug = x.slug
+    ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+      name = EXCLUDED.name,
+      short_description = EXCLUDED.short_description,
+      full_biography = EXCLUDED.full_biography,
+      life_label = EXCLUDED.life_label;
+
+    -- APRILIS
+    INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+    SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+    FROM saints s
+    JOIN (VALUES
+    (
+      'saint-maximus-of-rome',
+      'Sanctus Maximus Romanus',
+      'Officialis Romanus, cui mandatum erat ut sanctos Valerianum et Tiburtium supplicio afficeret; eorum constantia conversus, propter fidem flagris plumbeis ad mortem caesus est.',
+      'Sanctus Maximus officialis Romanus fuit, quem Acta sanctae Caeciliae describunt ut cubicularium vel ministrum Almachii praefecti, cui mandatum erat ut fratres Valerianum et Tiburtium ad supplicium duceret. Eorum sereno animo fortiter sustinenti et verbis de vita futura commotus, Christianum se professus est. Post eorum martyrium testatus est se vidisse animas eorum ab angelis in caelum ferri. Propter hanc fidei professionem flagris plumbo gravatis ad mortem caesus est, circa annum 229. Sancta Caecilia eum iuxta duos fratres in coemeterio Praetextati via Appia sepelivit. In calendario Romano tradito die XIV Aprilis commemoratur una cum sanctis Tiburtio et Valeriano. Non confundendus est cum multis aliis martyribus Maximo nomine appellatis, quales sunt sanctus Maximus Ephesius et sanctus Maximus, comes sancti Alexandri, mense Septembri honoratus.',
+      '† circa 229'
+    ),
+    (
+      'saint-tiburtius-of-rome',
+      'Sanctus Tiburtius Romanus',
+      'Martyr Romanus saeculi tertii, frater sancti Valeriani et cognatus sanctae Caeciliae, qui una cum eo via Appia decollatus est.',
+      'Sanctus Tiburtius iuvenis nobilis Romanus saeculi tertii fuit, frater sancti Valeriani, mariti sanctae Caeciliae. Secundum Acta sanctae Caeciliae, exemplo et praedicatione fratris et cognatae suae conversus est, baptismum a papa Urbano accepit atque una cum Valeriano corporibus Christianorum martyrio affectorum sepeliendis se dedicavit. Propter hoc comprehensi, ambo fratres Iovi sacrificare recusaverunt atque ad quartum lapidem miliarium viae Appiae circa annum 229 decollati sunt, una cum Maximo officiali quem ipsi ad fidem converterant. Tiburtius in coemeterio Praetextati sepultus est, ubi sepulcrum eius ab antiquis temporibus veneratum est. In calendario Romano tradito die XIV Aprilis commemoratur una cum sanctis Valeriano et Maximo, intra octavam Paschae. Distinguendus est a sancto Tiburtio, martyre Romano, qui die XI Augusti una cum sancta Susanna honoratur.',
+      '† circa 229'
+    ),
+    (
+      'saint-valerian',
+      'Sanctus Valerianus',
+      'Nobilis Romanus, maritus sanctae Caeciliae, qui nocte nuptiarum conversus est atque saeculo tertio via Appia decollatus martyrium passus est.',
+      'Sanctus Valerianus patricius iuvenis Romanus saeculi tertii fuit, qui sanctae Caeciliae virgini Christianae desponsatus erat. Secundum Acta eius, nocte nuptiarum Caecilia ei dixit se virginitatem Deo vovisse atque ab angelo custodiri. His verbis commotus, Valerianus papam Urbanum quaesivit, qui eum instituit atque baptizavit. Reversus autem angelum vidit, qui ambos floribus coronabat. Deinde fratrem suum Tiburtium ad fidem convertit, atque ambo corporibus martyrum sepeliendis operam dederunt. Ab Almachio praefecto comprehensi, idolis sacrificare recusaverunt atque flagris caesi et ad quartum lapidem miliarium viae Appiae circa annum 229 decollati sunt; ibidem etiam Maximus, minister supplicii, conversus est. Valerianus in coemeterio Praetextati sepultus est. In calendario Romano tradito die XIV Aprilis commemoratur una cum sanctis Tiburtio et Maximo.',
+      '† circa 229'
+    ),
+    (
+      'saint-anicetus',
+      'Sanctus Anicetus',
+      'Papa ab anno circiter 155 usque ad annum 166, natione Syrus, qui sanctum Polycarpum Romae excepit et Gnosticorum doctrinis restitit; ut martyr veneratur.',
+      'Sanctus Anicetus Episcopus Romanus fuit ab anno circiter 155 usque ad annum 166, sancto Pio I succedens. Secundum Librum Pontificalem, Emesae in Syria natus est atque Ecclesiam rexit imperantibus Antonino Pio et Marco Aurelio. Pontificatus eius praecipue memoriae traditus est propter visitationem sancti Polycarpi Smyrnensis, qui Romam venit ut de die Paschae ageret. De quaestione Quartodecimanorum inter eos dissensio fuit, sed pacifice discesserunt, atque Anicetus Polycarpo Eucharistiam coram se celebrare permisit. Valentinum quoque et Marcionem, magistros gnosticos qui eo tempore Romae docebant, oppugnavit. Dicitur etiam clericis longos capillos gestare vetuisse. Quamvis nulla mors violenta eius memoriae tradita sit, ut martyr honoratur atque in Vaticano sepultus est. In calendario Romano tradito die XVII Aprilis commemoratur.',
+      '† circa 166'
+    ),
+    (
+      'saint-cajus',
+      'Sanctus Caius',
+      'Papa ab anno 283 usque ad annum 296, qui, ut traditur, Diocletiano imperatori cognatus fuit atque Christianos annis ante Magnam Persecutionem protexit.',
+      'Caius, sive Gaius, Episcopus Romanus fuit ab anno 283 usque ad annum 296, imperantibus Numeriano et Diocletiano. Secundum traditionem origine Dalmatica fuit atque Diocletiano imperatori cognatione iunctus erat; hac sua condicione usus est ut Christianos protegeret. Dicitur statuisse neminem episcopum fieri posse nisi prius per ordines minores transisset, atque per octo annos in catacumbis occultatum vixisse. Ut martyr veneratus est, quamvis martyrium eius historice certum non sit. In calendario Romano tradito die XXII Aprilis una cum papa Sotere commemorabatur.',
+      '† 296'
+    ),
+    (
+      'saint-soter',
+      'Sanctus Soter',
+      'Papa ab anno circiter 166 usque ad annum 175, liberalitate erga Ecclesias pauperes et Christianos ad metalla damnatos commemoratus.',
+      'Soter Episcopus Romanus fuit ab anno circiter 166 usque ad annum 175. Dionysius Corinthius, in epistula ab Eusebio servata, eum laudavit quod morem Romanum continuaret subsidia materialia omnibus Ecclesiis mittendi atque Christianos ad metalla damnatos paterna caritate exciperet et consolaretur. Ei interdum institutio celebrationis annuae Paschae Romae tribuitur. Quamvis in calendario tradito ut martyr honoretur, circumstantiae mortis eius certo cognitae non sunt. Una cum papa Caio die XXII Aprilis commemorabatur.',
+      '† 175'
+    ),
+    (
+      'saint-cletus',
+      'Sanctus Cletus',
+      'Tertius Episcopus Romanus post Petrum, qui Ecclesiam ab anno circiter 76 usque ad annum 88 rexit atque in Canone Romano nominatur.',
+      'Cletus, qui etiam Anacletus appellatur, tertius Episcopus Romanus fuit, Linum post Petrum excipiens atque Ecclesiam ab anno circiter 76 usque ad annum 88 reget. Traditio ei tribuit ordinationem presbyteratus Romani, urbem in viginti quinque paroecias dividentem, atque aedificationem memoriae sacrae supra sepulcrum sancti Petri. Nomen eius in Canone Romano Missae invenitur, quod altam eius memoriam in liturgia Romana iam a primis saeculis testatur. In calendario tradito die XXVI Aprilis una cum papa Marcellino commemorabatur.',
+      '† circa 88'
+    ),
+    (
+      'saint-marcellinus-pope',
+      'Sanctus Marcellinus',
+      'Papa ab anno 296 usque ad annum 304, qui tempore Magnae Persecutionis Diocletiani mortuus est atque in Canone Romano nominatur.',
+      'Marcellinus Episcopus Romanus fuit ab anno 296 usque ad annum 304, tempore quod in Magnam Persecutionem Diocletiani desiit. Memoria eius postea accusationibus complicata est, quas Donatistae disseminaverunt, eum libros sacros tradidisse vel idolis incensum obtulisse. Traditio catholica has accusationes respuit atque eum tamquam confessorem fidei mortuum honorat. In catacumbis Priscillae via Salaria sepultus est. Nomen eius in Canone Romano Missae invenitur atque in calendario Romano tradito die XXVI Aprilis una cum papa Cleto commemorabatur.',
+      '† 304'
+    ),
+    (
+      'saint-peter-of-verona',
+      'Sanctus Petrus Veronensis',
+      'Frater Dominicanus, inquisitor et martyr, qui anno 1252 a sicariis Catharis occisus est atque anno sequenti canonizatus.',
+      'Petrus circa annum 1205 Veronae natus est ex parentibus Catharis, sed iam puer ad orthodoxam fidem christianam inclinavit. Ordinem Dominicanorum ingressus est atque unus ex efficacissimis eius praedicatoribus factus, haeresim Catharorum per Italiam septentrionalem oppugnans. Praedicatione sua ingentes multitudines attraxit; testimonium quoque vitae eius, qui ex haeresi ortus orthodoxam fidem elegerat, verbis eius singularem vim dabat. Inquisitor factus, duces Catharorum studiose secundum leges persecutus est atque ita potentes inimicos sibi comparavit. Die VI Aprilis anni 1252, dum a Cumis Mediolanum iter faceret, a sicariis conducticiis insidiis petitus est, qui securi caput eius percusserunt. Dum moriens iaceret, initium Symboli fidei suo sanguine in terram scripsit. Anno 1253 ab Innocentio IV canonizatus est, minus quam anno post mortem suam, inter celerrimas canonizationes historiae.',
+      'circa 1205–1252'
+    )
+    ) AS x(slug, name, short_description, full_biography, life_label)
+    ON s.slug = x.slug
+    ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+      name = EXCLUDED.name,
+      short_description = EXCLUDED.short_description,
+      full_biography = EXCLUDED.full_biography,
+      life_label = EXCLUDED.life_label;
+      -- MAIUS
+      INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+      SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+      FROM saints s
+      JOIN (VALUES
+      (
+        'saint-alexander-i',
+        'Sanctus Alexander I',
+        'Papa ab anno circiter 105 usque ad 115, sextus successor Sancti Petri, qui una cum presbyteris Eventio et Theodulo tamquam martyr veneratur.',
+        'Sanctus Alexander I ineunte saeculo secundo episcopus Romanus fuit, tradito more ab anno circiter 105 usque ad 115, Sancto Evaristo succedens, imperante Traiano. Posterior traditio ei tribuit institutionem commemorationis Passionis Domini in Canone Missae atque benedictionem aquae lustralis sale mixtae, quamquam harum rerum certitudo deest. Secundum Acta eius legendaria, praefectum Hermetem multosque Romanos ad fidem convertit, in carcerem coniectus est atque una cum presbyteris Eventio et Theodulo in Via Nomentana capite plexus est, circa annum 115. Anno 1855 quidem in Via Nomentana sepulcrum martyris Alexandri repertum est, quamvis disputetur utrum hic idem sit ac pontifex. In calendario Romano tradito eius memoria agitur die III Maii, una cum Sanctis Eventio, Theodulo et Iuvenale, in festo Inventionis Sanctae Crucis.',
+        '†c. 115'
+      ),
+      (
+        'saint-eventius',
+        'Sanctus Eventius',
+        'Presbyter Romanus ineunte saeculo secundo in Via Nomentana martyrio affectus, comes Papae Sancti Alexandri I et Sancti Theoduli.',
+        'Sanctus Eventius presbyter Romanus ineunte saeculo secundo fuit, qui, secundum Acta Papae Sancti Alexandri I, una cum pontifice et presbytero Theodulo persecutione sub Traiano comprehensus est. Vir aetate provectus, qui iuventute baptizatus multos annos sacerdotio functus esse dicitur, socios suos ad constantiam cohortatus est. Circa annum 115, ad septimum Viae Nomentanae miliarium, una cum Theodulo combustus atque tandem capite plexus est. Tres martyres non longe ab invicem sepulti sunt, eorumque communis festivitas in antiquis sacramentariis Romanis commemoratur. Anno 1855 archaeologus de Rossi in Via Nomentana parvam basilicam cum sepulcris Alexandri et Eventii detexit. In calendario Romano tradito eius memoria agitur die III Maii, una cum Sanctis Alexandro, Theodulo et Iuvenale.',
+        '†c. 115'
+      ),
+      (
+        'saint-juvenal-of-narni',
+        'Sanctus Iuvenalis Narniensis',
+        'Primus episcopus Narniensis in Umbria, miraculis celebris, qui circa annum 376 pacifice obiit atque ut confessor honoratur.',
+        'Sanctus Iuvenalis primus episcopus Narniensis in Umbria fuit, secundum traditionem circa annum 369 a Sancto Damaso Papa consecratus. Ex Oriente, fortasse ex Africa, venisse dicitur atque ante ordinationem medicinam exercuisse. Episcopatus eius zelo praedicationis, conversione multorum paganorum atque miraculis insignis fuit. Inter haec numeratur liberatio civitatis ab exercitu Ligurum et Sarmatarum, qui eam obsidere conabantur. Circa annum 376 pacifice obiit atque extra muros Narniensis sepultus est, ubi basilica super eius sepulcrum exstructa est; Sanctus Gregorius Magnus miraculum ad eius sepulcrum factum commemorat. Quamvis confessor fuerit et non martyr, in calendario Romano tradito die III Maii una cum martyribus Alexandro, Eventio et Theodulo commemoratur, quia eodem die eius festum in libris Romanis celebrabatur. Distinguendus est a Sancto Iuvenale, episcopo Hierosolymitano saeculi quinti.',
+        '†c. 376'
+      ),
+      (
+        'saint-theodulus',
+        'Sanctus Theodulus',
+        'Presbyter Romanus, qui cum Papa Sancto Alexandro I et Sancto Eventio in Via Nomentana circa annum 115 martyrio affectus est.',
+        'Sanctus Theodulus presbyter Romanus ineunte saeculo secundo fuit, qui, secundum Acta Papae Sancti Alexandri I, una cum pontifice et collega suo presbytero Eventio persecutione sub Traiano comprehensus est. In carcerem coniecti, tres invicem se ad constantiam hortati sunt atque custodes suos ad fidem converterunt. Theodulus ignibus cruciatus est atque deinde una cum Eventio ad septimum Viae Nomentanae miliarium capite plexus, circa annum 115, dum Alexander transfossus est. Eorum cultus communis Romae antiquissimus est, cum in antiquis sacramentariis et martyrologiis reperiatur; reliquiae eorum in ecclesia Sanctae Sabinae in Aventino requiescere dicuntur. In calendario Romano tradito eius memoria agitur die III Maii, una cum Sanctis Alexandro, Eventio et Iuvenale, in festo Inventionis Sanctae Crucis. Non confundendus est cum aliis martyribus Theodulis appellatis, velut socio Sancti Agathopi, cuius memoria die IV Aprilis celebratur.',
+        '†c. 115'
+      ),
+      (
+        'saint-antoninus-of-florence',
+        'Sanctus Antoninus Florentinus',
+        'Frater Dominicanus et Archiepiscopus Florentinus, theologus clarus in rebus oeconomicis et iustitia sociali, pauperum pater.',
+        'Antoninus Pierozzi Florentiae anno 1389 in lucem editus est atque anno aetatis sexto decimo Ordinem Dominicanum ingressus est. Prior plurium conventuum factus est, inter quos Sancti Marci, quem sub directione Fratris Angelici instauravit. Anno 1446 Archiepiscopus Florentinus constitutus, dioecesim suam apostolica paupertate administravit: mulo potius quam equis vehebatur, reditus suos pauperibus distribuebat atque dona accipere recusabat. Eius Summa Theologica Moralis opus amplissimum theologiae moralis sui temporis fuit, quod egregiam atque aetati nostrae propinquam doctrinam de iustitia oeconomica, iusto salario et usura continet. Cum pestilentia et terrae motus Florentiam afflixissent, ipse operam suam in auxilium indigentium contulit. A Papa Hadriano VI anno 1523 canonizatus est, eiusque corpus incorruptum in Basilica Sancti Marci adhuc servatur.',
+        '1389–1459'
+      ),
+      (
+        'saint-epimachus',
+        'Sanctus Epimachus',
+        'Martyr Alexandrinus, sub Decio circa annum 250 vivus combustus, cuius reliquiae Romam translatae sunt atque iuxta Sanctum Gordianum sepultae.',
+        'Sanctus Epimachus Christianus Alexandrinus in Aegypto fuit, qui persecutione Decii circa annum 250 martyrio affectus est. Sanctus Dionysius Alexandrinus, apud Eusebium relatus, narrat Epimachum et Alexandrum, post diuturnum carcerem atque tormenta rastris et flagellis illata, propter fidei constantiam calce viva combustos esse. Reliquiae eius postea Romam translatae sunt atque in crypta Viae Latinae depositae, ubi anno 362 corpus martyris Gordiani iuxta eum conditum est. Exinde duo sancti in liturgia Romana coniunctim honorantur, et ecclesia eorum nominibus dedicata supra coemeterium exstitit. Eorum communis festivitas in antiquissimis sacramentariis Romanis invenitur. In calendario Romano tradito eius memoria die X Maii una cum Sancto Gordiano celebratur. Distinguendus est a Sancto Epimacho, qui cum Sancto Alexandro die XII Decembris in Martyrologio Romano commemoratur.',
+        '†c. 250'
+      ),
+      (
+        'saint-gordianus',
+        'Sanctus Gordianus',
+        'Iudex Romanus ad Christianam fidem conversus atque sub Iuliano Apostata anno 362 capite plexus, iuxta Sanctum Epimachum in Via Latina sepultus.',
+        'Sanctus Gordianus, secundum eius Acta, magistratus Romanus sub imperatore Iuliano Apostata fuit, cui sacerdos Christianus Ianuarius iudicandus traditus est. Verbis sacerdotis ad fidem conversus, ipse cum tota familia sua baptizatus est. Cum fidem confiteretur, flagris caesus atque anno 362 capite plexus est. Corpus eius ante templum Minervae relictum a Christianis receptum atque in crypta Viae Latinae sepultum est, ubi iam Epimachus Alexandrinus martyr requiescebat. Ex hac coniunctione duo sancti in liturgia Romana semper simul honorati sunt. Reliquiae eorum postea ad ecclesias Romae translatae sunt, earumque pars etiam Kempten in Germania delata est. In calendario Romano tradito eius memoria die X Maii una cum Sancto Epimacho celebratur, in festo Sancti Antonini.',
+        '†362'
+      ),
+      (
+        'saint-domitilla',
+        'Sancta Domitilla',
+        'Nobilis femina Romana ex familia imperiali, ob Christianam fidem sub Domitiano in exilium missa atque ut martyr venerata.',
+        'Flavia Domitilla familiae imperialis Flaviae pertinebat; neptis erat imperatoris Domitiani et uxor consulis Flavii Clementis. Circa annum 95 in insulam Pandateriam (vel Pontiam) relegata est, accusata propter «atheismum», quod nomen illis temporibus ad Christianam religionem pertinere significabat. Traditio affirmat eam postea martyrio vitam finivisse. Magnum coemeterium Via Ardeatina Romae, ubi Sancti Nereus et Achilleus sepulti sunt, in eius praedio situm erat atque nomen eius accepit. In calendario Romano tradito una cum Nereo, Achilleo et Pancratio die XII Maii commemoratur.',
+        'Saec. I'
+      ),
+      (
+        'saint-boniface-of-tarsus',
+        'Sanctus Bonifatius Tarsensis',
+        'Dispensator Romanus ad reliquias martyrum Tarsi colligendas missus, qui ipse conversus ibidem circa annum 307 capite plexus est.',
+        'Sanctus Bonifatius Tarsensis, secundum eius Acta, dispensator fuit cuiusdam divitis feminae Romanae nomine Aglae, cum qua in peccato vivebat. Aglae paenitentia commota eum in Orientem misit, ut reliquias martyrum afferret. Bonifatius Tarsum Ciliciae pervenit, ubi persecutio sub Diocletiano et Galerio saeviebat. Christianorum tormenta conspiciens, publice se Christianum esse professus est, pice ferventi cruciatus atque circa annum 307 capite plexus est. Socii eius corpus Romam retulerunt, ubi Aglae, quae ipsa paenitentiam egerat, eum in Aventino sepelivit. In eodem loco nunc ecclesia Sanctorum Bonifatii et Alexii exstat. In calendario Romano tradito eius memoria die XIV Maii celebratur. Distinguendus est a Sancto Bonifatio Moguntino, apostolo Germaniae, die V Iunii commemorato, atque a Papa Sancto Bonifatio I.',
+        '†c. 307'
+      ),
+      (
+        'saint-ubald-of-gubbio',
+        'Sanctus Ubal dus Eugubinus',
+        'Episcopus Eugubinus, mansuetudine et miraculosis curationibus celebris, cuius corpus incorruptum in cathedrali servatur.',
+        'Ubaldus Baldassini circa annum 1084 Eugubii in Umbria natus est atque a canonicis cathedralis ecclesiae educatus. Post tempus reformationis anno 1129, quamvis invitus, episcopus Eugubinus electus est. Episcopatus eius singulari mansuetudine insignis fuit. Quadam vice accusationem contra virum qui eum in faciem percusserat instituere recusavit. Assidua quoque cura pastorali eminebat. Bis hostes urbem suam minitantes obviam egressus est nudis pedibus, atque utroque tempore oppugnatores recesserunt. Archiepiscopatus Ravennatis bis ei oblatus est, sed recusavit. Anno 1160 obiit, corpusque eius incorruptum conservatum in cathedrali Eugubina adhuc veneratur. A Caelestino III anno 1192 canonizatus est atque patronus Eugubii habetur.',
+        '1084–1160'
+      ),
+      (
+        'saint-venantius',
+        'Sanctus Venantius',
+        'Martyr adolescens Camerinensis in Italia, qui antequam circa annum 250 capite plecteretur, varia atque horrenda tormenta passus est.',
+        'Venantius iuvenis Christianus Camerini in Piceno, media Italia, habitabat atque persecutione Decii circa annum 250 comprehensus est. Acta eius, quamvis narrationibus hagiographicis ornata, seriem tormentorum gravissimorum describunt: ignibus expositus est, feris obiectus atque ex rupe praecipitatus. Haec omnia, secundum narrationem, miraculosa ope superavit, antequam tandem capite plecteretur. Ipse praeses, miraculis passionem iuvenis comitantibus commotus, ad Christianam fidem conversus esse dicitur. Papa Clemens X, qui peculiarem erga hunc martyrem devotionem habebat, anno 1672 eius festum ad universale calendarium extendit. Venantius patronus Camerini et Fabriani veneratur.',
+        '†c. 250'
+      ),
+      (
+        'saint-peter-celestine',
+        'Sanctus Petrus Caelestinus',
+        'Eremita, fundator Congregationis Caelestinorum Benedictinorum et Papa, qui anno 1294 sponte pontificatui renuntiavit.',
+        'Petrus de Morrone circa annum 1215 Aeserniae, in Regno Neapolitano, natus est. Post studia vitae monasticae Benedictinae, eremiticam vitam in Monte Morrone elegit, ubi sanctitas eius eximia multos discipulos attraxit. Congregationem Caelestinorum condidit, quae reformationem Ordinis Benedictini promovebat. Anno 1294, aetate fere octoginta annorum et post biennium sedis apostolicae vacantis, Papa electus est atque nomen Caelestini V accepit. Pontificatus eius difficultatibus regiminis affectus est; post quinque tantum menses sponte muneri renuntiavit. Dante hunc actum controversie tamquam «magnum recusum» in Inferno commemoravit, Ecclesia vero eum ut humilitatis et sapientiae exemplum honorat. Bonifatius VIII eum in custodiam coniecit, ne quis eo tamquam instrumento politico uteretur. Anno 1296 in captivitate obiit atque anno 1313 canonizatus est.',
+        'c. 1215–1296'
+      ),
+      (
+        'saint-pudentiana',
+        'Sancta Pudentiana',
+        'Virgo Romana saeculi secundi, filia senatoris Pudentis et soror Sanctae Praxedis, quae bona sua Ecclesiae et pauperibus dedicavit.',
+        'Sancta Pudentiana (Potentiana), secundum traditionem, virgo Romana saeculi secundi fuit, filia senatoris Pudentis, qui Sancto Petro hospitium praebuisse dicitur, atque soror Sanctae Praxedis. Post mortem patris, duae sorores ope Papae Pii I et presbyteri Pastoris opes suas ad pauperes et Christianos persecutos adiuvandos adhibuerunt, corpora martyrum sepelierunt atque domum familiae in Vico Patricio in locum cultus Christiani converterunt. Pudentiana aetate sedecim annorum obiisse dicitur atque iuxta patrem suum in coemeterio Priscillae sepulta est. Antiquus titulus Pudentis, nunc Basilica Sanctae Pudentianae in Viminali, memoriam eius servat atque inter antiquissimas Romae ecclesias numeratur. In calendario Romano tradito eius memoria die XIX Maii una cum Sancto Petro Caelestino celebratur.',
+        'Saec. II'
+      ),
+      (
+        'saint-urban-i',
+        'Sanctus Urbanus I',
+        'Papa ab anno 222 usque ad 230, qui Ecclesiam tempore pacis sub Alexandro Severo gubernavit atque ut martyr veneratus est.',
+        'Sanctus Urbanus I episcopus Romanus ab anno 222 usque ad mortem suam anno 230 fuit, Sancto Callisto I succedens, imperante Alexandro Severo, quo tempore Ecclesia relativa pace fruebatur. De pontificatu eius parum certo cognoscitur. Liber Pontificalis ei tribuit ordinationem multorum clericorum atque usum vasorum argenteorum in sacra liturgia. Acta eius legendaria, cum Actis Sanctae Caeciliae coniuncta, eum papam exhibent qui Valerianum et Tiburtium baptizavit, atque narrant eum propter fidem capite plexum esse, quamquam fontes aetatis eius de morte violenta nihil tradunt. Die XXIII Maii anno 230 obiit atque in coemeterio Sancti Callisti Via Appia sepultus est, ubi eius epitaphium repertum est. In calendario Romano tradito eius memoria die XXV Maii una cum Sancto Gregorio VII celebratur. Non confundendus est cum posterioribus pontificibus Urbani nomine appellatis, velut Beato Urbano II aut Urbano V.',
+        '†230'
+      ),
+      (
+        'saint-eleutherius',
+        'Sanctus Eleutherius',
+        'Papa ab anno circiter 175 usque ad 189, Graecus, qui fidem contra Montanismum et Gnosticismum defendit atque ut martyr honoratus est.',
+        'Sanctus Eleutherius episcopus Romanus ab anno circiter 175 usque ad 189 fuit, Sancto Soteri succedens, imperantibus Marco Aurelio et Commodo. Graecus ex Nicopoli in Epiro oriundus, sub Papa Aniceto diaconus fuerat. Pontificatus eius tempore Ecclesia motum Montanistarum adversus se habuit; de hac re Sanctus Irenaeus litteras martyrum Lugdunensium ad eum detulit. Gnosticae quoque sectae Romae activae manebant. Liber Pontificalis decretum eius refert, quo Christianis vetabatur ullum cibum a Deo creatum repudiari. Posterior legenda narrat eum missionarios ad regem Britanniae nomine Lucium misisse. Quamquam pontificatus eius magna ex parte pacificus fuit neque fontes aequales mortem violentam commemorant, ut martyr veneratur. In Vaticano iuxta Sanctum Petrum sepultus est. In calendario Romano tradito eius memoria die XXVI Maii una cum Sancto Philippo Nerio celebratur.',
+        '†189'
+      ),
+      (
+        'saint-felix-i',
+        'Sanctus Felix I',
+        'Papa ab anno 269 usque ad 274, qui causam Pauli Samosatensis tractavit atque Missas super martyrum sepulcra celebrari iussit.',
+        'Sanctus Felix I, Romanus genere, episcopus Romanus a Ianuario anni 269 usque ad mortem suam die XXX Decembris anni 274 fuit, Sancto Dionysio succedens. Pontificatus eius damnationi Pauli Samosatensis, haeretici episcopi Antiocheni, incidit. Imperator Aurelianus controversiam de possessione ecclesiae Antiochenae iudicio episcoporum Italiae et Romae commisit, atque sententia Felicis praevaluit. Fragmentum epistulae de Incarnatione ei attributum postea in Concilio Ephesino citatum est. Liber Pontificalis refert eum Missas super martyrum sepulcra celebrari iussisse, consuetudinem quae liturgiam Romanam magnopere formavit. Quamquam diu ut martyr honoratus est, mors eius naturalis fuisse videtur. In coemeterio Sancti Callisti sepultus est. In calendario Romano tradito eius memoria die XXX Maii celebratur, tempore Pentecostes vel una cum Sancta Ioanna de Arco. Distinguendus est ab antipapa Felice II.',
+        '†274'
+      ),
+      (
+        'saint-petronilla',
+        'Sancta Petronilla',
+        'Virgo Romana saeculi primi, quae secundum traditionem filia spiritualis Sancti Petri habetur atque in coemeterio Domitillae sepulta est.',
+        'Sancta Petronilla virgo Romana saeculi primi fuit, cuius sepulcrum in coemeterio Domitillae, Via Ardeatina, ab antiquissimis temporibus veneratum est; pictura in eodem loco eam martyrem appellat. Propter nominis similitudinem, antiqua traditio eam filiam Sancti Petri esse putavit, quamquam verisimilius est eam ad familiam Flaviam pertinuisse atque filiam spiritualem Apostoli fuisse. Legenda narrat eam nuptias cum nobili viro nomine Flacco recusavisse atque post tres dies orationis et ieiunii pacifice obiisse. Anno 757 Papa Paulus I corpus eius ad sacellum iuxta Basilicam Sancti Petri transtulit, quod sacellum regum Franciae factum est; altare eius in hodierna Basilica Vaticana hanc coniunctionem adhuc servat. In calendario Romano tradito eius memoria die XXXI Maii celebratur, una cum festo Regalitatis Beatae Mariae Virginis.',
+        'Saec. I'
+      )
+      ) AS x(slug, name, short_description, full_biography, life_label)
+      ON s.slug = x.slug
+      ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+        name = EXCLUDED.name,
+        short_description = EXCLUDED.short_description,
+        full_biography = EXCLUDED.full_biography,
+        life_label = EXCLUDED.life_label;
+
+        -- IUNII
+
+        INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+        SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+        FROM saints s
+        JOIN (VALUES
+        (
+          'saint-francis-caracciolo',
+          'Sanctus Franciscus Caracciolo',
+          'Nobilis Neapolitanus et cofundator Clericorum Regularium Minorum, perpetua adoratione Sanctissimi Sacramenti atque vita paenitentiali insignis.',
+          'Ascanio Caracciolo anno 1563 in Villa Santa Maria, in Aprutio, ex nobili familia natus est. Post gravem morbum cutaneum, quem divinae curationi tribuebat, Deo se dedicare constituit atque sacerdos ordinatus est. Ob litteras per errorem ad alium Ascanium Caracciolo destinatas, ad fundationem Congregationis Clericorum Regularium Minorum una cum Ioanne Augustino Adorno anno 1588 vocatus est; congregatio a Sixto V approbata est. Haec congregatio peculiari quarto voto distinguebatur, quo sodales ecclesiasticas dignitates recusare tenebantur, atque perpetuam adorationem Sanctissimi Sacramenti instituit, die noctuque alternantibus adoratoribus. Franciscus munus superioris generalis pluries recusavit, sicut etiam omnes episcopales dignitates. Anno 1608 Aeserniae mortuus est. A Pio VII anno 1807 canonizatus est.',
+          '1563–1608'
+        ),
+        (
+          'saint-felician',
+          'Sanctus Felicianus',
+          'Senex martyr Romanus, frater Sancti Primi, qui cum eo sub Diocletiano apud Nomentum circa annum 297 cruciatus et decapitatus est.',
+          'Sanctus Felicianus Romanus nobilis genere fuit qui, sicut frater eius Primus, aetate provecta ad Christianam fidem conversus est atque reliquum vitae tempus operibus misericordiae impendit, Christianos in carceribus detentos persecutionis tempore visitans. Circiter octoginta annos natus fuisse dicitur cum, sub Diocletiano et Maximiano imperatoribus, fratres comprehensi ad Promotum praefectum Nomentanum ducti sunt. Felicianus manibus pedibusque ad palum affixus per tres dies sine cibo relictus est, sed sacrificare recusavit. Deinde frater eius coram eo cruciatus est, ac tandem ambo circa annum 297 capite plexi sunt. In Via Nomentana sepulti sunt, et anno 648 Theodorus I papa reliquias eorum ad ecclesiam Sancti Stephani in Caelio monte Romae transtulit. Martyrologium Romanum antiquum eum die 9 Iunii una cum Sancto Primo commemorat. Distinguendus est a Sancto Feliciano, episcopo Fulginatensi, qui die 24 Ianuarii colitur.',
+          '†c. 297'
+        ),
+        (
+          'saint-primus',
+          'Sanctus Primus',
+          'Nobilis Romanus, qui cum fratre suo Feliciano apud Nomentum sub Diocletiano circa annum 297 martyr occubuit, postquam diuturnam vitam Christianis serviendis impenderat.',
+          'Sanctus Primus patricius Romanus fuit qui una cum fratre suo Feliciano, post multos annos liberalitatis erga pauperes et persecutionem patientes, iam senex Christianam fidem amplexus est. Sub Diocletiano et Maximiano imperatoribus delati, duo fratres senes in carcerem coniecti, separati atque tormentis affecti sunt, ut unusquisque crederet alterum fidem negavisse. In fide constantes permanentes, apud Nomentum, quattuordecim fere milia passuum a Roma, circa annum 297 capite plexi sunt atque in Via Nomentana sepulti. Anno 648 Theodorus I papa corpora eorum ad ecclesiam Sancti Stephani in Caelio monte transtulit. Haec translatio primum exemplum fuit reliquiarum martyrum ex locis extra muros Romam transferendarum. Sacellum eorum musivo opere decoravit, quod adhuc exstat. Martyrologium Romanum antiquum eum die 9 Iunii una cum Sancto Feliciano commemorat.',
+          '†c. 297'
+        ),
+        (
+          'saint-basilides-of-rome',
+          'Sanctus Basilides Romanus',
+          'Miles Romanus martyr ineuntis quarti saeculi, qui una cum Cyrino, Nabore et Nazario in Via Aurelia colitur.',
+          'Sanctus Basilides miles Romanus fuit qui, secundum Acta in liturgia Romana recepta, una cum sociis suis Cyrino, Nabore et Nazario persecutione Diocletiani et Maximiani, circa annum 304, martyrium passus est. Dicuntur comprehensi, flagellati atque tandem decapitati postquam coram Aurelio praefecto fidem Christianam professi sunt; corpora eorum in Via Aurelia sepulta sunt. Historice solus Basilides in antiquis martyrologiis Romanis certo testatur, quae sepulcrum eius ad duodecimum lapidem Viae Aureliae situm die 12 Iunii commemorant. Nomina trium aliorum martyrum cum eius nomine in libris Romanis coniuncta sunt propter confusionem cum martyribus alibi cultis. Super eius sepulcrum basilica exstructa est, et reliquiae eius postea intra urbem translatae sunt. Martyrologium Romanum antiquum eum die 12 Iunii una cum Sanctis Cyrino, Nabore et Nazario commemorat, eodem die quo Sanctus Ioannes a Sancto Facundo colitur.',
+          '†c. 304'
+        ),
+        (
+          'saint-cyrinus',
+          'Sanctus Cyrinus',
+          'Martyr Romae in Via Aurelia una cum Sanctis Basilide, Nabore et Nazario commemoratus, sub Diocletiano circa annum 304.',
+          'Sanctus Cyrinus (Quirinus) unus ex quattuor martyribus est qui in liturgia Romana die 12 Iunii una cum Sanctis Basilide, Nabore et Nazario commemorantur. Secundum Acta in libris Romanis recepta, miles fuit qui cum sociis suis, persecutione Diocletiani et Maximiani, diis sacrificare recusavit, in carcerem coniectus et cruciatus est, atque in Via Aurelia circa annum 304 decapitatus est. Eruditi putant nomen eius in festum Romanum inductum esse propter confusionem cum Sancto Quirino, episcopo Sisciensi in Pannonia, cuius reliquiae Romae in catacumba Sancti Sebastiani venerabantur et cuius festum die 4 Iunii celebrabatur. Quamvis origo huius coniunctionis incerta sit, cultus eius Romae antiquus et firmiter constitutus est. Martyrologium Romanum antiquum eum die 12 Iunii una cum Sanctis Basilide, Nabore et Nazario commemorat.',
+          '†c. 304'
+        ),
+        (
+          'saint-nabor-of-rome',
+          'Sanctus Nabor Romanus',
+          'Martyr Romae die 12 Iunii una cum Sanctis Basilide, Cyrino et Nazario commemoratus, distinguendus a Nabore Mediolani culto.',
+          'Sanctus Nabor in liturgia Romana die 12 Iunii commemoratur tamquam unus ex quattuor martyribus Basilide, Cyrino, Nabore et Nazario, qui secundum Acta in Via Aurelia sub Diocletiano et Maximiano circa annum 304 passi esse dicuntur. Acta eum militem describunt qui cum sociis suis coram Aurelio praefecto diis sacrificare recusavit, flagellationem et carcerem perpessus est atque decapitatus est. Historici plerumque existimant nomen eius cum nomine martyris vere Romani Basilidis coniunctum esse propter confusionem cum Sancto Nabore Mediolanensi, milite qui apud Laudem cum Sancto Felice martyr occubuit, cuius reliquias Sanctus Ambrosius veneratus est et cuius festum die 12 Iulii celebratur. In libris tamen Romanis quattuor martyres iam a saeculo septimo simul celebrantur. Martyrologium Romanum antiquum eum die 12 Iunii una cum Sanctis Basilide, Cyrino et Nazario commemorat.',
+          '†c. 304'
+        ),
+        (
+          'saint-nazarius-of-rome',
+          'Sanctus Nazarius Romanus',
+          'Martyr Romae die 12 Iunii una cum Sanctis Basilide, Cyrino et Nabore commemoratus, distinguendus a Nazario Mediolani cum Celso culto.',
+          'Sanctus Nazarius in liturgia Romana die 12 Iunii commemoratur tamquam unus ex quattuor martyribus Basilide, Cyrino, Nabore et Nazario, qui secundum Acta milites fuerunt atque persecutione Diocletiani et Maximiani circa annum 304 in Via Aurelia necati sunt, postquam diis sacrificare recusaverunt et carcerem atque flagellationem perpessi sunt. Hodierni eruditi censent nomen Nazarii, sicut nomina Cyrini et Naboris, martyris Romani Basilidis nomini adiunctum esse propter confusionem cum sanctis alibi cultis, hoc in casu cum Sancto Nazario Mediolanensi, cuius corpus Sanctus Ambrosius anno 395 invenit et qui die 28 Iulii una cum Sancto Celso celebratur. Nihilominus quattuor martyres Romae saltem a saeculo septimo simul venerantur. Martyrologium Romanum antiquum eum die 12 Iunii una cum Sanctis Basilide, Cyrino et Nabore commemorat.',
+          '†c. 304'
+        ),
+        (
+          'saint-crescentia',
+          'Sancta Crescentia',
+          'Nutrix pueri Sancti Viti, quae eum in fide Christiana educavit atque una cum eo et marito suo Modesto circa annum 303 martyrio coronata est.',
+          'Sancta Crescentia, secundum legendam Sancti Viti, nutrix fuit iuvenis sancti Siculi et uxor Modesti, eius praeceptoris. Una cum marito suo Vitum clam in fide Christiana educavit. Cum pater eius paganus puerum ad fidem abnegandam cogere conaretur, Crescentia cum eis navem conscendit atque in Lucaniam Italiam meridionalem fugit. Ibi, deinde Romae, tres persecutione Diocletiani comprehensi sunt, diis sacrificare recusaverunt atque post varia tormenta circa annum 303 occisi sunt. Traditio narrat matronam nomine Florentiam corpora eorum in Lucania sepelivisse. Cultus Sancti Viti antiquissimus est, et nomina Modesti atque Crescentiae eius nomini in libris liturgicis Romanis a saeculo septimo coniuncta sunt. Martyrologium Romanum antiquum eam die 15 Iunii una cum Sanctis Vito et Modesto commemorat. Distinguenda est a Sancta Crescentia Höss, religiosa Franciscana saeculi duodevicesimi, quae Kaufbeuriae colitur.',
+          '†c. 303'
+        ),
+        (
+          'saint-modestus',
+          'Sanctus Modestus',
+          'Praeceptor pueri Sancti Viti, qui cum eo in Lucaniam fugit atque sub Diocletiano circa annum 303 martyrium passus est.',
+          'Sanctus Modestus, secundum legendam Sancti Viti, praeceptor fuit iuvenis sancti Siculi et maritus Crescentiae, eius nutricis. Cum puerum contra voluntatem patris pagani in fide Christiana educavisset, Modestus cum Vito et Crescentia in Lucaniam Italiam meridionalem fugit, cum pater filium ad apostasiam cogere conaretur. Ibi atque postea Romae tres persecutione Diocletiani comprehensi sunt. Quia diis sacrificare recusaverunt, variis tormentis affecti sunt, inter quae traduntur olla pice ferventi plena et bestiae ferae. Circa annum 303 mortui sunt. Corpora eorum a matrona nomine Florentia in Lucania sepulta esse dicuntur. Nomina Modesti et Crescentiae nomini Viti in libris Romanis a saeculo septimo coniuncta sunt. Martyrologium Romanum antiquum eum die 15 Iunii una cum Sanctis Vito et Crescentia commemorat. Distinguendus est a Sancto Modesto, episcopo Trevirensi, qui die 24 Februarii colitur.',
+          '†c. 303'
+        ),
+        (
+          'saint-vitus',
+          'Sanctus Vitus',
+          'Puer martyr Siculus et Lucanus sub Diocletiano circa annum 303, unus ex Quattuordecim Sanctis Auxiliatoribus, contra epilepsiam et morbos nervorum invocatus.',
+          'Sanctus Vitus (Guy) secundum legendam puer Siculus fuit, filius senatoris pagani, quem nutrix Crescentia eiusque maritus Modestus clam in fide Christiana educaverunt. Cum pater eum ad fidem abnegandam cogere conaretur, tres navem conscenderunt atque in Lucaniam Italiam meridionalem fugerunt. Romam adductus, Vitus filium Diocletiani ab spiritu maligno liberavisse dicitur; tamen, quia sacrificare recusavit, una cum sociis suis cruciatus est atque circa annum 303, duodecim fere annos natus, mortuus est. Cultus eius primum in Sicilia et Lucania, deinde per universam Europam late diffusus est. Reliquiae eius ad Sanctum Dionysium, deinde ad Corbeiam in Saxonia translatae sunt, atque patronus Bohemiae factus est. Inter Quattuordecim Sanctos Auxiliatores numeratus, contra epilepsiam, choream (saltationem Sancti Viti) atque morsus animalium invocatur. Martyrologium Romanum antiquum eum die 15 Iunii una cum Sanctis Modesto et Crescentia commemorat.',
+          '†c. 303'
+        ),
+        (
+          'saint-gregory-barbarigo',
+          'Sanctus Gregorius Barbarigo',
+          'Episcopus Patavinus et Cardinalis, reformator et fautor educationis, qui unitatem Ecclesiae promovit atque eruditis sui temporis amicitia iungebatur.',
+          'Gregorius Barbarigo Venetiis anno 1625 in nobili familia natus est. Iurisprudentiae studiis institutus, vocationem ad vitam religiosam sensit per influxum Fabii Chisii, postea Alexandri VII papae, tempore Congressus Monasteriensis. Sacerdos ordinatus, anno 1657 episcopus Bergomensis factus est, deinde anno 1664 episcopus Patavinus, cuius dioecesi usque ad mortem anno 1697 praefuit. Episcopatus eius exemplum fuit reformationis secundum Concilium Tridentinum: seminarium condidit atque typographiam insignem instituit, quae libros linguis Orientalibus edebat ad dialogum cum Christianis Orientalibus promovendum. Bibliothecam dioecesanam auxit atque cum viris doctis sui temporis amicitiam colebat. Unioni Christianorum Orientalium a Romana Ecclesia separatorum magnopere studuit. A Ioanne XXIII papa anno 1960 canonizatus est.',
+          '1625–1697'
+        ),
+        (
+          'saint-marcellian',
+          'Sanctus Marcellianus',
+          'Diaconus Romanus et geminus frater Sancti Marci, qui anno 286 una cum eo martyrio affectus est, postquam a Sancto Sebastiano in fide confirmatus erat.',
+          'Sanctus Marcellianus (Marcellianus) frater geminus Sancti Marci fuit; ambo diaconi Romani nobili genere orti, persecutione Diocletiani comprehensi sunt. Secundum Acta Sancti Sebastiani, post damnationem ad mortem triginta dierum spatium eis concessum est, quo parentes pagani, uxores et liberi lacrimis eos obsecraverunt ut diis sacrificarent atque vitam salvarent. Cum dubitare coepissent, Sanctus Sebastianus, tunc officialis militiae imperialis, eos ad constantiam hortatus est, atque verba eius universam familiam, etiam Chromatium praefectum, ad Christianam fidem converterunt. Fratres deinde pedibus ad palum affixi sunt atque, post diem noctemque in laudibus Dei consumptos, lanceis confossi anno 286 occubuerunt. In catacumba Balbinae, in Via Ardeatina, sepulti sunt, et reliquiae eorum postea ad ecclesiam Sanctorum Cosmae et Damiani translatae sunt. Martyrologium Romanum antiquum eum die 18 Iunii una cum Sancto Marco commemorat.',
+          '†286'
+        ),
+        (
+          'saint-mark-of-rome',
+          'Sanctus Marcus Romanus',
+          'Diaconus Romanus, qui anno 286 cum fratre gemino Marcelliano sub Diocletiano martyrio affectus est atque in Via Ardeatina sepultus.',
+          'Sanctus Marcus (Marcus) Romanus nobili genere ortus est qui una cum fratre gemino Marcelliano diaconus ordinatus atque persecutione Diocletiani propter fidem comprehensus est. Secundum Acta Sancti Sebastiani, fratres ad mortem damnati triginta dierum dilationem acceperunt, quibus parentes pagani Tranquillinus et Martia, uxores atque liberi eos obsecraverunt ut Christum abnegarent. Sanctus Sebastianus tamen eos confirmavit atque universam familiam convertit. Deinde iudici Fabiano traditi, ad columnam ligati sunt pedibusque clavis affixi. Per diem noctemque psalmos canentes perseveraverunt atque tandem lanceis confossi sunt anno 286. In catacumba Balbinae, in Via Ardeatina, sepulti sunt; sepulcrum eorum, a Papa Damaso ornatum, anno 1902 repertum est. Martyrologium Romanum antiquum eum die 18 Iunii una cum Sancto Marcelliano commemorat. Distinguendus est a Sancto Marco Evangelista atque a Sancto Marco papa.',
+          '†286'
+        ),
+        (
+          'saint-gervase',
+          'Sanctus Gervasius',
+          'Martyr Mediolanensis, frater Sancti Protasi, cuius reliquias Sanctus Ambrosius anno 386 invenit; una cum fratre urbis patronus.',
+          'Sanctus Gervasius martyr Mediolanensis fuit, cuius corpus una cum corpore fratris eius Protasi a Sancto Ambrosio mense Iunio anni 386 in coemeterio prope basilicam Sanctorum Naboris et Felicis inventum est, sicut Ambrosius ipse in epistula ad sororem Marcellinam narrat. Inventio, sanationibus comitata atque a Sancto Augustino, qui tunc Mediolani erat, testificata, solemnem translationem reliquiarum ad novam basilicam secuta est, quae hodie basilica Sancti Ambrosii appellatur, ubi postea Ambrosius ipse iuxta eos sepultus est. De tempore et circumstantiis martyrii eorum nihil certi cognoscitur. Posterior legenda eos geminos filios martyrum Vitalis et Valeriae facit atque narrat Gervasium flagellis plumbo oneratis sub Nerone, vel potius saeculo secundo, ad mortem caesum esse. Duo fratres patroni Mediolanensium facti sunt atque cultus eorum per Occidentem celeriter diffusus est. Martyrologium Romanum antiquum eum die 19 Iunii una cum Sancto Protaso commemorat.',
+          'Saec. II'
+        ),
+        (
+          'saint-juliana-falconieri',
+          'Sancta Iuliana Falconeria',
+          'Nobilis Florentina, quae moniales Servitas, Mantellatas appellatas, fundavit atque in mortis hora Eucharistiam miraculose accepit.',
+          'Iuliana Falconeria Florentiae circa annum 1270 in potentissima familia Falconeria nata est; patruus eius Alexis unus ex Septem Sanctis Fundatoribus Servorum Mariae fuit. Matrimonium recusans, habitum Servitarum a Sancto Philippo Benitio accepit atque congregationem Mantellatarum pro mulieribus Deo consecratis fundavit. Aegrotis ministravit, morientibus solacium praebuit atque communitatem suam sapienter gubernavit. In lecto mortis, cum ob gravem infirmitatem Eucharistiam deglutire non posset, petivit ut hostia consecrata super pectus eius poneretur. Secundum traditionem Servitarum, hostia in corpus eius miraculose penetravit atque imago Christi crucifixi in cute eius apparuit. Anno 1341 mortua est. Clemens XII papa anno 1737 eam canonizavit.',
+          'c. 1270–1341'
+        ),
+        (
+          'saint-protase',
+          'Sanctus Protasius',
+          'Martyr Mediolanensis, frater Sancti Gervasii, cuius reliquiae a Sancto Ambrosio anno 386 inventae atque in eius basilica depositae sunt.',
+          'Sanctus Protasius (Protasius) martyr Mediolanensis fuit, una cum fratre suo Gervasio veneratus. Corpora eorum a Sancto Ambrosio mense Iunio anni 386 inventa sunt, cum ille novam basilicam suam consecrare pararet. Ambrosius eventum atque miracula quae eum comitata sunt in epistula ad sororem Marcellinam describit; Sanctus Augustinus quoque, qui Mediolani aderat, de inventione testatur. Reliquiae sub altari basilicae, hodie Sancti Ambrosii appellatae, depositae sunt, ubi Ambrosius ipse postea inter eos sepultus est; tria corpora ibi adhuc requiescunt. Circumstantiae martyrii eorum historice ignotae sunt. Posterior legenda eos geminos filios Sanctorum Vitalis et Valeriae Ravennatium facit atque narrat Prot asium postquam sacrificare recusavisset decapit atum esse, probabiliter saeculo secundo. Nomina eorum in Canonem Romanum Missae inserta sunt, atque ecclesiae eis toto Occidente dedicatae sunt. Martyrologium Romanum antiquum eum die 19 Iunii una cum Sancto Gervasio commemorat.',
+          'Saec. II'
+        ),
+        (
+          'saint-silverius',
+          'Sanctus Silverius',
+          'Papa ab anno 536 ad 537, a Byzantinis depositus et exsulatus quod Anthimum patriarcham Monophysitam restituere recusavisset; in insula Palmaria martyr obiit.',
+          'Sanctus Silverius, filius Sancti Hormisdae papae, mense Iunio anni 536 episcopus Romanus electus est, impulsu Theodahadi regis Ostrogothorum. Cum Belisarius dux Byzantinus Romam occupavisset, Theodora imperatrix papam Anthimum, patriarcham Constantinopolitanum depositum, restituere postulavit; Silverius autem constanter recusavit. Falso crimine coniurationis cum Gothis accusatus, mense Martio anni 537 depositus est, ad monachi condicionem redactus atque Pataram in Lycia exsul missus, dum diaconus Vigilius eius loco constituebatur. Iustinianus imperator investigationem iussit atque eum Romam redire permisit, sed in potestatem Vigilii traditus est atque in insula Palmaria, ad litus Latii sita, inclusus, ubi fame et malis tractationibus mortuus est, probabiliter die 2 Decembris anni 537. Martyr veneratus, in ipsa insula sepultus est. Martyrologium Romanum antiquum eum die 20 Iunii commemorat.',
+          '†537'
+        ),
+        (
+          'saint-william-of-vercelli',
+          'Sanctus Guilielmus Vercellensis',
+          'Eremita Italicus, qui monasterium Montis Virginis in Apennino fundavit, celebre sanctuarium Marianum adhuc exsistens.',
+          'Guilielmus anno 1085 Vercellis, in Pedemontio, natus est atque iuvenis peregrinationem Compostellanam suscepit. Peregrinationibus et exemplo eremitarum inspiratus, in montem Partenium Campaniae secessit, ubi severam paenitentiae vitam egit. Sanctitas eius discipulos attraxit atque circa annum 1119 monasterium Montis Virginis fundavit, quod hodie celebre sanctuarium Marianum est, necnon congregationem Guilielmitarum, ramum eremitarum Benedictinorum. Amicus atque consiliarius Rogeri II regis Siciliae fuit. Postea alia eremitoria in Apulia et Lucania fundavit atque anno 1142 in monasterio Guglieti mortuus est.',
+          '1085–1142'
+        ),
+        (
+          'saint-john-martyr-of-rome',
+          'Sanctus Ioannes',
+          'Officialis Romanus, qui anno 362 sub Iuliano Apostata in propria domo in Caelio monte una cum socio Paulo martyrio affectus est.',
+          'Ioannes officialis Romanus fuit, olim, ut traditur, miles in aula Constantini, qui bellicis virtutibus claruerat. Sub Iuliano Apostata imperatore, ipse atque socius eius Paulus munera in exercitu Terentiani ducis accipere rogati sunt, sed sub duce pagano militare recusaverunt atque fidem Christianam professi sunt. Clam in domo eorum in Caelio monte occisi sunt, corpora autem in horto sepulta sunt, ne publicus cultus martyrum excitaretur. Senator Pammachius postea basilicam super domum eorum exstruxit, quae adhuc exstat atque Basilica Sanctorum Ioannis et Pauli Romae appellatur. Domus antiqua infra basilicam archaeologice confirmata est.',
+          '†362'
+        ),
+        (
+          'saint-john-of-sahagun',
+          'Sanctus Ioannes a Sancto Facundo',
+          'Religiosus Augustinianus Salmanticensis, Pacis Castellae appellatus, praeclarus praedicator qui familias nobiles inter se discordantes reconciliavit.',
+          'Ioannes a Sancto Facundo anno 1430 in oppido Sahagun, Legionis regno, natus est. Post educationem apud Benedictinos atque ordinationem sacerdotalem ut clericus saecularis, plura beneficia ecclesiastica obtinuit, donec conscientiae motus omnia dimittere eum impulit atque tandem anno 1463 Ordinem Augustinianum Salmanticae ingressus est. Praedicatio eius in illa urbe academica per totam Castellam celebris facta est. Vitia societatis aperte reprehendebat, contra aleam, blasphemiam atque pauperum oppressionem a divitibus fortiter praedicando insurgens. Praecipuum eius opus fuit reconciliatio familiarum nobilium Salmanticensium, quarum bella privata urbem devastabant. Solus inter factiones armatas ambulavisse atque eas ad pacem persuadendo perduxisse traditur. Die 11 Iunii 1479 mortuus est, fortasse veneno a muliere cuius illicitam consuetudinem reprehenderat necatus. Ab Alexandro VIII papa anno 1690 canonizatus est.',
+          '1430–1479'
+        ),
+        (
+          'saint-paul-martyr-of-rome',
+          'Sanctus Paulus',
+          'Officialis Romanus, qui anno 362 sub Iuliano Apostata in propria domo in Caelio monte una cum socio Ioanne martyrio affectus est.',
+          'Paulus officialis Romanus atque socius Sancti Ioannis fuit; ambo, ut traditur, milites olim in aula Constantini fuerant. Cum Iulianus Apostata imperator eos in servitium Terentiani ducis vocare conaretur, sub duce pagano militare recusaverunt atque fidem Christianam palam professi sunt. Ne publici martyres fierent, clam in propria domo in Caelio monte occisi atque in horto sepulti sunt. Cultus tamen eorum celeriter diffusus est, et Basilica Sanctorum Ioannis et Pauli, a senatore Pammachio super eorum domum exstructa, adhuc inter praecipuas ecclesias titulares Romae numeratur. Nomina eorum in Canone Romano Missae recitantur.',
+          '†362'
+        )
+        ) AS x(slug, name, short_description, full_biography, life_label)
+        ON s.slug = x.slug
+        ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+          name = EXCLUDED.name,
+          short_description = EXCLUDED.short_description,
+          full_biography = EXCLUDED.full_biography,
+          life_label = EXCLUDED.life_label;
+          -- IULIUS
+
+          INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+          SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+          FROM saints s
+          JOIN (VALUES
+          (
+            'saint-martinian',
+            'Sanctus Martinianus',
+            'Martyr Romanus, una cum Processso veneratus, qui, secundum traditionem, custodiae Apostolorum Petri et Pauli in carcere Mamertino praepositus, eorum praedicatione conversus est atque in Via Aurelia capite truncatus.',
+            'Sanctus Martinianus martyr Romanus saeculi primi habetur atque semper una cum Sancto Processso commemoratur. Traditio narrat eos custodes fuisse Apostolorum Petri et Pauli in carcere Mamertino, ibique praedicatione Apostolorum conversos et baptizatos esse; postea vero, sub Nerone, tormentis affectos atque in Via Aurelia capite truncatos esse. Quamvis acta eorum multa fabulosa contineant, antiquitas cultus eorum certissima est. Sepulcrum eorum in coemeterio Damasi, iuxta Viam Aureliam, ab antiquis temporibus veneratum est. Reliquiae saeculo IX, sub Pontifice Paschali I, ad Basilicam Vaticanam translatae sunt, ubi adhuc servantur. Calendarium Romanum traditum Sanctos Processum et Martinianum die II Iulii commemorat. Hic distinguendus est a Sancto Martiniano eremita Caesariensi.',
+            '† saec. I'
+          ),
+          (
+            'saint-processus',
+            'Sanctus Processus',
+            'Martyr Romanus, qui secundum traditionem Sanctos Petrum et Paulum in carcere Mamertino custodiebat, ab eis conversus atque baptizatus.',
+            'Sanctus Processus martyr Romanus saeculi primi veneratur atque una cum Sancto Martiniano commemoratur. Secundum eorum legendam, ambo milites erant qui Sanctos Petrum et Paulum in carcere Mamertino custodiebant. Praedicatione Apostolorum conversi sunt atque baptizati aqua quam Petrus miraculose ex saxo manare fecit. Deinde ipsi flagellati sunt atque in Via Aurelia capite truncati. Cultus eorum antiquissimus est: basilica super eorum sepulcrum in coemeterio Damasi constructa est, ubi Sanctus Gregorius Magnus praedicavit. Reliquiae postea ad Basilicam Sancti Petri translatae sunt, ubi sub altari transeptus meridionalis requiescunt. Calendarium Romanum traditum Sanctos Processum et Martinianum die II Iulii commemorat, una cum festo Visitationis Beatae Mariae Virginis.',
+            '† saec. I'
+          ),
+          (
+            'seven-holy-brothers-martyrs',
+            'Septem Sancti Fratres',
+            'Septem filii Sanctae Felicitatis, Romae circa annum 150 martyrium passi, diversis diebus atque diversis suppliciis necati.',
+            'Septem Sancti Fratres, Ianuarius, Felix, Philippus, Silvanus, Alexander, Vitalis et Martialis, filii matronae Romanae Felicitatis venerantur, quae ipsa post filiorum supplicia martyrium passa esse traditur. Eorum Acta eos iuvenes nobili animo describunt, qui sacrificare diis Romanis recusaverunt atque separatim damnati sunt, singuli diversis suppliciis affecti: alii capite truncati, unus flagellatus, alius igne combustus. Historici dubitaverunt num revera filii carnales Sanctae Felicitatis Romanae fuerint, an potius traditio diversos martyres in unam familiam liturgicam coniunxerit. Quamvis quaestiones historicae supersint, cultus eorum antiquissimus est atque festum eorum in Calendario Romano receptum est.',
+            '† circa 150'
+          ),
+          (
+            'saint-pius-i',
+            'Sanctus Pius I',
+            'Papa ab anno circiter 140 ad 155, frater Hermae, qui haeresibus Gnosticorum et Marcionis restitit atque martyr veneratur.',
+            'Sanctus Pius I Episcopus Romanus fuit ab anno circiter 140 usque ad annum 155, imperante Antonino Pio. Secundum Fragmentum Muratorianum frater erat Hermae, auctoris operis antiqui christiani quod Pastor appellatur; fortasse ipse Aquileiae natus est. Pontificatus eius praecipue insignis fuit certamine contra doctores gnosticos, inter quos Valentinus et Cerdo Romae versabantur, atque contra Marcionem, cuius repudiationem Veteris Testamenti damnare noluit. Posterior traditio ei tribuit quasdam normas de Paschate celebrando atque de conversionibus in Ecclesiam recipiendis. Quamvis fontes antiquissimi mortem violentam eius non describant, in liturgia Romana martyr colitur. Calendarium Romanum traditum eum die XI Iulii commemorat. Distinguendus est a posterioribus Pontificibus Pio II usque ad Pium XII.',
+            '† circa 155'
+          ),
+          (
+            'saint-felix-of-milan',
+            'Sanctus Felix Mediolanensis',
+            'Miles qui una cum Sancto Nabore prope Mediolanum circa annum 303 martyrium passus est, cuius sepulcrum a Sancto Ambrosio honoratum fuit.',
+            'Sanctus Felix miles fuit, probabiliter origine Mauretaniensis, qui una cum socio Sancto Nabore Laude, prope Mediolanum, circa annum 303, sub imperatoribus Diocletiano et Maximiano, martyrium passus est. Corpora eorum a pia Christiana muliere Mediolanum translata sunt atque extra Portam Vercellinam sepulta, ubi inde a saeculo IV venerabantur. Sanctus Ambrosius eos magno honore habuit atque basilicam super eorum sepulcrum aedificavit, quae postea ecclesia Sancti Francisci Maioris appellata est. Prope eorum sepulcrum anno 386 reliquias Sanctorum Gervasii et Protasii invenit. Reliquiae Felicis et Naboris anno 1164 a Rainaldo Dasselensi Coloniam translatae sunt. Calendarium Romanum traditum Sanctos Naborum et Felicem die XII Iulii commemorat. Hic distinguendus est a multis aliis martyribus nomine Felicis, inter quos Sanctus Felix Romanus die XXX Augusti commemoratus.',
+            '† circa 303'
+          ),
+          (
+            'saint-john-gualbert',
+            'Sanctus Ioannes Gualbertus',
+            'Nobilis Florentinus qui fratrem suum occisum die Parasceves interfectori dimisit, monachus factus est atque Congregationem Vallumbrosanam Benedictinam fundavit.',
+            'Ioannes Gualbertus circa annum 995 Florentiae natus est, ex nobili familia Visdominorum. Fratris sui caedem ulcisci cupiens, homicidam in angusto itinere die Parasceves invenit. Ille ante eum genibus provolutus veniam nomine Christi petivit. Ioannes, misericordia motus, eum pepercit. Postea in ecclesiam Sancti Miniatis ad Montem ingressus, ante crucifixum genua flexit; secundum traditionem, imago Christi caput inclinavit quasi eius misericordiam approbans. Saeculo renuntians, monasterium Benedictinum ingressus est. Cum tamen disciplinam ibi nimis laxam invenisset, circa annum 1039 monasterium Vallumbrosae in Apenninis, supra Florentiam, fundavit, ubi strictior disciplina Benedictina vigebat. Congregatio eius conversis fratribus ad opera temporalia destinatis monachos ad orationem et contemplationem vacare permisit. A Caelestino III anno 1193 canonizatus est.',
+            'circa 995–1073'
+          ),
+          (
+            'saint-nabor-of-milan',
+            'Sanctus Nabor Mediolanensis',
+            'Miles origine Africana, qui circa annum 303 Laude martyrium passus atque Mediolani sepultus est, ubi eius sepulcrum a Sancto Ambrosio veneratum fuit.',
+            'Sanctus Nabor miles origine Africae Septentrionalis fuit, qui in exercitu Maximiani militabat atque una cum socio Sancto Felice circa annum 303 Laude, prope Mediolanum, persecutione Diocletiani, martyrium passus est. Corpora eorum Mediolanum translata sunt atque extra moenia sepulta, ubi sepulcrum eorum inter celeberrima urbis numerabatur. Sanctus Ambrosius eos honoravit, eosque quasi semina peregrina quae in terra Mediolanensi fructum attulissent commemoravit. In eorum honorem basilicam aedificavit atque prope eorum sepulcrum corpora Sanctorum Gervasii et Protasii invenit. Reliquiae saeculo XII Coloniam translatae sunt. Calendarium Romanum traditum Sanctos Naborum et Felicem die XII Iulii commemorat, una cum Sancto Ioanne Gualberto. Hic distinguendus est a Sancto Nabore Romano, qui cum Sanctis Basilide, Cyrino et Nazario die XII Iunii commemoratur.',
+            '† circa 303'
+          ),
+          (
+            'saint-alexius',
+            'Sanctus Alexius',
+            'Vir Dei Romanus, qui secundum legendam divitias et matrimonium reliquit ut ignotus mendicus sub gradibus domus paternae viveret.',
+            'Sanctus Alexius, vir Dei appellatus, confessor saeculi V colitur. Secundum legendam, quae Edessae in Syria orta est atque postea Romae diffusa, filius senatoris Romani divitis fuit. Nocte nuptiarum domum reliquit atque in Oriente mendici vitam egit. Post multos annos Romam ignotus rediit et in domo patris sui sub scala hospitio receptus est, ubi per septendecim annos contemptum et iniurias servorum patienter toleravit. Post eius mortem, quae circa annum 417 sub Pontifice Innocentio I accidisse dicitur, documentum inventum est quod veram eius identitatem patefecit. Cultus eius Romae praecipue viguit in ecclesia Sanctorum Bonifacii et Alexii in Aventino. Calendarium Romanum traditum festum eius die XVII Iulii celebrat.',
+            '† circa 417'
+          ),
+          (
+            'saint-symphorosa',
+            'Sancta Symphorosa',
+            'Vidua Tiburtina, quae cum septem filiis suis circa annum 138 sub Hadriano imperatore martyrium passa est atque in flumen Anienem proiecta.',
+            'Sancta Symphorosa Christiana vidua Tiburtina fuit, quae una cum septem filiis suis circa annum 138, imperante Hadriano, martyrium passa est. Secundum Acta eius, quae antiquitatem non contemnendam habent, uxor Getulii tribuni fuit, qui ipse martyr occubuerat. Cum Hadrianus novam villam suam Tiburi dedicaret, sacerdotes pagani declaraverunt deos sacrificium eius postulare. Symphorosa thus offerre recusavit; caesa et capillis suspensa, tandem in Anienem proiecta est, lapide ad collum eius alligato. Postero die septem filii eius, Crescens, Iulianus, Nemesius, Primitivus, Iustinus, Stacteus et Eugenius, singulis diversis modis necati sunt. Reliquiae eorum ad nonum miliarium Viae Tiburtinae sepultae sunt. Calendarium Romanum traditum Sanctam Symphorosam eiusque septem filios die XVIII Iulii commemorat, una cum Sancto Camillo de Lellis.',
+            '† circa 138'
+          ),
+          (
+            'saint-margaret-of-antioch',
+            'Sancta Margarita Antiochena',
+            'Virgo martyr Antiochiae Pisidiae, in Oriente Marina appellata, circa annum 304 occisa, cuius legenda draconem superantem narrat.',
+            'Sancta Margarita Antiochena, quae in Ecclesia Orientali Sancta Marina appellatur, virgo fuit quae Antiochiae Pisidiae circa annum 304, persecutione Diocletiani, martyrium passa est. Secundum legendam filia sacerdotis pagani erat atque a nutrice Christiana educata est. Praefecti Olybrii nuptias recusavit, propter quod tormentis affecta atque tandem capite truncata est. Celebrissima pars legendae narrat eam a dracone absorptam esse, sed signo crucis quem secum gerebat ventrem eius ruptum effugisse. Propter hanc traditionem mulieres in partu eius patrocinium invocaverunt, atque inter Quattuordecim Auxiliatores numerata est. Cultus eius in Occidente post expeditiones sacras late diffusus est. Calendarium Romanum traditum eam die XX Iulii commemorat, una cum Sancto Hieronymo Aemiliani. Distinguenda est a Sancta Margarita Scotiae et Sancta Margarita Cortonensi.',
+            '† circa 304'
+          ),
+          (
+            'saint-praxedes',
+            'Sancta Praxedis',
+            'Virgo Romana saeculi II, una cum sorore Pudentiana venerata ob caritatem erga Christianos persecutione oppressos.',
+            'Sancta Praxedis virgo Romana saeculi II fuit, secundum traditionem filia senatoris Pudentis et soror Sanctae Pudentianae. Secundum legendam vitam et divitias suas in servitium Christianorum persecutione oppressorum impendit: eos in domo sua hospitio accepit, captivos curavit atque sanguinem martyrum spongia collegit, antequam sub Marco Aurelio vel Antonino Pio in pace moreretur. Antiquissima ecclesia titularis Sanctae Praxedis in Esquilino, a Pontifice Paschali I saeculo IX restaurata et suis musivis insignis, nomen eius servat. Sepulta esse dicitur in coemeterio Priscillae iuxta sororem suam. Calendarium Romanum traditum eam die XXI Iulii commemorat, una cum Sancto Laurentio Brundusino.',
+            '† saec. II'
+          ),
+          (
+            'saint-liborius',
+            'Sanctus Liborius',
+            'Episcopus Cenomanensis saeculi IV, amicus Sancti Martini Turonensis, cuius reliquiae Paderbornae eum patronum Westphaliae fecerunt.',
+            'Sanctus Liborius episcopus Cenomanensis in Gallia saeculo IV fuit, quartus in successione episcoporum illius sedis, quam fere quinquaginta annos rexit usque ad mortem circa annum 397. Amicus Sancti Martini Turonensis fuit, qui secundum traditionem eum in extremo vitae tempore adiuvit. Evangelium in regionibus ruralibus dioecesis suae propagavit, multos sacerdotes ordinavit atque ecclesias aedificavit. Anno 836 reliquiae eius Cenomanis Paderbornam in Saxonia translatae sunt, rogante episcopo Badurado. Ex hac translatione vinculum amicitiae inter Ecclesias Cenomanensem et Paderbornensem ortum est, quod usque hodie perseverat. Sanctus Liborius patronus Paderbornae et Westphaliae factus est atque contra calculos renales invocatur. Calendarium Romanum traditum eum die XXIII Iulii commemorat, una cum Sancto Apollinari.',
+            '† circa 397'
+          ),
+          (
+            'saint-christina',
+            'Sancta Christina',
+            'Virgo martyr Volsiniensis in Etruria, quae circa annum 300 post multa tormenta pro fide occisa esse traditur.',
+            'Sancta Christina Volsiniensis virgo fuit quae Volsiniis, ad lacum eiusdem nominis in Etruria sitis, circa annum 300, probabiliter persecutione Diocletiani, martyrium passa est. Cultus eius antiquus et bene testatus est: catacumba eius nomine appellata Volsiniis exstat, atque sepulcrum eius inde a saeculo IV veneratum est. Legenda eius, quae postea cum historia Christinae Tyriensis confusa est, narrat eam filiam magistratus pagani fuisse, qui idola aurea patris sui fregit ut fragmenta pauperibus distribueret. Traditur eam etiam in lacum proiectam lapide molari alligato superfuisse, antequam sagittis occideretur. Calendarium Romanum traditum eam die XXIV Iulii commemorat, in vigilia Sancti Iacobi. Distinguenda est ab aliis sanctis nomine Christina, inter quas Christina Mirabilis.',
+            '† circa 300'
+          ),
+          (
+            'saint-christopher',
+            'Sanctus Christophorus',
+            'Martyr Lyciae in Asia Minore, circa annum 251 sub Decio occisus, celebris ob legendam qua Christum Infantem per flumen portavit.',
+            'Sanctus Christophorus martyr in Lycia Asiae Minoris circa annum 251, persecutione Decii, passus est. Cultus eius antiquus et late diffusus est: iam anno 452 ecclesia in Bithynia ei dedicata erat, atque nomen eius in Martyrologio Hieronymiano invenitur. Legenda popularis, quae Medio Aevo amplificata est, narrat gigantem nomine Reprobum dominum potentissimum quaesivisse cui serviret. Ab eremita instructus, viatores per flumen portabat. Quadam nocte puerum trans flumen tulit, qui paulatim gravior factus est atque se Christum esse revelavit, mundi pondus portans. Exinde nomen Christophorus, id est Christum ferens, accepit. Contra mortem subitam invocabatur atque patronus viatorum habetur. Calendarium Romanum traditum eum die XXV Iulii commemorat, una cum Sancto Iacobo Maiore.',
+            '† circa 251'
+          ),
+          (
+            'saint-pantaleon',
+            'Sanctus Pantaleon',
+            'Medicus Nicomediensis, circa annum 305 sub Diocletiano martyr occisus, inter Quattuordecim Auxiliatores numeratus atque medicorum patronus.',
+            'Sanctus Pantaleon, etiam Panteleimon appellatus, medicus Nicomediae in Bithynia fuit, qui circa annum 305 persecutione Diocletiani martyrium passus est. Secundum Acta eius filius patris pagani et matris Christianae fuit, medicinam studuit atque medicus imperatoris Galerii factus est. A sacerdote Hermolao ad fidem Christianam reductus est. Pauperes gratis curabat, propter quod a collegis invidis accusatus est. Postquam varias suppliciorum formas superavit, tandem capite truncatus est. Cultus eius tam in Oriente quam in Occidente celeriter diffusus est. Inter Quattuordecim Auxiliatores numeratur atque medicorum patronus colitur. Reliquia sanguinis eius Ravelli celebris est, quia in festo eius liquefieri dicitur. Calendarium Romanum traditum eum die XXVII Iulii commemorat.',
+            '† circa 305'
+          ),
+          (
+            'saint-celsus',
+            'Sanctus Celsus',
+            'Puer comes Sancti Nazarii, ab eo baptizatus atque una cum eo Mediolani sub Nerone martyr occisus.',
+            'Celsus puer Gallus fuit quem, secundum traditionem, Sanctus Nazarius baptizavit atque secum in itineribus evangelicis per Galliam et Italiam septentrionalem duxit. Ambo Mediolani comprehensi et sub Nerone circa annum 68 occisi sunt. Reliquiae eorum anno 395 a Sancto Ambrosio inventae atque in Basilica Apostolorum Mediolanensi depositae sunt, quae nunc San Nazaro Maggiore appellatur. Inde a tempore illo Celsus una cum Nazario veneratur. Calendarium Romanum traditum eos die XXVIII Iulii commemorabat, una cum Pontificibus Victore I et Innocentio I.',
+            '† saec. I'
+          ),
+          (
+            'saint-innocent-i',
+            'Sanctus Innocentius I',
+            'Papa ab anno 401 ad 417, qui Ecclesiam tempore direptionis Romae rexit, primatum Romanum defendit atque Pelagianismum damnavit.',
+            'Sanctus Innocentius I Episcopus Romanus fuit a Decembri anni 401 usque ad mortem suam die XII Martii anni 417. Pontificatus eius tempore Roma ab Alarico anno 410 direpta est; ipse tamen eo tempore Ravennae aberat, ubi pacem componere conabatur. Auctoritatem Sedis Romanae strenue defendit atque in rebus ecclesiarum Galliae, Hispaniae, Africae et Orientis intervenit. Sanctum Ioannem Chrysostomum contra adversarios eius sustinuit atque anno 417 condemnationem Pelagii et Caelestii a conciliis Africanis pronuntiatam confirmavit, unde Sanctus Augustinus celebre illud dictum protulit rem iam esse finitam. Epistulae eius magni momenti sunt ad cognitionem iuris canonici antiquissimi. Confessor obiit atque in Via Portuensi sepultus est. Calendarium Romanum traditum eum die XXVIII Iulii commemorat, una cum Sanctis Nazario et Celso atque Sancto Victore I.',
+            '† 417'
+          ),
+          (
+            'saint-nazarius',
+            'Sanctus Nazarius',
+            'Christianus Romanus qui Mediolani sub Nerone martyrium passus est, cuius reliquiae anno 395 a Sancto Ambrosio inventae sunt.',
+            'Nazarius Christianus Romanus aetatis apostolicae fuit, patre pagano et matre Christiana natus. Missiones evangelicas per Galliam et Italiam septentrionalem suscepit, antequam Mediolani sub Nerone circa annum 68 una cum iuvene comite Celso comprehenderetur atque occideretur. Cultus eius paene oblivioni traditus est, donec Sanctus Ambrosius anno 395, visione divina ductus, reliquias eius prope Mediolanum invenit. Sanguis adhuc liquidus et caput integrum inventa esse dicuntur, quod Ambrosius miraculum habuit. Reliquias in Basilica Apostolorum deposuit, quae nunc San Nazaro Maggiore appellatur. Epistula Ambrosii de hac inventione unum ex antiquissimis documentis translationis reliquiarum constituit.',
+            '† saec. I'
+          ),
+          (
+            'saint-victor-i',
+            'Sanctus Victor I',
+            'Papa ab anno circiter 189 ad 199, primus Episcopus Romanus lingua Latina utens, qui celebrationem Paschae die Dominico defendit atque martyr colitur.',
+            'Sanctus Victor I, origine Africae Romanae natus, Episcopus Romanus fuit ab anno circiter 189 usque ad mortem circa annum 199, imperantibus Commodo et Septimio Severo. Primus Pontifex Romanus fuisse traditur qui lingua Latina scripsit. Primus etiam inter Pontifices notus est qui Ecclesias Asiae Minoris de die celebrationis Paschae severe monuit, insistens ut Pascha semper die Dominico celebraretur; controversia tamen precibus Sancti Irenaei mitigata est. Theodotum Coriarium quoque excommunicavit, quia divinitatem Christi negabat. Quamvis circumstantiae mortis eius non tradantur, in traditione Romana martyr veneratur. Calendarium Romanum traditum eum die XXVIII Iulii commemorat, una cum Sanctis Nazario et Celso atque Sancto Innocentio I. Distinguendus est a posterioribus Pontificibus Victore II et Victore III.',
+            '† circa 199'
+          ),
+          (
+            'saint-beatrix',
+            'Sancta Beatrix',
+            'Martyr Romana quae fratres suos Simplicium et Faustin um sepelivit atque ipsa circa annum 303 propter fidem strangulata est.',
+            'Sancta Beatrix, quae etiam Viatrix appellatur, martyr Romana saeculi IV fuit atque soror Sanctorum Simplicii et Faustini. Postquam fratres eius circa annum 303, persecutione Diocletiani, capite truncati atque corpora eorum in Tiberim proiecta sunt, ipsa reliquias eorum recuperavit atque in coemeterio Generosae, iuxta Viam Portuensem, sepelivit. Deinde per aliquot menses in domo matronae Christianae Lucinae habitavit, orationi dedita. Vicinus quidam nomine Lucretius, qui bona eius possidere cupiebat, eam Christianam esse denuntiavit. In carcere noctu strangulata est atque a Lucina iuxta fratres suos sepulta. Nomen eius, forma antiquiore Viatrix, in Martyrologio Hieronymiano invenitur. Calendarium Romanum traditum Sanctos Felicem, Simplicium, Faustin um et Beatricem die XXIX Iulii commemorat, una cum Sancta Martha. Distinguenda est a Beatrice Beata Estensi aliisque sanctis eiusdem nominis.',
+            '† circa 303'
+          ),
+          (
+            'saint-faustinus-of-rome',
+            'Sanctus Faustinus Romanus',
+            'Martyr Romanus qui una cum fratre Simplicio circa annum 303 sub Diocletiano capite truncatus est atque a sorore Beatrice sepultus.',
+            'Sanctus Faustinus martyr Romanus fuit qui una cum fratre suo Sancto Simplicio circa annum 303, imperante Diocletiano, pro fide mortem passus est. Acta eorum narrant fratres, postquam sacrificare diis recusaverunt, crudeliter tortos et capite truncatos esse, atque corpora eorum in Tiberim proiecta. Soror eorum Sancta Beatrix corpora recuperavit atque in coemeterio Generosae iuxta Viam Portuensem, sexto miliario ab urbe Roma, sepelivit. Cultus eorum testatur Martyrologium Hieronymianum atque basilica saeculo IV super sepulcrum eorum aedificata, cuius excavationibus pictura parietalis inventa est tres martyres cum Christo exhibens. Calendarium Romanum traditum Sanctos Felicem, Simplicium, Faustin um et Beatricem die XXIX Iulii commemorat. Hic distinguendus est a Sancto Faustino Brixiensi, qui una cum Sancto Iovita martyrium passus est atque die XV Februarii commemoratur.',
+            '† circa 303'
+          ),
+          (
+            'saint-felix-ii-pope',
+            'Sanctus Felix II',
+            'Episcopus Romanus saeculi IV, durante exsilio Liberii electus, qui anno 365 mortuus est atque diu tamquam Papa et martyr veneratus fuit.',
+            'Sanctus Felix II archidiaconus Romanus fuit qui Episcopus Romanus anno 355 consecratus est, cum Pontifex Liberius ab imperatore Constantio II Ariano in exsilium missus esset, quia Sanctum Athanasium damnare recusaverat. Cum Liberius anno 358 rediret, populus Felicem ex urbe expulit. Ille ad praedium suum prope Portum secessit, ubi die XXII Novembris anni 365 mortuus est. Quamvis hodie antipapa numeretur, posterior confusio eum cum martyre Romano nomine Felice identificavit. Propter hanc confusionem per saecula tamquam legitimus Pontifex et martyr honoratus est, atque nomen eius in Martyrologium Romanum et in catalogos Pontificum receptum est. Calendarium Romanum traditum eum die XXIX Iulii commemorat sub titulo Sanctorum Felicis, Simplicii, Faustini et Beatricis martyrum, una cum Sancta Martha. Distinguendus est a Sancto Felice I Papa, qui die XXX Maii commemoratur.',
+            '† 365'
+          ),
+          (
+            'saint-simplicius-of-rome',
+            'Sanctus Simplicius Romanus',
+            'Martyr Romanus qui una cum fratre Faustino circa annum 303 sub Diocletiano occisus atque in Via Portuensi sepultus est.',
+            'Sanctus Simplicius martyr Romanus fuit qui una cum fratre suo Sancto Faustino circa annum 303, persecutione Diocletiani, pro fide mortem passus est. Secundum eorum Acta fratres tormentis affecti atque capite truncati sunt, corpora vero in Tiberim proiecta. Soror eorum Sancta Beatrix corpora recuperavit atque in coemeterio Generosae iuxta Viam Portuensem sepelivit, ubi postea parva basilica super sepulcrum eorum erecta est et a Pontifice Damaso decorata. Nomina eorum in Martyrologio Hieronymiano inveniuntur, atque reliquiae saeculo IX a Pontifice Leone IV ad Basilicam Sanctae Mariae Maioris translatae sunt. Calendarium Romanum traditum Sanctos Felicem, Simplicium, Faustin um et Beatricem die XXIX Iulii commemorat, una cum Sancta Martha. Distinguendus est a Sancto Simplicio Papa, qui die X Martii commemoratur.',
+            '† circa 303'
+          ),
+          (
+            'saint-abdon',
+            'Sanctus Abdon',
+            'Nobilis Persa qui una cum socio Sennene Romam ductus est atque circa annum 250 sub Decio pro fide martyrium passus.',
+            'Sanctus Abdon Christianus Persa nobilis fuit qui una cum socio Sancto Sennene Romae circa annum 250, persecutione Decii, martyrium passus est. Secundum eorum Acta ambo Romam captivi ducti sunt, quia in patria sua fidem Christi publice professi erant atque corpora martyrum sepeliverant. Cum sacrificare diis recusavissent, bestiis in amphitheatro obiecti sunt atque tandem gladio occisi. Corpora eorum in coemeterio Pontiani iuxta Viam Portuensem sepulta sunt, ubi pictura saeculi IV eos vestibus Persicis indutos exhibet. Cultus eorum in Depositio Martyrum anni 354 testatur. Calendarium Romanum traditum Sanctos Abdonem et Sennenem die XXX Iulii una commemorat.',
+            '† circa 250'
+          ),
+          (
+            'saint-sennen',
+            'Sanctus Sennen',
+            'Christianus Persa qui Romae una cum socio Abdoni circa annum 250 persecutione Decii martyrium passus est.',
+            'Sanctus Sennen Christianus Persa fuit qui una cum socio Sancto Abdoni Romae circa annum 250, imperante Decio, pro fide occisus est. Ambo semper coniunctim in fontibus Romanis antiquis commemorantur, inter quos Depositio Martyrum anni 354 et Martyrologium Hieronymianum. Acta eorum, quae multa posteriora et fabulosa continent, eos viros nobili genere ortos describunt, qui Romam captivi ducti sacrificare recusaverunt. Traditur eos ursis et leonibus in arena obiectos esse, sed bestias eos non laesisse, antequam gladiis occiderentur. In coemeterio Pontiani iuxta Viam Portuensem sepulti sunt, ubi sepulcrum eorum venerabatur atque pictura ornabatur. Calendarium Romanum traditum Sanctos Abdonem et Sennenem die XXX Iulii commemorat.',
+            '† circa 250'
+          )
+          ) AS x(slug, name, short_description, full_biography, life_label)
+          ON s.slug = x.slug
+          ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+            name = EXCLUDED.name,
+            short_description = EXCLUDED.short_description,
+            full_biography = EXCLUDED.full_biography,
+            life_label = EXCLUDED.life_label;
+
+            -- AUGUSTUS
+
+            INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+            SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+            FROM saints s
+            JOIN (VALUES
+            (
+              'saint-stephen-i',
+              'Sanctus Stephanus I',
+              'Pontifex Romanus ab anno 254 ad 257, qui validitatem baptismi ab haereticis collati contra Sanctum Cyprianum defendit atque martyrio vitam finivit.',
+              'Sanctus Stephanus I episcopus Romanus fuit a mense Maio anni 254 usque ad mortem suam die 2 Augusti anni 257. Breve eius pontificium praecipue controversia de rebaptizatione haereticorum insignitur. Contra Sanctum Cyprianum Carthaginensem atque episcopos Africae et Asiae Minoris, qui baptismum extra Ecclesiam collatum invalidum esse censebant, Stephanus traditionem Romanam defendit, secundum quam baptismus rite administratus iterari non debet. Auctoritatem Sancti Petri invocavit, dicens: "Nihil innovetur nisi quod traditum est". Sententia eius postea ab universali Ecclesia comprobata est. Etiam causas episcoporum in Gallia et Hispania lapsorum tractavit. Mortuus est initio persecutionis Valeriani. Secundum traditionem, decollatus est dum in cathedra sua sederet in cryptis, atque sepultus est in coemeterio Callisti. Martyrologium Romanum traditum eius memoriam die 2 Augusti celebrat, una cum Sancto Alphonso Maria de Ligorio.',
+              '†257'
+            ),
+            (
+              'saint-donatus-of-arezzo',
+              'Sanctus Donatus Arretinus',
+              'Episcopus Arretinus in Tuscia, sub Iuliano Apostata anno 362 martyrio coronatus, miraculo calicis fracti celebris.',
+              'Sanctus Donatus secundus episcopus Arretinus in Tuscia fuit et ut martyr colitur, qui die 7 Augusti anni 362, imperante Iuliano Apostata, mortuus est. Secundum eius legendam, Romae una cum futuro imperatore educatus est; post martyrium familiae suae Arretium fugit atque a Sancto Satyro episcopo ordinatus est, cui successit. Sanctus Gregorius Magnus miraculum narrat quo Donatus maxime celebris factus est: cum pagani calicem vitreum inter Missae celebrationem fregissent, Donatus precibus suis eum integrum restituit, multos ad fidem convertens. Iussu praefecti Quadratiani decollatus est. Reliquiae eius in cathedrali ecclesia Arretina requiescunt, cuius est patronus. Martyrologium Romanum traditum eius memoriam die 7 Augusti celebrat, una cum Sancto Caietano. Ab Sancto Donato Faesulano aliisque episcopis eiusdem nominis distinguendus est.',
+              '†362'
+            ),
+            (
+              'saint-cyriacus',
+              'Sanctus Cyriacus',
+              'Diaconus Romanus qui Christianis ad labores coactos damnatis ministravit atque una cum Largo et Smaragdo circa annum 303 martyrio coronatus est.',
+              'Sanctus Cyriacus diaconus Romanus fuit, qui una cum Sanctis Largo, Smaragdo atque circiter viginti sociis circa annum 303, persecutione Diocletiani, martyrium passus est. Acta eius legendaria narrant eum Christianis ad labores coactos damnatis in constructione thermarum Diocletiani ministravisse, filiam imperatoris Artemiam a daemone liberavisse atque in Persidem profectum esse ut filiam regis Saporis sanaret. Post reditum sub Maximiano tormentis affectus et decollatus est. Sepulcrum eius ad septimum ab Urbe lapidem, via Ostiensi situm, antiquitus veneratum est. Reliquiae eius postea ad ecclesiam nominis sui in Thermis Diocletiani translatae sunt, ac demum ad ecclesiam Sanctae Mariae in Via Lata. Inter Quattuordecim Sanctos Auxiliatores numeratur. Martyrologium Romanum traditum Sanctos Cyriacum, Largum et Smaragdum die 8 Augusti commemorat.',
+              '†c. 303'
+            ),
+            (
+              'saint-largus',
+              'Sanctus Largus',
+              'Martyr Romanus qui una cum Cyriaco diacono et Smaragdo circa annum 303 sub Diocletiano necatus est atque via Ostiensi sepultus.',
+              'Sanctus Largus Christianus Romanus fuit, qui una cum Sancto Cyriaco diacono et Sancto Smaragdo circa annum 303, persecutione Diocletiani et Maximiani, martyrium passus est. Acta Sancti Cyriaci, quae seriora sunt et narrationibus suis legendaria, Largum socium diaconi in operibus caritatis exhibent, quibus Christianis ad labores coactos in thermis Diocletiani damnatis ministrabat. Narratur eum una cum Cyriaco comprehensum, tortum atque decollatum esse. Existentia tamen eius historica Martyrologio Sancti Hieronymi atque antiquo cultu apud eorum sepulcrum via Ostiensi comprobatur, ubi Honorius I pontifex basilicam saeculo septimo aedificavit. Reliquiae eorum postea intra Urbem translatae sunt. Martyrologium Romanum traditum Sanctos Cyriacum, Largum et Smaragdum die 8 Augusti, intra octavam Sancti Laurentii, commemorat.',
+              '†c. 303'
+            ),
+            (
+              'saint-smaragdus',
+              'Sanctus Smaragdus',
+              'Martyr Romanus qui una cum Cyriaco diacono et Largo circa annum 303 mortuus est atque cum eis via Ostiensi sepultus.',
+              'Sanctus Smaragdus martyr Romanus fuit, qui una cum Sanctis Cyriaco et Largo circa annum 303, imperatoribus Diocletiano et Maximiano, pro fide mortuus est. Tres simul nominantur in Martyrologio Sancti Hieronymi atque in antiquis sacramentariis Romanis, quod antiquitatem et genuinitatem cultus eorum demonstrat, quamvis acta eorum multo posterius conscripta sint. Secundum haec, Smaragdus labores Cyriaci inter Christianos ad opera thermarum Diocletiani damnatos participavit, una cum Cyriaco et Largo in carcerem coniectus est atque cum eis decollatus. Corpora eorum ad viam Ostiensiem translata sunt atque ad septimum ab Urbe lapidem sepulta. Reliquiae eorum postea intra Romam translatae sunt. Martyrologium Romanum traditum Sanctos Cyriacum, Largum et Smaragdum die 8 Augusti commemorat.',
+              '†c. 303'
+            ),
+            (
+              'saint-romanus-of-rome',
+              'Sanctus Romanus Romanus',
+              'Miles Romanus exemplo Sancti Laurentii ad fidem conversus, ab eo in carcere baptizatus atque pridie eius martyrii anno 258 decollatus.',
+              'Sanctus Romanus miles Romanus fuit, qui, secundum acta Sancti Laurentii, tanta constantia diaconi sub tormentis permotus est ut ab eo in carcere baptizari peteret. Cum se palam Christianum professus esset, flagris caesus et die 9 Augusti anni 258 decollatus est, pridie ipsius Sancti Laurentii martyrium, persecutione Valeriani. Sepultus est via Tiburtina in coemeterio Cyriacae, non longe a sepulcro Laurentii, atque nomen eius in Martyrologio Sancti Hieronymi invenitur. Reliquiae eius postea Lucam translatae sunt. Martyrologium Romanum traditum eius memoriam die 9 Augusti, in vigilia Sancti Laurentii, una cum Sancto Ioanne Maria Vianney celebrat. Ab Sancto Romano Antiocheno martyre atque a Sancto Romano abbate Condatensi distinguendus est.',
+              '†258'
+            ),
+            (
+              'saint-susanna',
+              'Sancta Susanna',
+              'Virgo martyr Romana, nobili genere orta, circa annum 295 decollata quod propinquum imperatoris Diocletiani in matrimonium ducere recusavit.',
+              'Sancta Susanna virgo Romana fuit, quae circa annum 295, imperante Diocletiano, martyrium passa est. Acta eius legendaria eam filiam presbyteri Gabinii atque neptem Sancti Caii Papae faciunt. Virginitatem suam Deo consecraverat atque Maximianum, imperatoris propinquum, in matrimonium ducere recusavit; ob eam causam in domo patris sui decollata est. Quamvis haec singularia dubiae sint auctoritatis historicae, cultus eius Romae antiquissimus est atque ecclesiae titulari Sanctae Susannae in Quirinali coniungitur, quae saeculo quinto "titulus Gaii" appellabatur et in loco tradito domus eius sita est. Martyrologium Romanum traditum Sanctos Tiburtium et Susannam die 11 Augusti, intra octavam Sancti Laurentii, commemorat. Ab Susanna Veteris Testamenti aliisque martyribus eiusdem nominis distinguenda est.',
+              '†c. 295'
+            ),
+            (
+              'saint-tiburtius-of-rome-august',
+              'Sanctus Tiburtius Romanus',
+              'Subdiaconus Romanus circa annum 286 sub Diocletiano martyrio coronatus, via Labicana sepultus atque una cum Sancta Susanna commemoratus.',
+              'Sanctus Tiburtius martyr Romanus exeuntis saeculi tertii fuit, qui secundum traditionem subdiaconus et filius praefecti Chromatii erat, quem Sanctus Sebastianus ad fidem converterat. Secundum acta Sancti Sebastiani, a falso Christiano proditus est, super carbones ardentes ambulare coactus atque tandem via Labicana circa annum 286, in loco qui "ad duas lauros" appellatur, decollatus. Sepulcrum eius ibi in Depositio Martyrum anni 354 atque in antiquis itinerariis peregrinorum commemoratur, et Sanctus Damasus Papa inscriptionem eius honori composuit. Martyrologium Romanum traditum Sanctos Tiburtium et Susannam simul die 11 Augusti commemorat, quamvis nulla vitae communione coniuncti fuerint. Ab Sancto Tiburtio, fratre uxoris Sanctae Caeciliae, qui una cum Sanctis Valeriano et Maximo die 14 Aprilis commemoratur, distinguendus est.',
+              '†c. 286'
+            ),
+            (
+              'saint-cassian-of-imola',
+              'Sanctus Cassianus Imolensis',
+              'Magister Christianus Imolensis, discipulis suis traditus, qui eum stilis ferreis configentes circa annum 363 necaverunt.',
+              'Sanctus Cassianus magister scholarum Imolae (Forum Cornelii) in Aemilia fuit, qui pro fide martyrio coronatus est, verisimillime imperante Iuliano Apostata circa annum 363, quamvis nonnulli eius mortem sub Diocletiano collocent. Poeta Prudentius, qui sepulcrum eius Imolae circa annum 400 visitavit, narrat Cassianum, cum sacrificare diis recusavisset, discipulis suis traditum esse, qui eum stilis ferreis, quibus in tabulis ceratis scribebatur, confoderunt. Cultus eius per Italiam septentrionalem aliasque regiones diffusus est. Patronus Imolae habetur atque a magistris et stenographis invocatur. Martyrologium Romanum traditum Sanctos Hippolytum et Cassianum die 13 Augusti commemorat. Ab Sancto Ioanne Cassiano scriptore monastico atque a Sancto Cassiano Tingitano distinguendus est.',
+              '†c. 363'
+            ),
+            (
+              'saint-eusebius-of-rome',
+              'Sanctus Eusebius Romanus',
+              'Presbyter Romanus et confessor saeculi quarti, ecclesiae titularis in Esquilino conditor, quae nomen eius adhuc gerit.',
+              'Sanctus Eusebius presbyter Romanus saeculi quarti fuit, qui ut confessor colitur atque nomen suum ecclesiae antiquae titulari Sancti Eusebii in Esquilino dedit. Haec ecclesia in synodo Romana anni 474 commemoratur atque in loco domus eius sita est. Secundum legendam serioris aetatis, fidem Nicaenam contra Constantium II imperatorem Arianum defendit atque iussu imperatoris intra domum suam conclusus est, ubi post septem menses captivitatem obiit. Haec narratio historice parum certa est, et dies mortis eius ignoratur. Nomen eius in Martyrologio Sancti Hieronymi invenitur, atque sepultus est in coemeterio Callisti via Appia. Martyrologium Romanum traditum eius memoriam die 14 Augusti, in vigilia Assumptionis Beatae Mariae Virginis, celebrat. Ab Sancto Eusebio Vercellensi episcopo, die 16 Decembris commemorato, atque a Sancto Eusebio Papa distinguendus est.',
+              '†saec. IV'
+            ),
+            (
+              'saint-agapitus-of-praeneste',
+              'Sanctus Agapitus Praenestinus',
+              'Adulescens quindecim annorum, Palestrinae prope Romam circa annum 274, imperante Aureliano, martyrio coronatus.',
+              'Sanctus Agapitus adulescens circiter quindecim annorum fuit, qui Praeneste, hodierna Palestrina, viginti fere milibus passuum Roma distans, circa annum 274, imperante Aureliano, martyrium passus est. Acta eius seriora narrant eum flagris caesum, sine cibo in carcerem coniectum atque bestiis obiectum esse, quae tamen eum non laeserunt, antequam tandem decollaretur. Quamvis singularia huius narrationis incerta sint, antiquitas cultus eius indubitata est: nomen eius in Martyrologio Sancti Hieronymi invenitur, basilica super sepulcrum eius Palestrinae saeculo quarto aedificata est, et Felix III Papa ecclesiam eius honori Romae fundavit. Patronus Palestrinae habetur. Martyrologium Romanum traditum eius memoriam die 18 Augusti, intra octavam Assumptionis, celebrat. Ab Sancto Agapito I Papa atque a Sancto Agapito diacono, socio Sancti Xysti II, distinguendus est.',
+              '†c. 274'
+            ),
+            (
+              'saint-timothy-of-rome',
+              'Sanctus Timotheus Romanus',
+              'Christianus Antiochenus Romae circa annum 311, persecutione Maxentii, martyrio coronatus atque prope Sanctum Paulum via Ostiensi sepultus.',
+              'Sanctus Timotheus Christianus fuit, qui Antiochia Romam venit, ubi per plus quam annum fidem praedicavit atque circa annum 311, imperante Maxentio, martyrio coronatus est. Secundum acta eius a praefecto Tarquinio comprehensus est, flagris caesus, calce viva cruciatus atque tandem decollatus. Corpus eius a matrona Theona in horto suo via Ostiensi, prope sepulcrum Sancti Pauli, sepultum est. Cultus eius ibi a Martyrologio Sancti Hieronymi atque antiquis itinerariis comprobatur, et reliquiae eius postea ad basilicam Sancti Pauli extra muros translatae sunt. Martyrologium Romanum traditum Sanctos Timotheum, Hippolytum et Symphorianum die 22 Augusti commemorat, una cum festo Immaculati Cordis Beatae Mariae Virginis. Ab Sancto Timotheo, discipulo Sancti Pauli et episcopo Ephesi, cuius festum die 24 Ianuarii celebratur, distinguendus est.',
+              '†c. 311'
+            ),
+            (
+              'saint-philip-benizi',
+              'Sanctus Philippus Benitius',
+              'Medicus Florentinus et Ordinis Servorum Mariae moderator generalis, humilitate atque pacis studio insignis, qui ne pontifex eligeretur fugit.',
+              'Philippus Benitius Florentiae anno 1233 ex nobili familia natus est. Medicinae et philosophiae disciplinas Lutetiae Parisiorum atque Patavii studuit, sed post experientiam mysticam Ordinem Servorum Mariae anno 1254 ut frater laicus ingressus est. Praeclaris virtutibus suis celeriter ad maiora munera promotus est: sacerdos ordinatus, plurium domorum prior factus atque anno 1267 Superior Generalis Servorum Mariae electus est. Ordinem per septendecim annos sapienter atque strenue rexit. Conclavi anni 1268 nomen eius ad pontificatum serio propositum est; tunc autem ad antrum montis Senarii fugit, ne eligeretur. Pacem inter Guelfos et Gibellinos promovere studuit atque Ordinem Servorum Mariae per Tusciam et Germaniam propagavit. Anno 1285 Tuderti mortuus est.',
+              '1233–1285'
+            ),
+            (
+              'saint-zephyrinus',
+              'Sanctus Zephyrinus',
+              'Pontifex Romanus ab anno 199 ad 217, qui haereses Adoptionistarum et Modalistarum oppugnavit atque ut martyr veneratus est.',
+              'Sanctus Zephyrinus episcopus Romanus fuit ab anno 199 usque ad mortem suam anno 217. Sancto Victori I successit, imperante Septimio Severo atque durante persecutione quae secuta est. Longum eius pontificium controversiis doctrinalibus perturbatum est: Adoptionismum Theodoti damnavit, qui divinitatem Christi negabat, atque etiam cum Modalismo Sabellii et Noeti contendere debuit, qui distinctionem Personarum in Sanctissima Trinitate negabant. Presbyter doctus Hippolytus, qui responsum vehementius desiderabat, eum simplicem atque indoctum accusavit; Zephyrinus tamen fidei apostolicae firmiter adhaesit. Administrationem coemeterii via Appia diacono suo Callisto commisit, qui ei successit. Quamvis morte violenta non obierit, ob labores suos ut martyr veneratur. Martyrologium Romanum traditum eius memoriam die 26 Augusti celebrat.',
+              '†217'
+            ),
+            (
+              'saint-hermes',
+              'Sanctus Hermes',
+              'Martyr Romanus saeculi secundi, cuius sepulcrum via Salaria unum ex celeberrimis locis venerationis Romae antiquae Christianae fuit.',
+              'Sanctus Hermes martyr Romanus ineuntis saeculi secundi fuit, qui secundum traditionem circa annum 120, imperante Hadriano, martyrium passus est. Acta eius seriora eum praefectum Romae faciunt, qui a Sancto Alexandro I Papa conversus est atque una cum eo decollatus; haec tamen singularia legendaria sunt. Cultus eius historicus inter optime comprobatos Romae numeratur: nomen eius in Depositio Martyrum anni 354 atque in Martyrologio Sancti Hieronymi invenitur. Sepulcrum eius in coemeterio Basillae via Salaria Vetere positum a Pelagio II Papa in basilicam amplificatum est atque ab Hadriano I restitutum. Itineraria peregrinorum illud magna reverentia describunt. Anno 851 reliquiae eius ad Renaix in Flandria translatae sunt, unde veneratio eius per Europam septentrionalem diffusa est. Martyrologium Romanum traditum eius memoriam die 28 Augusti celebrat, una cum Sancto Augustino.',
+              '†c. 120'
+            ),
+            (
+              'saint-sabina',
+              'Sancta Sabina',
+              'Vidua Romana nobili genere orta, circa annum 126 sub Hadriano martyrio coronata, cuius basilica in Aventino inter pulcherrimas Romae numeratur.',
+              'Sancta Sabina martyr Romana fuit, quae secundum acta eius vidua dives et nobilis erat, a serva sua Serapia, Christiana Antiochena, ad fidem conversa. Cum Serapia martyrio coronata esset, Sabina reliquias eius collegit, ipsa quoque ut Christiana delata est atque circa annum 126, imperante Hadriano, decollata. Legenda eius dubiae auctoritatis est, atque fieri potest ut primitus ecclesiae quae nomen eius gerit fundatrix potius quam sancta titularis fuerit. Ecclesia tamen illa, basilica Sanctae Sabinae in Aventino, a presbytero Petro Illyrico sub Caelestino I Papa circa annum 425 aedificata, una ex antiquissimis basilicis Christianis Romae optime servatis est atque statio liturgica Feria Quarta Cinerum habetur. Martyrologium Romanum traditum eius memoriam die 29 Augusti celebrat, una cum Decollatione Sancti Ioannis Baptistae.',
+              '†c. 126'
+            ),
+            (
+              'saint-adauctus',
+              'Sanctus Adauctus',
+              'Christianus ignotus qui, cum presbyter Felix ad supplicium duceretur, fidem suam professus est atque una cum eo decollatus.',
+              'Sanctus Adauctus martyr Romanus fuit, qui circa annum 303, persecutione Diocletiani, una cum presbytero Sancto Felice mortuus est. Secundum eorum acta, cum Felix ad supplicium via Ostiensi duceretur, quidam Christianus ignotus e turba proclamavit se quoque Christum confiteri. Statim comprehensus est atque una cum presbytero decollatus. Quia nomen eius numquam cognitum est, Christiani eum Adauctum appellaverunt, id est "additum", nomine quo exinde honoratus est. Duo martyres in coemeterio Commodillae sepulti sunt, ubi Damasus Papa inscriptionem metricam super eorum sepulcrum posuit atque postea basilica picturis sacris ornata aedificata est. Reliquiae eorum saeculo nono intra Urbem translatae sunt. Martyrologium Romanum traditum Sanctos Felicem et Adauctum die 30 Augusti commemorat.',
+              '†c. 303'
+            ),
+            (
+              'saint-felix-of-rome-august',
+              'Sanctus Felix Romanus',
+              'Presbyter Romanus circa annum 303, persecutione Diocletiani, via Ostiensi martyrio coronatus una cum ignoto viro qui ei se adiunxit, Adaucto.',
+              'Sanctus Felix presbyter Romanus fuit, qui circa annum 303, persecutione Diocletiani et Maximiani, martyrium passus est. Secundum acta eius, post tormenta via Ostiensi ad locum supplicii ductus est ut decollaretur. Tum quidam ignotus e turba se Christianum professus est atque una cum eo necatus; quia nomen eius ignotum erat, Adauctus, id est "additus", appellatus est. Ambo in coemeterio Commodillae via Ostiensi sepulti sunt, ubi Damasus Papa sepulcrum eorum inscriptione ornavit atque ubi pictura martyrum in subterranea basilica adhuc exstat. Cultus eorum a Martyrologio Sancti Hieronymi atque antiquis sacramentariis comprobatur. Martyrologium Romanum traditum Sanctos Felicem et Adauctum die 30 Augusti commemorat, una cum Sancta Rosa Limana. Ab multis aliis martyribus Romanis nomine Felicis distinguendus est.',
+              '†c. 303'
+            ),
+            (
+              'saint-raymond-nonnatus',
+              'Sanctus Raymundus Nonnatus',
+              'Cardinalis Ordinis Mercedariorum, qui se obsidem obtulit ad Christianos captivos in Africa Septentrionali redimendos atque, Evangelium praedicans, labia eius fibula ferrea clausa sunt.',
+              'Raymundus in Portello, Cataloniae oppido, circa annum 1204 natus est. Cognomen eius Nonnatus ("non natus") ex traditione provenit secundum quam, matre in partu mortua, sectione caesarea in lucem editus est. Ordinem Mercedariorum ingressus est, quem Sanctus Petrus Nolasco ad redemptionem captivorum fundaverat, atque ipse in Africam Septentrionalem ad captivos redimendos profectus est. Pecunia redemptionis deficiente, se obsidem obtulisse traditur atque in captivitate Algerii mansisse. Auctoritatibus Muslimis iratis quod nonnullos ex suis ad Christianam fidem converterat, labia eius fibula ferrea clausa sunt, ne amplius praedicare posset. Postea redemptus in Hispaniam rediit, ubi Gregorius IX Papa eum cardinalem creavit. Anno 1240 prope Barcinonem mortuus est. Patronus obstetricum, mulierum praegnantium atque eorum qui falso accusantur invocatur.',
+              'c. 1204–1240'
+            )
+            ) AS x(slug, name, short_description, full_biography, life_label)
+            ON s.slug = x.slug
+            ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+              name = EXCLUDED.name,
+              short_description = EXCLUDED.short_description,
+              full_biography = EXCLUDED.full_biography,
+              life_label = EXCLUDED.life_label;
+
+
+              -- SEPTEMBER
+
+              INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+              SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+              FROM saints s
+              JOIN (VALUES
+              (
+                'saint-lawrence-justinian',
+                'Sanctus Laurentius Iustinianus',
+                'Primus Patriarcha Venetiarum atque exemplar sanctitatis episcopalis, qui sedem suam austeritate rexit et pauperes paterna caritate curavit.',
+                'Laurentius Iustinianus Venetiis anno 1381 ex familia patricia natus est. Anno aetatis undevicesimo Congregationem Canonicorum Regularium Sancti Georgii in Alga, quae austeram vitam agebat, ingressus est. Quamvis vitam occultam praeferret, anno 1433 episcopus Castellanus (Venetiarum) constitutus est atque anno 1451 primus Patriarcha Venetiarum factus est. Administratio eius mirabili coniunctione severitatis in regimine et extremae paupertatis personalis insignita est: reditus suos pauperibus distribuebat, super stratum paleaceum dormiebat, severe ieiunabat atque mystica opera magnae profunditatis composuit, inter quae Lignum Vitae. Cardinalatum ab Eugenio IV oblatum recusavit. Anno 1455 mortuus est atque ab Alexandro VIII anno 1690 canonizatus.',
+                '1381–1455'
+              ),
+              (
+                'saint-hadrian',
+                'Sanctus Hadrianus',
+                'Officialis Nicomediensis qui, fortitudine Christianorum in carcere inclusorum commotus, fidem amplexus est atque circa annum 306 martyrio coronatus.',
+                'Sanctus Hadrianus Nicomediensis officialis aulae imperialis fuit, qui circa annum 306, persecutione Galerii Maximiani, martyrium passus est. Secundum acta eius, cum iudicio coetus Christianorum praeesset, tanta eorum constantia permotus est ut se unum ex eis profiteretur. In carcerem coniectus est atque a iuvene uxore sua Natalia confirmatus. Membra eius super incudem confracta sunt antequam decollaretur. Natalia unam manum eius Byzantium detulit, ubi reliquiae eius postea veneratae sunt, corpus autem eius demum Romam translatum est. Ecclesia Sancti Hadriani in Foro, quam Honorius I Papa in antiqua Curia Romana instituit, ei dedicata est, ibique Missa stationis festi eius celebrabatur. Patronus militum habetur. Martyrologium Romanum traditum eius memoriam die 8 Septembris, in festo Nativitatis Beatae Mariae Virginis, commemorat.',
+                '†c. 306'
+              ),
+              (
+                'saint-gorgonius',
+                'Sanctus Gorgonius',
+                'Martyr persecutionis Diocletianae, Romae in coemeterio "ad duas lauros" via Labicana veneratus.',
+                'Sanctus Gorgonius martyr persecutionis Diocletiani fuit, qui circa annum 304 mortuus est. Cultus eius Romae, a Depositio Martyrum anni 354 atque a Martyrologio Sancti Hieronymi comprobatus, circa sepulcrum eius in coemeterio "ad duas lauros" via Labicana positum versabatur, quod Damasus Papa inscriptione honoravit. Traditio eum cum Gorgonio identificavit, qui secundum Eusebium officialis aulae imperialis Nicomediae fuit atque una cum Dorotheo et Petro anno 303, cum persecutio orta esset, necatus est, cuius corpus postea Romam delatum est. Nonnulli tamen eruditi censent martyrem Romanum alium hominem fuisse. Reliquiae eius saeculo octavo ad Gorze in Lotharingia translatae sunt. Martyrologium Romanum traditum eius memoriam die 9 Septembris, intra octavam Nativitatis Beatae Mariae Virginis, celebrat.',
+                '†c. 304'
+              ),
+              (
+                'saint-nicholas-of-tolentino',
+                'Sanctus Nicolaus Tolentinus',
+                'Frater Augustinianus Tolentini, miraculis celebris et animarum purgatorii consolator, cuius brachia miraculose sanguinem fudisse traduntur.',
+                'Nicolaus circa annum 1245 in oppido Sancti Angeli in Pontano, in Piceno Italiae, natus est. Parentes eius, precibus apud sanctuarium Sancti Nicolai Barensis fusis, eum impetraverunt; unde nomen eius. Ordinem Augustinianum ingressus est atque ad conventum Tolentinatem missus, ubi reliquam vitam egit. Ministerium eius erga pauperes, infirmos et peccatores per totam Italiam mediam celebratum est. Praecipue notus fuit ob intercessionem pro animabus in purgatorio degentibus atque ob Missas nocturnas quas pro earum requie celebrabat. Post mortem eius anno 1305, brachia eius servata, ut traditur, pluribus occasionibus sanguinem miraculose fuderunt, praesertim ante magnas calamitates. Eugenius IV eum anno 1446 canonizavit.',
+                'c. 1245–1305'
+              ),
+              (
+                'saint-hyacinth-martyr',
+                'Sanctus Hyacinthus',
+                'Martyr Romanus qui una cum fratre Protho circa annum 257 decollatus est, cuius reliquiae combustae anno 1845 integrae in sepulcro repertae sunt.',
+                'Sanctus Hyacinthus martyr Romanus saeculi tertii fuit, qui una cum fratre suo Sancto Protho circa annum 257, persecutione Valeriani, mortuus est. Legenda eos cum Sancta Eugenia coniungit atque eius famulos et socios Christianos describit, qui propter fidem decollati sunt. Cultus eorum historicus firmiter comprobatur per Depositio Martyrum anni 354, epitaphium Damasi Papae atque itineraria peregrinorum. Die 21 Martii anni 1845 sepulcrum Hyacinthi adhuc clausum in coemeterio Basillae via Salaria repertum est. Ibi ossa eius exusta, pretiosis pannis involuta, inventa sunt, una cum inscriptione: "D P III idus septebr Yacinthus martyr". Inter rara exempla numeratur sepulcri martyris Romani intacti reperti. Martyrologium Romanum traditum Sanctos Prothum et Hyacinthum die 11 Septembris commemorat. Ab Sancto Hyacintho Cracoviensi, Ordine Praedicatorum, cuius festum die 17 Augusti celebratur, distinguendus est.',
+                '†c. 257'
+              ),
+              (
+                'saint-protus',
+                'Sanctus Prothus',
+                'Martyr Romanus qui una cum fratre Hyacintho circa annum 257 necatus est atque in coemeterio Basillae via Salaria sepultus.',
+                'Sanctus Prothus martyr Romanus fuit, qui una cum fratre suo Sancto Hyacintho circa annum 257, probabiliter persecutione Valeriani, martyrium passus est. Acta eorum, quae legendaria sunt, eos famulos Eugeniae virginis Christianae atque eunuchos describunt, qui quia sacrificare recusaverunt decollati sunt. Certum tamen est sepulcrum eorum in coemeterio Basillae via Salaria Vetere ab antiquis temporibus veneratum esse, Damasum Papam epitaphium in eorum honorem composuisse atque nomina eorum in Depositio Martyrum anni 354 inveniri. Anno 1845 archaeologus Iosephus Marchi sepulcrum Hyacinthi ibi intactum invenit, cuius inscriptio sepulturam utriusque fratris commemorabat. Reliquiae eorum nunc in ecclesia Sancti Ioannis Florentinorum requiescunt. Martyrologium Romanum traditum Sanctos Prothum et Hyacinthum die 11 Septembris commemorat.',
+                '†c. 257'
+              ),
+              (
+                'saint-nicomedes',
+                'Sanctus Nicomedes',
+                'Presbyter Romanus et martyr saeculi primi, qui quod Christianum sepelivisset verberibus necatus est atque via Nomentana sepultus.',
+                'Sanctus Nicomedes presbyter Romanus fuit, qui ut martyr temporum apostolicorum, saeculi primi, veneratur. Legenda eius, quae eum cum actis Sanctorum Nerei et Achillei coniungit, narrat eum corpus Feliculae martyris sepelivisse atque, cum sacrificare diis iuberetur, respondisse se soli Deo omnipotenti, qui in caelis regnat, sacrificare. Tum flagris plumbeis ad mortem caesus est, corpusque eius in Tiberim proiectum. Inde corpus eius a discipulo Iusto receptum atque via Nomentana sepultum est. Sepulcrum eius ibi, prope Portam Piam, catacumba parva atque basilica antiquis itinerariis commemorata insigniebatur. Nomen eius in Martyrologio Sancti Hieronymi invenitur. Romae etiam ecclesia titularis nomen eius gerebat. Martyrologium Romanum traditum eius memoriam die 15 Septembris celebrat, una cum Septem Doloribus Beatae Mariae Virginis.',
+                '†saec. I'
+              ),
+              (
+                'saint-euphemia',
+                'Sancta Euphemia',
+                'Virgo martyr Chalcedonensis, circa annum 303 necata, cuius basilicae anno 451 Concilium Oecumenicum Quartum celebratum est.',
+                'Sancta Euphemia virgo Chalcedonensis in Bithynia fuit, quae circa annum 303, ineunte persecutione Diocletiani, martyrium passa est, secundum traditionem die 16 Septembris. Acta eius narrant eam a proconsule Prisco damnatum esse quod festo Martis interesse recusavisset. Variis tormentis affecta est atque tandem a fera in amphitheatro occisa. Cultus eius inter antiquissimos atque latissime diffusos in christiana religione numeratur. Sanctus Asterius Amaseensis circa annum 400 picturas passionis eius descripsit. Anno 451 Concilium Chalcedonense, quod duas naturas Christi definivit, in magna basilica super eius sepulcrum aedificata celebratum est, unde sancta protectrix fidei orthodoxae habita est. Reliquiae eius nunc in ecclesia patriarchali Constantinopolitana requiescunt. Martyrologium Romanum traditum Sanctos Euphemiam, Luciam et Geminianum die 16 Septembris commemorat, una cum Sanctis Cornelio et Cypriano.',
+                '†c. 303'
+              ),
+              (
+                'saint-geminianus',
+                'Sanctus Geminianus',
+                'Martyr cum Euphemia et Lucia die 16 Septembris commemoratus, qui, ut traditur, in iudicio Luciae conversus atque cum ea decollatus est.',
+                'Sanctus Geminianus martyr est qui in liturgia Romana die 16 Septembris una cum Sanctis Euphemia et Lucia colitur. Secundum narrationem Martyrologii Romani, Romanus fuit qui exemplo Luciae viduae provectae aetatis ad fidem conversus est, cum haec circa annum 303, persecutione Diocletiani, iudicaretur. Post baptismum ipse quoque tormenta passus est atque una cum ea decollatus. Singularia huius legendae parvi momenti historici sunt, et coniunctio duorum martyrum cum Sancta Euphemia Chalcedonensi probabiliter ex sola festorum dierum coincidentia orta est. Nomen tamen eius in antiquis sacramentariis Romanis invenitur, atque cultus eius Romae ab antiquis temporibus comprobatur. Martyrologium Romanum traditum Sanctos Euphemiam, Luciam et Geminianum die 16 Septembris commemorat, una cum Sanctis Cornelio et Cypriano. Ab Sancto Geminiano episcopo Mutinensi, die 31 Ianuarii commemorato, distinguendus est.',
+                '†c. 303'
+              ),
+              (
+                'saint-lucy-of-chalcedon',
+                'Sancta Lucia Chalcedonensis',
+                'Martyr cum Euphemia et Geminiano die 16 Septembris commemorata, quae, ut traditur, Romae sub Diocletiano passa est.',
+                'Sancta Lucia martyr est quae in liturgia Romana die 16 Septembris una cum Sanctis Euphemia et Geminiano commemoratur, quibus inde ab ineunte aetate media coniuncta est. Secundum legendam in Martyrologio Romano servatam, vidua Romana provectae aetatis fuit, quae circa annum 303, persecutione Diocletiani, comprehensa est. In iudicio suo Geminianum, qui aderat, ad fidem convertit atque ambo, post multa tormenta perpessi, simul decollati sunt. Documenta historica de ea pauca sunt, et nonnulli eruditi censent eam et Geminianum primitus alicuius alterius loci martyres fuisse, quorum festum eodem die ac festum Euphemiae celebrabatur, cum qua postea coniuncti sunt. Martyrologium Romanum traditum Sanctos Euphemiam, Luciam et Geminianum die 16 Septembris commemorat. Ab Sancta Lucia Syracusana, virgine et martyre, cuius festum die 13 Decembris celebratur, distinguenda est.',
+                '†c. 303'
+              ),
+              (
+                'saint-joseph-of-cupertino',
+                'Sanctus Iosephus a Cupertino',
+                'Frater Franciscanus ob mirabiles levitationes mysticas in oratione celebris, patronus aviatorum, gubernatorum aeroplanorum atque studiosorum ante examina.',
+                'Iosephus Desa anno 1603 in oppido Cupertino, in Apulia, in tugurio post domum familiae suae natus est, postquam pater eius in carcere debitorum mortuus erat. Puer tardus et imperitus, a Franciscanis Conventualibus atque Capuccinis reiectus est, antequam tandem ut famulus stabuli acciperetur. Pietas eius extraordinaria ad sacerdotium anno 1628 perduxit. Mox per totam Italiam ob mirabiles levitationes in Missa et oratione celebris factus est. Traduntur plus quam septuaginta huiusmodi eventus testibus comprobati, quos inter Urbanus VIII Papa, legatus Hispanus atque Ioannes Fridericus Brunsvicensis numerantur. Ab Inquisitione pluries examinatus est, sed semper innocens declaratus. Inter conventus diversos translatus est, ne multitudo populi tumultum excitaret. Osimi anno 1663 mortuus est atque a Clemente XIII anno 1767 canonizatus. Patronus aviatorum et studiosorum habetur.',
+                '1603–1663'
+              ),
+              (
+                'saint-eustace',
+                'Sanctus Eustachius',
+                'Dux Romanus, olim Placidus appellatus, visione cervi crucem ferentis conversus atque una cum uxore et filiis circa annum 118 martyrio coronatus.',
+                'Sanctus Eustachius, secundum legendam late diffusam, dux Romanus nomine Placidus sub imperatore Traiano fuit, qui ad fidem conversus est cum in venatione cervum vidit, inter cuius cornua crux fulgens apparebat, atque vocem Christi audivit. Una cum uxore sua Theopista et filiis Agapito et Theopisto baptizatus, fortunarum iacturam et separationem familiae perpessus est. Postea ad exercitum regendum revocatus, victoria reportata, sacrificare diis recusavit. Hadrianus imperator eum eiusque familiam intra bovem aeneum cremari iussit circa annum 118. Cultus eius Romae ab saeculo octavo apud ecclesiam Sancti Eustachii prope Pantheon comprobatur. Inter Quattuordecim Sanctos Auxiliatores numeratur atque a venatoribus invocatur. Martyrologium Romanum traditum Sanctum Eustachium et socios eius die 20 Septembris commemorat.',
+                '†c. 118'
+              ),
+              (
+                'saint-maurice',
+                'Sanctus Mauritius',
+                'Dux Legionis Thebaeae, qui una cum militibus suis Agauni in Alpibus circa annum 287 martyrio coronatus est quod Christianos persequi recusavit.',
+                'Sanctus Mauritius dux (primicerius) Legionis Thebaeae fuit, quae ex militibus Christianis in Aegypto Superiore conscripta erat. Una cum militibus suis Agauni, hodie Saint-Maurice in pago Vallesiae, circa annum 287, imperante Maximiano, martyrio coronatus est. Secundum narrationem a Sancto Eucherio Lugdunensi saeculo quinto conscriptam, legio persecutioni Christianorum localium participare atque diis sacrificare recusavit. Bis decimata est atque tandem ad unum omnes trucidata. Mauritius et eius tribuni Exuperius et Candidus milites suos ad mortem potius quam ad apostasiam eligendam hortati sunt. Theodorus episcopus Octodurensis ecclesiam super eorum reliquias circa annum 380 aedificavit, et abbatia Sancti Mauritii Agaunensis, anno 515 fundata, memoriam eorum usque ad hodiernum diem servavit. Patronus militum atque Sacri Romani Imperii habetur. Martyrologium Romanum traditum Sanctum Mauritium et socios eius die 22 Septembris commemorat, una cum Sancto Thoma Villanovensi.',
+                '†c. 287'
+              ),
+              (
+                'saint-thomas-of-villanova',
+                'Sanctus Thomas Villanovensis',
+                'Frater Augustinianus et Archiepiscopus Valentinus, "Eleemosynarius" appellatus, qui omnes reditus suos pauperibus distribuebat.',
+                'Thomas Villanovensis anno 1486 in Fuenllana, Castellae oppido, natus est atque in Villanueva de los Infantes educatus. Compluti studuit atque Ordinem Augustinianum anno 1516 ingressus est. Postquam philosophiam et theologiam docuit atque munere prioris provincialis functus est, anno 1544 a Carolo V Archiepiscopus Valentinus nominatus est, munus quod tantum ex obedientia accepit. Undecim annorum episcopatus eius caritate largissima atque ordinata insignitus est: reditus suos mendicis, infantibus expositis, infirmis atque captivis ex Africa Septentrionali redimendis distribuebat, unde nomen "Pater Pauperum" accepit. Conciones eius profunditate biblica atque ardore apostolico insignes erant. Anno 1555 mortuus est, lectum quoque suum pauperibus distribuerat. Alexander VII eum anno 1658 canonizavit.',
+                '1486–1555'
+              ),
+              (
+                'saint-linus',
+                'Sanctus Linus',
+                'Secundus Papa et Episcopus Romanus, immediatus successor Sancti Petri, ut martyr veneratus.',
+                'Linus in Secunda Epistula Sancti Pauli ad Timotheum memoratur inter eos qui Romae cum Apostolo erant, atque ab Irenaeo Lugdunensi primus successor Petri et Pauli ut Episcopus Romanus identificatur. Ecclesiam Romanam rexit circa ab anno 67 ad annum 76 post Christum natum, tempore inter periculosissima persecutionum imperialium. Traditio eum martyrium passum esse affirmat, atque nomen eius in Canone Romano Missae una cum Cletо et Clemente invenitur, quod antiquitatem venerationis eius testatur. Origo eius incerta est: secundum unam traditionem Tuscus fuit, filius cuiusdam Herculanus nomine. Reliquiae eius secundum traditionem prope sepulcrum Sancti Petri in colle Vaticano servabantur.',
+                '†c. 76'
+              ),
+              (
+                'saint-thecla',
+                'Sancta Thecla',
+                'Virgo Iconiensis, praedicatione Sancti Pauli conversa, ab antiquitate ut prima inter feminas martyres venerata.',
+                'Sancta Thecla Iconiensis ut virgo et protomartyr inter feminas veneratur, discipula Sancti Pauli Apostoli saeculi primi. Historia eius in Actis apocryphis Pauli et Theclae narratur, quae saeculo secundo composita sunt. Praedicationem Apostoli Iconii audiens conversa est, sponsalia rupit atque propterea damnata est ad ignem, postea vero ad bestias Antiochiae. Miraculose utroque tempore servata est. Martyr ob perpessos labores appellatur, quamvis morte violenta non obierit. Traditur postea vitam solitariam Seleuciae in Isauria egisse, ubi mortua est, atque sanctuarium eius unum ex magnis peregrinationis locis Orientis factum est. Patres Ecclesiae, inter quos Sancti Ambrosius, Hieronymus et Ioannes Chrysostomus, eam magnis laudibus extulerunt, atque in precibus pro morientibus nominatur. Martyrologium Romanum traditum eius memoriam die 23 Septembris celebrat, una cum Sancto Lino Papa.',
+                '†saec. I'
+              ),
+              (
+                'saint-cyprian-of-antioch',
+                'Sanctus Cyprianus Antiochenus',
+                'Magus Antiochenus qui constantia Iustinae virginis conversus est, episcopus factus atque una cum ea circa annum 304 martyrio coronatus.',
+                'Sanctus Cyprianus Antiochenus ut martyr colitur, qui circa annum 304, persecutione Diocletiani, mortuus est. Secundum legendam eius, quae iam Sancto Gregorio Nazianzeno atque imperatrici Eudociae nota erat, magus celeberrimus fuit, quem iuvenis paganus conduxit ut amorem virginis Christianae Iustinae sibi conciliaret. Cum omnia eius incantamenta signo crucis superata essent, libros magicos combussit, baptizatus est atque tempore procedente episcopus factus est. Una cum Iustina comprehensus, ambo tormenta passi sunt atque Nicomediam ducti, ubi decollati sunt. Corpora eorum a nautis Christianis Romam delata sunt. Martyrologium Romanum traditum Sanctos Cyprianum et Iustinam die 26 Septembris commemorat. Diligenter ab Sancto Cypriano episcopo Carthaginensi distinguendus est, cuius festum una cum Sancto Cornelio die 16 Septembris celebratur.',
+                '†c. 304'
+              ),
+              (
+                'saint-justina-of-antioch',
+                'Sancta Iustina Antiochena',
+                'Virgo Antiochena quae incantamentis Cypriani magi restitit, eum ad Christum convertit atque una cum eo circa annum 304 martyrio coronata est.',
+                'Sancta Iustina virgo Antiochena fuit, quae circa annum 304, imperante Diocletiano, una cum Sancto Cypriano martyrium passa est. Legenda eius narrat eam filiam sacerdotis pagani fuisse, quae una cum parentibus suis praedicatione diaconi nomine Praelii conversa est atque virginitatem suam Deo consecravit. Procus nomine Aglaius magum Cyprianum conduxit ut eius resistentiam vinceret. Iustina tamen omnem magiae impetum precibus et signo crucis repulit, ita ut Cyprianus ipse artes suas abdicaret atque Christianus fieret. Persecutione orta, ambo delati sunt, Damasci tormenta passi atque Nicomediae decollati. Reliquiae eorum Romae in baptisterio Lateranensi veneratae sunt. Martyrologium Romanum traditum Sanctos Cyprianum et Iustinam die 26 Septembris commemorat. Ab Sancta Iustina Patavina, virgine et martyre, die 7 Octobris commemorata, distinguenda est.',
+                '†c. 304'
+              )
+              ) AS x(slug, name, short_description, full_biography, life_label)
+              ON s.slug = x.slug
+              ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+                name = EXCLUDED.name,
+                short_description = EXCLUDED.short_description,
+                full_biography = EXCLUDED.full_biography,
+                life_label = EXCLUDED.life_label;
+
+
+                -- OCTOBER
+
+                INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+                SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+                FROM saints s
+                JOIN (VALUES
+                (
+                  'saint-placidus',
+                  'Sanctus Placidus',
+                  'Iuvenis discipulus Sancti Benedicti, quem Sanctus Maurus a submersione servavit, atque una cum sociis suis saeculo sexto ut martyr veneratus.',
+                  'Sanctus Placidus filius Tertulli patricii Romani fuit, qui eum adhuc puerum Sancto Benedicto Sublaci educandum commisit. Sanctus Gregorius Magnus in Dialogis narrat iuvenem monachum, dum aquam haurire conaretur, in lacum cecidisse atque a Sancto Mauro servatum esse, qui iussu Benedicti super aquam cucurrit ut eum extraheret. Secundum traditionem posteriorem, Placidus ad Siciliam missus est ut monasterium Messanae conderet, ubi una cum fratribus Eutychio et Victorino, sorore Flavia atque circiter triginta sociis a piratis circa annum 541 occisus est. Eruditi hodierni hanc narrationem martyrii legendariam habent, sed liturgia Romana Placidum eiusque socios ut martyres veneratur. Festum eorum in Martyrologio Romano tradito die 5 Octobris celebratur.',
+                  '†c. 541'
+                ),
+                (
+                  'saint-apuleius',
+                  'Sanctus Apuleius',
+                  'Martyr Romae die 7 Octobris una cum Sancto Marcello commemoratus, qui secundum legendam a Sancto Petro ad fidem conversus est.',
+                  'Sanctus Apuleius martyr est qui Romae una cum Sancto Marcello die 7 Octobris commemoratur. Nomen eius in antiquissimis libris liturgicis Romanis atque in Martyrologio Sancti Hieronymi invenitur, quod cultum antiquissimum testatur, sed nulla authentica narratio vitae vel martyrii eius servata est. Acta legendaria Sanctorum Nerei et Achillei eum et Marcellum olim Simonis Magi discipulos fuisse tradunt, qui ab Apostolo Petro ad Christianam fidem conversi sunt atque postea pro Christo vitam posuerunt. Reliquiae eorum Romae venerabantur, et Medio Aevo in ecclesia Sanctae Mariae in Via Lata requiescere credebantur. Martyrologium Romanum traditum Sanctos Marcellum et Apuleium martyres die 7 Octobris commemorat, una cum Sanctis Sergio et Baccho, intra festum Sanctissimi Rosarii Beatae Mariae Virginis.',
+                  'Martyr'
+                ),
+                (
+                  'saint-bacchus',
+                  'Sanctus Bacchus',
+                  'Miles et officialis Romanus, comes Sancti Sergii, qui circa annum 303 in Syria propter fidem flagris necatus est.',
+                  'Sanctus Bacchus miles et officialis Romanus fuit, inseparabilis comes Sancti Sergii, cum quo sub imperatore Maximiano militavit. Cum ambo templum Iovis ingredi atque sacrificare recusarent, publice humiliati sunt, muliebri veste induti per urbem ducti, atque deinde ad Antiochum, provinciae Euphratensis in Syria gubernatorem, iudicandi causa missi. Bacchus tam crudeliter flagris caesus est ut sub verberibus apud Barbalissum, ad Euphratem, circa annum 303 mortuus sit. Secundum Passionem eius, post mortem Sergio apparuit ut eum ad perseverantiam usque ad mortem confirmaret. Cultus Sanctorum Sergii et Bacchi celeriter per Orientem atque Occidentem diffusus est, et Iustinianus imperator eis celebrem ecclesiam Constantinopoli dedicavit. Martyrologium Romanum traditum eos una cum Sanctis Marcello et Apuleio die 7 Octobris commemorat.',
+                  '†c. 303'
+                ),
+                (
+                  'saint-marcellus-of-rome-october',
+                  'Sanctus Marcellus',
+                  'Martyr Romae die 7 Octobris una cum Sancto Apuleio veneratus, qui ab antiquis temporibus in liturgia Romana commemoratur.',
+                  'Sanctus Marcellus martyr est qui Romae una cum Sancto Apuleio die 7 Octobris colitur. Pauca de eo fide digna servata sunt. Secundum Acta legendaria Sanctorum Nerei et Achillei, Marcellus et Apuleius discipuli Simonis Magi fuerunt, qui praedicatione Sancti Petri conversi sunt atque postea propter fidem martyrium passi. Corpora eorum prope Romam sepulta esse traduntur. Nomina eorum in antiquis sacramentariis atque martyrologiis Romanis inveniuntur, quod antiquitatem cultus eorum Romae demonstrat, quamvis singularia vitae eorum historice certa non sint. Martyrologium Romanum traditum Sanctos Marcellum et Apuleium martyres die 7 Octobris commemorat, una cum Sanctis Sergio et Baccho atque festo Sanctissimi Rosarii. Hic Marcellus ab Sancto Marcello I Papa, cuius festum die 16 Ianuarii celebratur, atque a Sancto Marcello centurione distinguendus est.',
+                  'Martyr'
+                ),
+                (
+                  'saint-mark-pope',
+                  'Sanctus Marcus Papa',
+                  'Papa paucis mensibus anno 336, qui duas basilicas Romae aedificavit atque episcopo Ostiensi ius consecrandi novum Papam concessisse traditur.',
+                  'Sanctus Marcus Episcopus Romanus fuit a die 18 Ianuarii usque ad diem 7 Octobris anni 336, Sancto Silvestro I succedens. Romanus genere, probabiliter multos annos inter clericos Romanos sub Pontificatu Sancti Silvestri ministraverat atque fortasse Marcus ille est qui in quadam Constantini epistula memoratur. Brevi pontificatu eius duarum ecclesiarum fundatio ei tribuitur: basilicae in Via Ardeatina, ubi in coemeterio Balbinae sepultus est, atque ecclesiae titularis intra urbem, quae adhuc nomen eius, Sancti Marci, prope Capitolium retinet. Traditur etiam episcopo Ostiensi pallium atque privilegium consecrandi novos Pontifices electos concessisse. Pace mortuus est atque ut confessor veneratur. Martyrologium Romanum traditum eius memoriam die 7 Octobris celebrat. Ab Sancto Marco Evangelista, cuius festum die 25 Aprilis celebratur, distinguendus est.',
+                  '†336'
+                ),
+                (
+                  'saint-sergius',
+                  'Sanctus Sergius',
+                  'Summus officialis exercitus Romani qui una cum amico suo Baccho fidem Christi coram imperatore professus est atque circa annum 303 Resaphae in Syria decollatus.',
+                  'Sanctus Sergius officialis exercitus Romani fuit, qui locum honoris apud aulam imperatoris Maximiani obtinuisse traditur, una cum intimo amico suo Sancto Baccho. Cum ambo sacrificiis Iovi faciendis interesse recusarent, fides Christiana eorum patefacta est. Insignibus militaribus spoliati, muliebri veste induti atque per vias urbis ad ludibrium ducti sunt. Deinde ad Antiochum, provinciae Euphratensis praesidem, missi sunt, qui eos crudeliter torqueri iussit. Postquam Bacchus sub flagellis mortuus est, Sergius calceis clavis confixis ambulare coactus est atque tandem Resaphae circa annum 303 decollatus. Resapha, postea Sergiopolis appellata, unum ex maximis peregrinationis locis Christiani Orientis facta est. Martyrologium Romanum traditum Sanctos Sergium, Bacchum, Marcellum et Apuleium die 7 Octobris commemorat.',
+                  '†c. 303'
+                ),
+                (
+                  'saint-edward-the-confessor',
+                  'Sanctus Eduardus Confessor',
+                  'Ultimus rex Anglo-Saxonicus Angliae ante Normannicam Conquestam, ob pietatem, iustitiam atque fundationem Abbatiae Westmonasteriensis veneratus.',
+                  'Eduardus circa annum 1003 natus est, filius Ethelredi Regis, cognomento Imparati. Post multos annos exilii in Normannia, anno 1042 ad thronum Angliae revocatus est. Regnum eius pietate, promotione reformationis ecclesiasticae atque fama miraculorum et curationum insignitum est. Abbatiam Westmonasteriensem instauravit, quae paulo ante mortem eius mense Ianuario anni 1066 consecrata est. Quamvis liberis careret, traditio affirmat eum et uxorem eius Edith castitatem servavisse. Angliam regnum unitum reliquit. Die 5 Ianuarii anni 1066 mortuus est atque ab Alexandro III Papa anno 1161 canonizatus. Corpus eius anno 1163 a Thoma Becket ad sanctuarium in Abbatia Westmonasteriensi translatum est, ubi adhuc requiescit.',
+                  '1003–1066'
+                ),
+                (
+                  'saint-hilarion',
+                  'Sanctus Hilarion',
+                  'Pater monachismi Palaestinensis, discipulus Sancti Antonii Magni, qui vitam eremiticam ex Aegypto in Terram Sanctam introduxit.',
+                  'Hilarion circa annum 291 prope Gazam ex familia pagana natus est. Alexandriam ad studia missus, Christianitatem cognovit atque conversus est. Cum de Antonio Magno in Aegypto audivisset, eum visitavit, deinde in Palaestinam rediit ut eremiticam vitam in deserto prope Gazam ageret. Sanctitas eius multos discipulos attraxit, atque ipse conditor monachismi Palaestinensis factus est. Fama eius per totum Orientem diffusa est, et Hieronymus vitam eius scripsit, eum Sancto Antonio parem laudans. A peregrinis atque importuna celebritate vexatus, saepe locum mutavit, in Aegyptum, Dalmatiam atque Cyprum migrans, semper solitudinem quaerens. In Cypro circa annum 371 mortuus est. Vita eius praecipue ex opere Hieronymi, Vita Hilarionis, cognoscitur.',
+                  'c. 291–371'
+                ),
+                (
+                  'saint-ursula',
+                  'Sancta Ursula',
+                  'Virgo martyr Coloniensis, quae secundum legendam filia regis Britanniae fuit atque una cum sociis suis circa annum 383 ab Hunnis occisa est.',
+                  'Sancta Ursula ut virgo martyr Coloniensis veneratur, ubi inscriptio saeculi quarti vel quinti memorat ecclesiam instauratam in honorem sanctarum virginum quae ibidem martyrio affectae erant. Legenda posterior, quae Medio Aevo ingentes proportiones accepit, Ursulam filiam regis Christiani Britanniae facit, quae, ut nuptias invitas differret, peregrinationem Romam suscepit cum magna virginum multitudine, numero secundum traditionem undecim milium. In itinere reditus per Rhenum apud Coloniam a Hunnis trucidatae sunt, et Ursula ipsa sagitta occisa est circa annum 383. Devotio erga Sanctam Ursulam late diffusa est, atque anno 1535 Sancta Angela Merici novum institutum religiosum, Ursulinas appellatum, eius patrocinio commisit. Martyrologium Romanum traditum Sanctam Ursulam eiusque socios, virgines et martyres, die 21 Octobris commemorat, una cum Sancto Hilarione.',
+                  '†c. 383'
+                ),
+                (
+                  'saint-chrysanthus',
+                  'Sanctus Chrysanthus',
+                  'Martyr Romanus Alexandrina origine, qui uxorem suam Dariam convertit atque una cum ea via Salaria circa annum 283 vivus sepultus est.',
+                  'Sanctus Chrysanthus, secundum Acta eius, filius Polemii nobilis Aegyptii fuit, qui sub imperatore Numeriano Romam habitavit. Evangelia legens, a sacerdote nomine Carpophoro instructus atque baptizatus est. Ut eum a Christianitate averteret, pater eius nuptias cum Daria, sacerdotissa pagana Minervae atque mulier docta, ordinavit. Chrysanthus vero sponsam suam convertit, et ambo vitam continentiae agere atque alios ad Christum lucrifacere decreverunt. Tribuno Claudio denuntiati, qui ipse cum familia sua conversus est, tandem damnati sunt atque in fossa harenae via Salaria circa annum 283 vivi sepulti. Sepulcrum eorum sanctuarium veneratum factum est, quod Sanctus Gregorius Turonensis visitavit. Martyrologium Romanum traditum Sanctos Chrysanthum et Dariam martyres die 25 Octobris commemorat.',
+                  '†c. 283'
+                ),
+                (
+                  'saint-daria',
+                  'Sancta Daria',
+                  'Sacerdotissa pagana Romae quae a marito suo Chrysantho conversa est atque una cum eo circa annum 283 viva martyr sepulta.',
+                  'Sancta Daria iuvenis Romana fuit, quae sacerdotissa Minervae fuisse traditur. Chrysantho in matrimonium data est, eo consilio ut eum ad paganismum revocaret. Ille vero eam ad fidem Christianam convertit, et coniuges castitatem servaverunt, orationi atque aliorum instructioni se dedicantes. Apostolatus Dariae inter mulieres Romae auctoritatum attentionem attraxit. Secundum Acta eius, in lupanar tradita est, ubi leo ex amphitheatro fugiens eam protexit. Post alia tormenta, ipsa et Chrysanthus damnati sunt ut vivi in fossa harenae via Salaria sepelirentur circa annum 283. Reliquiae eorum postea translatae sunt atque pluribus locis venerantur, praesertim Regii Lepidi. Martyrologium Romanum traditum Sanctos Chrysanthum et Dariam martyres die 25 Octobris commemorat.',
+                  '†c. 283'
+                ),
+                (
+                  'saint-evaristus',
+                  'Sanctus Evaristus',
+                  'Quintus successor Sancti Petri, Episcopus Romanus circa annos 97–107, ut martyr veneratus.',
+                  'Sanctus Evaristus quintus Episcopus Romanus fuit, qui Sancto Clementi I successit atque Ecclesiam rexit per annos circiter octo, ab anno circiter 97 usque ad annum 107, imperantibus Traiano et successoribus eius. Secundum Librum Pontificalem Graecus fuit, filius Iudaei Bethlehemitae. Eidem fonti tribuitur divisio urbis Romae in regiones vel ecclesias titulares sacerdotibus assignatas, atque institutio septem diaconorum ad Episcopum adiuvandum, quamvis hae narrationes ordinationem ecclesiasticam posteriorem fortasse referant. Nihil certi de circumstantiis mortis eius cognoscitur, sed traditio Romana eum ut martyrem veneratur, et prope Sanctum Petrum in colle Vaticano sepultus esse dicitur. Martyrologium Romanum traditum eius memoriam die 26 Octobris commemorat. Ab aliis antiquis episcopis eiusdem nominis distinguendus est.',
+                  '†c. 107'
+                )
+                ) AS x(slug, name, short_description, full_biography, life_label)
+                ON s.slug = x.slug
+                ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+                  name = EXCLUDED.name,
+                  short_description = EXCLUDED.short_description,
+                  full_biography = EXCLUDED.full_biography,
+                  life_label = EXCLUDED.life_label;
+                  -- NOVEMBER
+
+                  INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+                  SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+                  FROM saints s
+                  JOIN (VALUES
+                  (
+                    'saint-felicity-of-rome',
+                    'Sancta Felicitas Romana',
+                    'Vidua Romana et martyr, mater Septem Sanctorum Fratrum, quae post filiorum suorum supplicium ipsa quoque martyrium passa est.',
+                    'Felicitas vidua Romana locuples fuit, quae, secundum Acta eius, post mortem mariti orationi et bonis operibus se dedicavit atque septem filios in fide Christiana educavit. A sacerdotibus paganorum imperatori Antonino Pio accusata, coram Publio praefecto cum filiis suis adducta est, qui eos hortatus est ut diis sacrificarent. Illa singulorum mortem spectavit: Ianuarii, Felicis, Philippi, Silvani, Alexandri, Vitalis et Martialis. Ipsa autem aliquot mensibus post, circa annum 165, capite truncata est. In coemeterio Maximi via Salaria sepulta est. A Sancta Felicitate Carthaginiensi, Perpetuae socia, distinguenda est. In calendario Romano tradito die 23 Novembris commemorabatur, filiis eius die 10 Iulii honoratis.',
+                    '†c. 165'
+                  ),
+                  (
+                    'saint-agricola-of-bologna',
+                    'Sanctus Agricola Bononiensis',
+                    'Nobilis Christianus Bononiensis, qui circa annum 304 post martyrium Vitalis servi sui, quem ad fidem perduxerat, crucifixus est.',
+                    'Sanctus Agricola Christianus Bononiensis nobilis fuit, qui tempore persecutionis Diocletiani circa annum 304 una cum servo suo Vitale comprehensus est, quem ipse in fide Christiana instituerat. Persecutores Vitalem primum torserunt atque necaverunt, sperantes spectaculum eius Agricolae constantiam debilitaturum esse. Ille tamen firmus in fide permansit atque crucifixus est, corpore multis clavis confixo. Ambo in coemeterio Iudaeorum Bononiae sepulti sunt. Anno 393 Sanctus Ambrosius, qui aderat ad episcopi consecrationem, reliquias eorum invenit atque partem Florentiam transtulit, ubi in ecclesia a vidua Iuliana constructa collocavit. Historiam eorum in opere De virginitate narravit. Basilica eorum Bononiae nunc pars complexus Sancti Stephani est. Martyrologium Romanum traditum Sanctos Vitalem et Agricolam die 4 Novembris commemorat.',
+                    '†c. 304'
+                  ),
+                  (
+                    'saint-vitalis-of-bologna',
+                    'Sanctus Vitalis Bononiensis',
+                    'Servus Agricolae et martyr Bononiensis, qui sub Diocletiano circa annum 304 passus est, cuius reliquias Sanctus Ambrosius invenit.',
+                    'Sanctus Vitalis Bononiensis servus in domo Agricolae, Christiani Bononiensis, fuit, cum quo fidem atque coronam martyrii tempore persecutionis Diocletiani circa annum 304 communicavit. Vitalis primus martyrium passus est, postquam tot tormenta sustinuit ut, secundum verba Sancti Ambrosii, nulla corporis pars vulneribus careret. Dominus eius Agricola deinde crucifixus est. Corpora eorum in coemeterio Iudaeorum urbis sepulta sunt atque anno 393 a Sancto Ambrosio inventa, qui nonnullas reliquias Florentiam transtulit et postea martyrium eorum in tractatu De virginitate descripsit. Sanctus Paulinus Nolanus quoque partem reliquiarum eorum accepit. Martyrologium Romanum traditum Sanctos Vitalem et Agricolam die 4 Novembris commemorat, una cum Sancto Carolo Borromaeo. Hic Vitalis a Sancto Vitale Ravennate, die 28 Aprilis commemorato, distinguendus est.',
+                    '†c. 304'
+                  ),
+                  (
+                    'saint-theodore-tiro',
+                    'Sanctus Theodorus Tiro',
+                    'Iuvenis miles exercitus Romani, qui templum Cybeles incendit atque circa annum 306 Amaseae in Ponto vivus crematus est.',
+                    'Sanctus Theodorus Tiro, id est tiro vel tirocinans miles, iuvenis miles fuit qui recens in legionem Romanam Amaseae in Ponto constitutam conscriptus erat. Cum edicta Galerii et Maximini milites ad sacrificandum diis cogerent, ipse palam Christianum se professus est. Data ei facultate deliberandi, templum tamen Cybeles, matris deorum, in urbe incendit. Deinde tortus est atque, in fide constans, in fornace vivus combustus circa annum 306. Corpus eius Euchaitam delatum est, quae magnum peregrinationis locum facta est, ubi Sanctus Gregorius Nyssenus panegyricum in honorem eius habuit. Cultus eius antiquitus ad Occidentem quoque pervenit, ubi Romae ecclesia ei ad radices Palatini dedicata est. Martyrologium Romanum traditum eum die 9 Novembris commemorat, una cum Dedicatione Archibasilicae Sanctissimi Salvatoris. A Sancto Theodoro Stratelate, duce militari, distinguendus est.',
+                    '†c. 306'
+                  ),
+                  (
+                    'saint-nympha',
+                    'Sancta Nympha',
+                    'Virgo martyr Panormitana in Sicilia, Romae una cum Sanctis Tryphone et Respicio venerata.',
+                    'Sancta Nympha virgo martyr est quae Panormi in Sicilia veneratur, cuius una ex patronis habetur. Secundum unam traditionem, quarto saeculo in urbe patria sua tempore persecutionis Diocletiani martyrium passa est; alia narratio eam tempore invasionum Gothorum Siciliam reliquisse atque sexto saeculo in Italia prope Savonam mortuam esse tradit. Reliquiae eius Romam delatae sunt atque Medio Aevo in ecclesia Sancti Spiritus in Saxia una cum reliquiis Sanctorum Tryphonis et Respici collocatae sunt. Ita tres eodem die celebrari coeperunt, quamvis nulla historica vitae eorum coniunctio exstet. Martyrologium Romanum traditum Sanctos Tryphonem, Respiciem et Nympham martyres die 10 Novembris commemorat, intra festum Sancti Andreae Avellini. Panormi quoque festum eius localiter celebratur una cum aliis patronis civitatis.',
+                    'Saec. IV'
+                  ),
+                  (
+                    'saint-respicius',
+                    'Sanctus Respicius',
+                    'Martyr una cum Sancto Tryphone veneratus, qui secundum traditionem tribunus fuit et circa annum 250 exemplo constantiae Tryphonis conversus est.',
+                    'Sanctus Respicius martyr est una cum Sancto Tryphone honoratus. Secundum posteriorem versionem Actorum Tryphonis, tribunus Romanus fuit qui Nicaeae iudicio Tryphonis aderat atque, motus fortitudine iuvenis martyris inter tormenta, Christianum se professus est et circa annum 250 una cum eo supplicium passus est, tempore persecutionis Decii. Nomen eius in antiquissimis narrationibus Graecis de Tryphone non invenitur, et historici putant coniunctionem eius cum Tryphone ex communi reliquiarum veneratione ortam esse. Medio Aevo reliquiae eius, una cum reliquiis Tryphonis et virginis Nymphae, Romae in ecclesia Sancti Spiritus in Saxia servabantur, unde communis eorum cultus per Ecclesiam Occidentalem diffusus est. Martyrologium Romanum traditum Sanctos Tryphonem, Respiciem et Nympham martyres die 10 Novembris commemorat, una cum Sancto Andrea Avellino.',
+                    '†c. 250'
+                  ),
+                  (
+                    'saint-tryphon',
+                    'Sanctus Tryphon',
+                    'Iuvenis Christianus Phrygiae, anserum custos, qui Nicaeae tempore persecutionis Decii circa annum 250 martyrium passus est.',
+                    'Sanctus Tryphon iuvenis Christianus ex vico Campsada prope Apameam in Phrygia fuit, qui anseres pascere dicitur atque ab infantia dono sanationum et daemonum expulsionis praeditus fuisse traditur. Tempore persecutionis Decii comprehensus, Nicaeam in Bithynia adductus est atque coram Aquilino praefecto iudicatus. Cum sacrificare recusavisset, tormentis affectus, hieme per urbem tractus atque tandem capite truncandus damnatus est; circa annum 250 mortuus est antequam gladius caderet. Cultus eius in Oriente valde diffusus est, ubi patronus hortulanorum et contra pestes invocatur. Romae reliquiae eius una cum reliquiis Respici et Nymphae in ecclesia Sancti Spiritus in Saxia venerabantur. Martyrologium Romanum traditum Sanctos Tryphonem, Respiciem et Nympham die 10 Novembris commemorat, una cum Sancto Andrea Avellino.',
+                    '†c. 250'
+                  ),
+                  (
+                    'saint-mennas',
+                    'Sanctus Mennas',
+                    'Miles Aegyptius exercitus Romani, qui circa annum 309 propter fidem decollatus est, cuius sanctuarium in deserto Libyae magnum peregrinationis locum factum est.',
+                    'Sanctus Mennas Christianus Aegyptius fuit, qui miles in exercitu Romano in Phrygia militavit. Cum persecutio Diocletiani orta esset, exercitum reliquit atque in desertum secessit. Cum autem ludi publici Cotyaei celebrarentur, palam processit ut fidem suam confiteretur. Tormentis affectus atque circa annum 309 capite truncatus est. Corpus eius in Aegyptum relatum atque in deserto Mareotidis, ad meridiem et occidentem Alexandriae, sepultum est. Ibi magna basilica et urbs, Abu Mena appellata, circa sepulcrum eius exortae sunt. Peregrini ex eius sanctuario ampullas fictiles oleo vel aqua repletas domum portabant, quae per totum orbem Mediterraneum inventae sunt. Unus ex popularissimis sanctis Ecclesiae Copticae habetur. Martyrologium Romanum traditum eum die 11 Novembris commemorat, una cum Sancto Martino Turonensi.',
+                    '†c. 309'
+                  ),
+                  (
+                    'saint-didacus-of-alcala',
+                    'Sanctus Didacus Complutensis',
+                    'Frater laicus Franciscanus qui inter pauperes et simplices vixit, ob mirabiles sanationes atque odorem sanctitatis veneratus.',
+                    'Didacus Complutensis, cuius nomen Latinum est forma nominis Hispani Diego, circa annum 1400 in Sancto Nicolao de Portu, in Baetica, natus est. Ordinem Franciscanum ingressus est ut frater laicus, numquam sacerdotium petens. Missionarius in insulis Canariis fuit atque postea in variis Hispaniae conventibus ministravit. Vita eius singulari simplicitate, labore manuali atque contemplatione insignita est. Ad conventum Complutensem missus est, ubi aegrotos magna caritate curavit. Ibi die 12 Novembris 1463 mortuus est. Corpus eius incorruptum mansit, et anno 1562 Carolus Hispaniae princeps, vulnere letali capitis affectus, mirabiliter sanatus esse dicitur postquam corpus incorruptum Didaci iuxta eum positum est. Pius V eum anno 1588 canonizavit.',
+                    'c. 1400–1463'
+                  ),
+                  (
+                    'saint-gregory-thaumaturgus',
+                    'Sanctus Gregorius Thaumaturgus',
+                    'Episcopus Neocaesariensis in Ponto, discipulus Origenis, cuius miracula tam celebrata fuerunt ut cognomen Thaumaturgi, id est Miraculi Operarii, acceperit.',
+                    'Gregorius circa annum 213 in nobili familia pagana Neocaesareae, hodiernae Niksar in Turcia, natus est. Caesareae sub Origene studuit, cuius doctrina ad Christianam fidem conversus est. In Pontum reversus, episcopatum invitus accepit atque regionem evangelizare coepit. Secundum traditionem, adventu eius Neocaesarea septendecim tantum Christianos habebat, cum autem mortuus est septendecim tantum pagani ibi remansissent. Miracula eius, inter quae montis motio, fluminis conversio atque aegrotorum sanatio numerantur, ei cognomen Thaumaturgi, id est Miraculi Operarii, pepererunt. Symbolum fidei celebre composuit, unam ex primis expositionibus personalibus doctrinae Trinitariae, atque visionem Beatae Mariae Virginis et Sancti Ioannis Evangelistae accepit. Gregorius Nyssenus vitam eius scripsit, eum maximum Orientis episcopum post aetatem apostolicam celebrans.',
+                    'c. 213–270'
+                  ),
+                  (
+                    'saint-felix-of-valois',
+                    'Sanctus Felix Vallesius',
+                    'Eremita Gallus, qui una cum Ioanne de Matha Ordinem Sanctissimae Trinitatis ad redemptionem captivorum condidit.',
+                    'Felix Vallesius circa annum 1127 natus est, secundum traditionem ex regia Francorum familia. Vitam eremiticam in silva Cerfroid prope Meldas egit, ubi circa annum 1193 a Ioanne de Matha inventus est. Ambo visionem cervi albi cum cruce rubra et caerulea, signo Trinitario, accepisse traduntur, quam signum caeleste interpretati sunt ad condendum ordinem redemptioni captivorum Christianorum a Mauris dedicatum. Romam profecti, ab Innocentio III Papa anno 1198 approbationem apostolicam pro Ordine Sanctissimae Trinitatis obtinuerunt. Felix primam domum Trinitariorum apud Cerfroid instituendam curavit atque intra ordinem vitam contemplativam continuavit. Circa annum 1212 mortuus est. Trinitarii eum una cum Ioanne de Matha ut conditorem venerantur.',
+                    'c. 1127–1212'
+                  ),
+                  (
+                    'saint-chrysogonus',
+                    'Sanctus Chrysogonus',
+                    'Martyr Romanus qui Aquileiae sub Diocletiano circa annum 304 decollatus est, cuius nomen in Canone Romano Missae memoratur.',
+                    'Sanctus Chrysogonus Christianus Romanus fuit, qui secundum Acta legendaria Sanctae Anastasiae magister atque moderator spiritualis erat, cui litteras consolationis inter eius passiones mittebat. Tempore persecutionis Diocletiani comprehensus, Romae in carcerem coniectus atque deinde Aquileiam ductus est, ubi coram ipso imperatore iudicatus est. Cum sacrificare recusavisset, capite truncatus est; corpus eius in mare proiectum atque a sacerdote Zoilo inventum est. Mors eius circa annum 304 ponitur. Cultus eius antiquissimus est: ecclesia titularis in Transtiberim, Sancti Chrysogoni, saeculo quarto vel quinto exstructa est, atque nomen eius in Canone Romano Missae inter martyres post consecrationem invocatos inscriptum est. Martyrologium Romanum traditum eum die 24 Novembris commemorat, una cum Sancto Ioanne a Cruce.',
+                    '†c. 304'
+                  ),
+                  (
+                    'saint-peter-of-alexandria',
+                    'Sanctus Petrus Alexandrinus',
+                    'Episcopus Alexandrinus ab anno 300, Arii adversarius et canonum paenitentialium auctor, qui anno 311 ultimus persecutionis Diocletianicae martyr decollatus est.',
+                    'Sanctus Petrus anno 300 episcopus Alexandrinus factus est, Theonae succedens, atque Ecclesiam Aegypti per totam magnam persecutionem rexit. Moderationem erga eos qui fidei defecerant ostendit, anno 306 seriem canonum paenitentialium promulgans, qui postea in ius Ecclesiae Orientalis recepti sunt. Meletium quoque Lycopolitanum, qui rigorismum profitebatur, restitit atque deposuit. Arius etiam, tunc diaconus, ab eo excommunicatus est, quia pericula doctrinae eius perspexerat. Gregem suum per annos gravissimos in occulto gubernans, subito iussu imperatoris Maximini Daiae comprehensus est atque mense Novembri anni 311 sine iudicio decollatus. In Oriente sigillum martyrum appellatur, quia ultimus Alexandrino martyrio occubuit. Martyrologium Romanum traditum eum die 26 Novembris commemorat, una cum Sancto Silvestro Abbate. A Petro II, posteriore Alexandrino episcopo, distinguendus est.',
+                    '†311'
+                  ),
+                  (
+                    'saint-sylvester-gozzolini',
+                    'Sanctus Silvester Gozzolini',
+                    'Conditor Benedictinorum Silvestrinorum, qui vitam cathedralem reliquit atque post meditationem super cadaver in solitudinem Montis Fani secessit.',
+                    'Silvester Gozzolini anno 1177 Auximi, in Piceno, natus est. Ius canonicum et theologiam Bononiae atque Patavii studuit, deinde canonicus ecclesiae cathedralis Auximanae factus est. Concio de corruptione cleri eum graviter commovit; aspectus cadaveris episcopi putrescentis horrorem eius erga ambitionem mundanam auxit. Circa annum 1227 in solitudinem Montis Fani prope Fabrianum secessit, ubi discipuli circa eum congregati sunt. Anno 1231 eos in congregationem Benedictinam sub regula austera ordinavit, quae Silvestrinorum nomen accepit. Congregationem usque ad mortem suam anno 1267, nonaginta annos natus, gubernavit. Congregatio Silvestrina ab eo condita adhuc exstat atque monasteria in Italia, India, Sri Lanka aliisque regionibus possidet. Clemens VIII eum anno 1598 canonizavit.',
+                    'c. 1177–1267'
+                  ),
+                  (
+                    'saint-saturninus-of-toulouse',
+                    'Sanctus Saturninus Tolosanus',
+                    'Primus episcopus et martyr Tolosanus, qui saeculo tertio a tauro ad mortem tractus est atque unus ex primis Galliae evangelizatoribus fuit.',
+                    'Saturninus, lingua locali Sernin appellatus, ut primus episcopus Tolosanus atque unus ex evangelizatoribus Galliae Romanae veneratur. Secundum traditionem, saeculo tertio Roma missus est atque communitatem Christianam Tolosate constituit. Circa annum 257, imperantibus Decio vel Valeriano, martyrium passus est. Mors eius crudelis fuit: tauro ad sacrificium ducto, per gradus Capitolii Tolosani tractus est, capite fracto atque corpore lacerato. Ingentissima Basilica Romanica Sancti Saturnini Tolosana, una ex praecipuis ecclesiis peregrinationis in itinere Compostellano, super locum sepulturae eius exstructa est atque nomen eius gerit. Patronus urbis Tolosanae est.',
+                    '†c. 257'
+                  ),
+                  (
+                    'saint-andrew-avellino',
+                    'Sanctus Andreas Avellinus',
+                    'Sacerdos Theatinus Neapolitanus, magister novitiorum et mysticus, qui ad altare celebrans Missam mortuus est.',
+                    'Lancelotus Avellinus anno 1521 in Castro Novo, Lucaniae, natus est. Ius ante sacerdotium exercuit. Postquam imprudenter promissum violaverat, statuit se numquam iterum mendacium dicturum esse; haec resolutio eum ad Ordinem Theatinorum Neapoli anno 1556 adduxit, ubi nomen Andreae accepit. Moderator spiritualis clarissimus factus est, multas animas formans, inter quas Sanctum Carolum Borromaeum, qui eum Mediolanum accersivit. Neapolim reversus, per decennia magister novitiorum et praedicator fuit, magnas multitudines attrahens. Dono conscientias perspiciendi atque prophetiae praeditus esse traditur. Die 10 Novembris 1608, dum Missam inciperet, apoplexia correptus est atque ante altare mortuus, sicut diu praedixerat atque desideraverat. Alexander VIII eum anno 1712 canonizavit.',
+                    '1521–1608'
+                  )
+                  ) AS x(slug, name, short_description, full_biography, life_label)
+                  ON s.slug = x.slug
+                  ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+                    name = EXCLUDED.name,
+                    short_description = EXCLUDED.short_description,
+                    full_biography = EXCLUDED.full_biography,
+                    life_label = EXCLUDED.life_label;
+
+                  -- DECEMBER
+
+                  INSERT INTO saint_translations (saint_id, locale_code, name, short_description, full_biography, life_label)
+                  SELECT s.id, 'la', x.name, x.short_description, x.full_biography, x.life_label
+                  FROM saints s
+                  JOIN (VALUES
+                  (
+                    'saint-giles-abbot',
+                    'Sanctus Aegidius',
+                    'Eremita Provinciae saeculi septimi, pauperum, debilium et abiectiorum patronus, cuius sanctuarium in Gallia meridionali magnum peregrinationis locum factum est.',
+                    'Aegidius, cuius nomen Graece originem habere traditur, secundum traditionem Graecus vel Atheniensis nobili genere natus fuit, qui exeunte saeculo septimo in Galliam venit ut vitam eremiticam ageret. In silva prope Rhodani ostium habitavit, ubi multos annos solus vixit, ut traditur, lacte cervae nutritus. Cum cervam a venatoribus fugientem rex Visigothorum ad eremitam pervenisset, reverentia regis erga Aegidium monasterii in eo loco fundationem effecit, cui Aegidius abbas praefuit. Circa annum 710 mortuus est. Sepulcrum eius apud Sanctum Aegidium in regione Gardensi unum ex praecipuis locis peregrinationis Europae mediaevalis factum est, a multis milibus peregrinorum in Compostellam iter facientium visitatum. Praesertim pauperum, debilium, leprosorum atque matrum lactantium patronus invocabatur, atque unus ex Quattuordecim Sanctis Auxiliatoribus habetur.',
+                    'c. 640–710'
+                  ),
+                  (
+                    'saint-bibiana',
+                    'Sancta Bibiana',
+                    'Virgo et martyr Romana saeculi quarti, quae ad columnam ligata loris plumbeis ad mortem verberata est, epilepticorum atque capitis doloribus laborantium patrona.',
+                    'Bibiana, etiam Viviana appellata, virgo Christiana Romana fuit quae secundum traditionem circa annum 363 tempore persecutionis Iuliani Apostatae martyrium passa est. Acta eius narrant familiam eius deletam esse: pater eius Flavianus, olim praefectus, ferro candenti stigmatizatus atque mori relictus est; mater Dafrosa decollata est; Bibiana autem et soror eius Demetria sine opibus relictae sunt, ut fame ad fidem abnegandam cogerentur. Demetria prae iudicis pedibus timore mortua est; Bibiana vero ad columnam ligata loris plumbeis usque ad mortem caesa est. Simplicius Papa basilicam super sepulcrum eius in monte Esquilino aedificavit. Urbanus VIII Papa eam anno 1625 restauravit atque celebrem statuam sanctae a Bernino sculptam mandavit, quae adhuc in ecclesia exstat. Contra dolores capitis atque epilepsiam invocatur.',
+                    '†c. 363'
+                  ),
+                  (
+                    'saint-sabbas',
+                    'Sanctus Sabbas',
+                    'Monachus Cappadox, conditor Magnae Laurae prope Hierosolymam atque ordinator vitae monasticae Palaestinensis, qui anno 532 nonaginta tres annos natus mortuus est.',
+                    'Sanctus Sabbas, cognomento Sanctificatus, anno 439 Mutalascae in Cappadocia natus est. Puer monasterium ingressus, duodeviginti annos natus in Palaestinam venit atque sub Sancto Euthymio vixit, deinde eremiticam vitam in valle Cedron egit. Discipuli circa eum congregati Magnam Lauram constituerunt, postea Mar Saba appellatam, anno 483 conditam, quae adhuc inhabitatur. Anno 492 Patriarcha Hierosolymitanus eum archimandritam omnium eremitarum Palaestinae constituit. Sabbas plura alia monasteria condidit, Concilium Chalcedonense contra Monophysitas defendit atque bis Constantinopolim iter fecit ut apud imperatores pro Ecclesia Palaestinae intercederet. Die 5 Decembris 532 mortuus est. Regula monastica, Typicon appellata, cum Laura eius coniuncta, liturgiam Ecclesiae Byzantinae formavit. Martyrologium Romanum traditum eum abbatem die 5 Decembris commemorat. A Sancto Sabba Gothorum martyre distinguendus est.',
+                    '439–532'
+                  ),
+                  (
+                    'saint-melchiades',
+                    'Sanctus Melchiades',
+                    'Papa Africanus ab anno 311 ad 314, qui pacem Ecclesiae sub Constantino vidit atque primum synodum Romanam contra Donatistas celebravit.',
+                    'Sanctus Melchiades, etiam Miltiades appellatus, in Africa natus est atque Episcopus Romanus die 2 Iulii 311 factus est, post vacationem sedis quae mortem Eusebii secuta est. Pontificatus eius persecutionum fini coincidir. Edictum tolerantiae Galerii victoriam Constantini apud Pontem Milvium anno 312 secutum est, atque bona Ecclesiae confiscata restituta sunt. Constantinus ei palatium Lateranense concessit, ubi mense Octobri anni 313 Melchiades synodum episcoporum celebravit, quae Donatum damnavit et Caecilianum legitimum episcopum Carthaginiensem confirmavit, initium diuturnae controversiae Donatisticae. Die 10 Ianuarii 314 mortuus est atque in coemeterio Callisti sepultus. Quamvis in pace mortuus sit, liturgia Romana eum diu martyrem appellavit propter passiones quas persecutione sustinuerat. Martyrologium Romanum traditum eius memoriam die 10 Decembris celebrat. Sanctus Augustinus eum verum pacis filium laudavit.',
+                    '†314'
+                  ),
+                  (
+                    'saint-anastasia',
+                    'Sancta Anastasia',
+                    'Matrona Romana sub Diocletiano Sirmii martyrio affecta, quae in secunda Missa Nativitatis Domini commemoratur atque in Canone Romano nominatur.',
+                    'Anastasia secundum traditionem nobilis mulier Romana fuit, viro pagano nupta, quae tempore persecutionis Diocletiani Christianis in carcere detentis auxilium praebere se dedicavit. Propter fidem comprehensa, Sirmium in Pannoniam ducta est, ubi circa annum 304 viva combusta est. Reliquiae eius postea Constantinopolim translatae sunt atque cultus eius late in Oriente et Romae diffusus est, ubi ecclesia titularis Sanctae Anastasiae ad radices Palatini nomen eius gerit. Cum aula Byzantina festum eius die 25 Decembris celebraret, Pontifex qui Missam in ecclesia eius aurora Nativitatis Domini celebrabat, memoriam eius in liturgiam introduxit; commemoratio eius inde in secunda Missa Nativitatis Domini permansit. Nomen eius in formula Nobis quoque peccatoribus Canonis Romani invenitur. Vidua potius quam virgo, simpliciter ut martyr honoratur.',
+                    '†c. 304'
+                  )
+                  ) AS x(slug, name, short_description, full_biography, life_label)
+                  ON s.slug = x.slug
+                  ON CONFLICT (saint_id, locale_code) DO UPDATE SET
+                    name = EXCLUDED.name,
+                    short_description = EXCLUDED.short_description,
+                    full_biography = EXCLUDED.full_biography,
+                    life_label = EXCLUDED.life_label;
+                COMMIT;
