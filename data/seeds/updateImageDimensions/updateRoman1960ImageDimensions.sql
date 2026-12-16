@@ -62,7 +62,7 @@ UPDATE images SET width = 1160, height = 1600 WHERE image_url = '/images/saints/
 UPDATE images SET width = 1000, height = 1507 WHERE image_url = '/images/saints/Roman1960/saint-gregory-thaumaturgus_guercino.webp';
 UPDATE images SET width = 340, height = 536 WHERE image_url = '/images/saints/Roman1960/saint-hermes.webp';
 UPDATE images SET width = 1070, height = 826 WHERE image_url = '/images/saints/Roman1960/saint-hilarion.webp';
-UPDATE images SET width = 559, height = 797 WHERE image_url = '/images/saints/Roman1960/saint-hyginus.webp';
+UPDATE images SET width = 1026, height = 1260 WHERE image_url = '/images/saints/Roman1960/saint-hyginus.webp';
 UPDATE images SET width = 300, height = 300 WHERE image_url = '/images/saints/Roman1960/saint-innocent-i_2.webp';
 UPDATE images SET width = 1314, height = 1336 WHERE image_url = '/images/saints/Roman1960/saint-innocent-i.webp';
 UPDATE images SET width = 1600, height = 1381 WHERE image_url = '/images/saints/Roman1960/saint-john-gualbert.webp';
